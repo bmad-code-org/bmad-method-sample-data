@@ -1,0 +1,510 @@
+[
+  {
+    "client_msg_id": "fb466d44-cde5-2836-50a4-3e666792f909",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "pull request for update-regions flow is up, review please",
+    "ts": "1784272518.089534",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c781282c-9bb6-bf19-cad1-60dde04f5d30",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "reviewing",
+    "ts": "1784274506.702030",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "63cfd258-3511-7ee9-dd81-020b2dba2fde",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "a few nits, one real issue: you refetch the manifest every 30s while the screen is open. cut it",
+    "ts": "1784277010.981477",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3838794c-735d-cf6a-9d12-2d7e1b2e7f67",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "fair",
+    "ts": "1784277188.822494",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7fb35834-a0ba-1373-b91c-df3bd93c3186",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Ranger federation sent a sample of their feed. It's JSON, with `closureId`, `parkId`, `polygon` (GeoJSON), `startsAt`, `endsAt` (nullable), `reason`, `appliesTo` (array: hikers, bikes, horses). A closure with a null `endsAt` is indefinite",
+    "ts": "1784280022.632468",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "reply_count": 6,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03IM6CTB",
+      "U03JH2ZVA",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1784283004.582603",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784280955.546267"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784281210.557139"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784281327.591085"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784281823.845984"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784282713.616056"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784283004.582603"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "4bbae193-605c-799e-49e9-301f108b02b1",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "`appliesTo` is what I was waiting for. That's the \"closed for bikes only\" case",
+    "ts": "1784280955.546267",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "ccf3b7ad-c41a-58e9-6c1b-42017667b9e0",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "callout can show icons for hikers/bikes/horses",
+    "ts": "1784281210.557139",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "2a768484-6228-aff9-757a-d31aeab5857b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "`startsAt` can be in the future: planned closures. Should we alert on planned closures?",
+    "ts": "1784281327.591085",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "c1f7fc67-3880-7af7-8421-6af72979465d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes, 48h before. Same \"time-sensitive\" rule as before",
+    "ts": "1784281823.845984",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "0684ce98-28f7-7c8e-ceaa-78c13757ebac",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "alright. Also their timestamps are local time without timezone. Fantastic. I'll map parkId to timezone",
+    "ts": "1784282713.616056",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "20a38550-c416-e3a4-88cc-9f9de8011f9d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "never trust a timestamp without a zone",
+    "ts": "1784283004.582603",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784280022.632468",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "85cbc9b6-3142-8961-795c-3042ec6233a9",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Xiaomi/HyperOS saga. Our foreground service gets killed after about 20 minutes even with \"Don't kill my app\". Findings: (1) there's a second setting \"Autostart\" that has to be enabled (2) battery saver \"Smart\" mode kills dataSync services without notice (3) the only way to guide users is to show them the exact settings page. dontkillmyapp.com has the steps but they vary by build. My plan: detect Xiaomi in the downloader, show a one time prompt that deep links into `Settings &gt; Apps &gt; Fernway &gt; Battery saver &gt; No restrictions`",
+    "ts": "1784286027.703692",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784286027.703692",
+    "reply_count": 3,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03DK9LWE",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1784289040.522033",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784287837.132109"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784288128.394376"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1784289040.522033"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "f6b28be0-5b84-82bf-3464-1630fa23941a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "That's a lot of work for 9% of Android. But offline maps is our headline. Do it",
+    "ts": "1784287837.132109",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784286027.703692",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "2c74b841-14ad-55c3-2517-47dd67f8517e",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "yes. Already half done",
+    "ts": "1784288128.394376",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784286027.703692",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "c9798510-7d5c-551d-8f03-61eef02b491f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I have the Xiaomi 13. Happy to test on every build",
+    "ts": "1784289040.522033",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784286027.703692",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "ab4a43f1-869a-f49b-af39-cc4aedc1a5e6",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "smoke test on Friday builds: green on all iOS, one failure on Android Moto G (low memory kill during map render)",
+    "ts": "1784293970.960463",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2312b993-0880-6aed-bf5b-52e56958acf1",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "that's the style layer being greedy. I'll look",
+    "ts": "1784294437.321868",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e11d6b19-baa7-1004-0d0e-aa19633a8378",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Reminder, nobody's on-call next week except Tomas for the hotfix pipeline",
+    "ts": "1784297132.433054",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-427* Closure alerts: planned closures notify 48h before was created by Jun Havelock · <https://trackly.fernway.example/browse/FERN-427|open>",
+    "ts": "1784300410.480500",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "f7605c2b-f2c1-8cde-69d1-2c8443c27311",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 3 of v3.0.\nGreen: iOS offline maps (picker, download, resume, rendering all demoed), tile server and manifest, closure matching, onboarding flows.\nYellow: Android downloader still needs the foreground service and Xiaomi handling, analytics renewal (+38%) needs a decision by end of July, tablet question open (data coming Monday).\nRed: none.\nDecisions this week: SQLite MBTiles stays (decided Jul 8), release date is Aug 25 (decided Jul 14). Next week: tablets and analytics.",
+    "ts": "1784302236.752956",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ]
+  }
+]

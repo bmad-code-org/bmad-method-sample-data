@@ -1,0 +1,289 @@
+[
+  {
+    "client_msg_id": "4a9fb9a2-abb0-9c8f-81c2-898df4f25e41",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Dee's last day. Please let me say it in public: Dee made the Android app the best it has been. I will miss the diffs",
+    "ts": "1789717526.163548",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f1cc1b05-e8d6-551c-8263-8589a970c895",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "and the dry commit messages. \"fix: stop crashing\" is peak Dee",
+    "ts": "1789719357.341266",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "7d983631-3c01-fe5b-ecdc-57fbbda30399",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS rc2 is cut with the P2 fixes. I'll leave it until Monday before pushing to external TestFlight",
+    "ts": "1789722013.734011",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "464f0083-3a96-80dc-d95c-2dbce1c776f3",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Friday fun: a vote for the best commit message of Dee's career. Candidates: \"fix: stop crashing\", \"revert: oops\", \"feat: make it work\"",
+    "ts": "1789725627.793379",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03OV1NHS",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03IM6CTB"
+        ],
+        "count": 4
+      },
+      {
+        "name": "one",
+        "users": [
+          "U03JH2ZVA"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "client_msg_id": "5193d512-1af0-4b12-99c3-8e5844b00903",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I just merged the 600dp tablet cap PR (landscape fixed too) and the last Xiaomi tweak. Everything else is in the handover doc. Last thing: if the downloader ever misbehaves on a foreground service restart, look at `onTimeout`. Android 15 changed it",
+    "ts": "1789735209.750539",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3db794d1-82dc-367c-dd74-bed2c608649c",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "writing that on my forearm",
+    "ts": "1789735832.043229",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8ca73179-7ce8-6d29-6e3c-0671418c166a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Dee, thank you. Truly. Enjoy the leave, we'll see you in January",
+    "ts": "1789736730.008932",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a9c6ce8d-a93b-f170-4a22-8cf2d0005ac8",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "thank you Dee. The team is better for you",
+    "ts": "1789736763.100254",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f58d9894-b8a4-927a-f62f-f63c1d726e68",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "thank you :heart:",
+    "ts": "1789737022.615475",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "047f0025-320b-34f4-6091-dcdafcf3be54",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "you're all lovely. Off I go. No Slack until January, I mean it",
+    "ts": "1789738254.739871",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "wave",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03OV1NHS",
+          "U03ST8FKP"
+        ],
+        "count": 7
+      }
+    ]
+  },
+  {
+    "client_msg_id": "5c951749-a7e6-cf84-15c9-38045e3b0b67",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 12 of v3.0 and the last one before submission.\nGreen: iOS regression nearly done, handover to Jun done, Oct 6 release date set (Sep 16), Android rc1 Tuesday.\nYellow: Android regression starts Tuesday. Play Billing restore (FERN-488).\nRed: none. Biggest risk is Android capacity with Dee on leave from Monday; Tomas has offered review help, Oskar has the matrix covered.\nDates now: Android freeze and beta 3 Sep 22, QA sign-off Sep 28, store submissions Sep 29, release Oct 6.",
+    "ts": "1789745444.450787",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03JH2ZVA",
+          "U03TB4XQ2",
+          "U03OV1NHS"
+        ],
+        "count": 3
+      }
+    ]
+  }
+]

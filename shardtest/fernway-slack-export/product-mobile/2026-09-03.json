@@ -1,0 +1,650 @@
+[
+  {
+    "client_msg_id": "73c2637b-e05c-5c7f-ae76-5c6c416de357",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Pack builder performance: building the 14 pilot regions takes 31 minutes on one box. With the tablets work and the 3.1 region catalogue we will want to scale. For 3.0 it's fine since the packs are prebuilt. I'm not going to optimise now",
+    "ts": "1788429613.417855",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4dfb4c68-dcd9-ee6e-8c0b-727cb002e40c",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "standup: tablet 600dp spec in progress, dark-mode paywall fix, store text. Question: how many nested sheets can the paywall have before Apple frowns? answer: one",
+    "ts": "1788433246.966846",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7745b79f-f627-1efd-1749-4631d73bc54b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "The one thing in the Trailhead Co-op pilot. The Co-op is the group of 140 ranger stations along the Cascade and Sierra ranges that will use Fernway to publish closures and check trail conditions from the stations. Their hardware is 140 Samsung Galaxy Tab A9 tablets, running Android. The contract has a line: \"The Fernway app shall be available and supported on Android tablets.\" If we ship v3.0 phone-only, we're in breach of the pilot from the day it goes live.",
+    "ts": "1788440443.618674",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "scream",
+        "users": [
+          "U03JH2ZVA",
+          "U03DK9LWE"
+        ],
+        "count": 2
+      },
+      {
+        "name": "eyes",
+        "users": [
+          "U03TB4XQ2",
+          "U03IM6CTB",
+          "U03OV1NHS"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1788440443.618674",
+    "reply_count": 15,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03DK9LWE",
+      "U03WA5YGD",
+      "U03ST8FKP",
+      "U03IM6CTB",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1788447035.710273",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788440735.140725"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788440886.030679"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788441137.985643"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788441326.047639"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1788441611.577960"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788441946.539366"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788442514.990315"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1788442858.494637"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788442902.696259"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788443121.361246"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788443422.334256"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1788445849.905015"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788446418.429819"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1788446759.390028"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788447035.710273"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "524341e5-9c7d-8dbe-8091-fe0174858fcc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "OK. That changes the Jul 21 decision. We dropped Android tablets because tablets were 0.6% of sessions and cost two weeks. That analysis didn't have a customer with 140 devices",
+    "ts": "1788440735.140725",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "da93c8df-74b2-c0e2-0929-73818c48d619",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I'm going to be calm here. I need to know exactly what \"supported\" means. Two-pane layouts? Or just \"it runs and looks acceptable\"?",
+    "ts": "1788440886.030679",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "211ceafd-974a-ae77-001f-6eba60327c2b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I asked. The clause came from the Co-op's lawyer, not their rangers. Their rangers use the closure report flow and the map. They need it to be usable, not pretty. I have it in an email: \"usable on a 10 inch tablet\" is their test",
+    "ts": "1788441137.985643",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "568ac722-3ac1-9c76-ff6c-214255f31702",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "and the 2.1% will go up. 140 devices is more than the whole current tablet cohort of daily users",
+    "ts": "1788441326.047639",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "a822ce69-65ac-2107-8f76-b5143f03f32d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Cheapest usable: take the phone layouts, cap the content width at 600dp and center it, with proper margins. Region picker and map fill the screen since they are naturally fluid. Two-pane map plus list is the nice version, it's 3.1",
+    "ts": "1788441611.577960",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "32acdbac-07ab-4c22-5881-ddf08d17848d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I can do that in 3 to 4 days, not 2 weeks. Probably 5 with QA. It's the nice version that's 2 weeks",
+    "ts": "1788441946.539366",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "314397a0-ba56-911a-e1b9-337e479ce420",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decided, reversing Jul 21: Android tablet support stays in v3.0. We do not exclude tablets in the Play Console device catalog. Scope for 3.0: phone layouts with content capped at 600dp and centered, map and region picker fluid, landscape supported. Two-pane layouts are deferred to v3.1. Reason: the Trailhead Co-op pilot contract requires Android tablet support and 140 ranger-station tablets depend on it. Dee implements, Ines supplies the 600dp spec, Oskar adds a tablet class to the matrix.",
+    "ts": "1788442514.990315",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03DK9LWE",
+          "U03IM6CTB",
+          "U03OV1NHS",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03ST8FKP"
+        ],
+        "count": 6
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "53fd0f17-f8c6-d67f-63d6-1241b13abf93",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I have a Tab A7. The pilot is on A9, which is a different screen. Can Wren lend me an A9?",
+    "ts": "1788442858.494637",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "bfb5d964-f3d8-e756-c1e8-f90548acceaa",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'll ship you one this week from the Co-op's spares",
+    "ts": "1788442902.696259",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "23bc01e0-bf0d-e2d0-11b3-3b6ac3b7436a",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "for the record, I'm not unhappy about doing it, I'm unhappy about it being a surprise. Next time, can contracts hit this channel before they get signed?",
+    "ts": "1788443121.361246",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "7542c35e-bf2e-b1aa-67ba-5754dca31903",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "fair. I should have. I'll post any customer commitments that touch mobile before signing",
+    "ts": "1788443422.334256",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "pray",
+        "users": [
+          "U03DK9LWE"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "15d1dc6b-856a-8137-aa9d-ac0b7f072831",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "tablet frames are back in Figma. I'll apologize to the broom emoji",
+    "ts": "1788444038.503993",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "broom",
+        "users": [
+          "U03DK9LWE",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "a03c7baf-e019-1fb9-a73e-3816c6f71d58",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "This costs Dee about a week. The code freeze moves. I'll post the new dates tomorrow",
+    "ts": "1788445216.513036",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d65338e4-8d6e-f9cc-613b-26fc565ea04e",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "QA question: \"usable\" needs a definition. I proposed 22 cases in a separate thread. Dee, please review them. I also need to know if the pilot's Galaxy Tab A9 runs Android 14 or 15",
+    "ts": "1788445849.905015",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "e5a33035-95dd-d22e-ecad-0d61a4fb100c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Android 14 according to the Co-op IT person",
+    "ts": "1788446418.429819",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "9b81b693-ba87-eef2-68a1-ae4c88264c72",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "good. A7 is 13. I'll test on the A9 when it arrives",
+    "ts": "1788446759.390028",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "659b8440-d2c9-1c9f-1790-04db10c16d75",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll add a \"tablet\" dimension to the dashboards, so we can see the pilot usage separately",
+    "ts": "1788447035.710273",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788440443.618674",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "e8c27eb2-a3b0-f532-7ea5-d7f26694a630",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Related to the Co-op: the closure report flow (ranger posts a closure from the station) is already a hidden admin feature behind a flag. Do we turn it on for the Co-op accounts?",
+    "ts": "1788447639.554079",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a55b8e3e-65b5-59fb-9305-bf8eea3f2e3f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes via an entitlement `closure_publisher` on their org accounts. It's not in v3.0 UI for everyone",
+    "ts": "1788448219.155804",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ca657379-e521-73e3-7766-8f082b8551df",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "ok, server side is done, I'll document it",
+    "ts": "1788448826.986956",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

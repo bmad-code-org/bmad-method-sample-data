@@ -1,0 +1,454 @@
+[
+  {
+    "client_msg_id": "a15e76d9-c934-10cd-02bb-ed2dd3a1c6c6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "tile rendering works from `.mbtiles` on device with a debug style. ugly but on screen",
+    "ts": "1784101505.640771",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fb4db87d-7180-b603-b540-f67b589bae79",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "screenshot",
+    "ts": "1784102450.209448",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FFD59C5F9B",
+        "created": 1784102450,
+        "timestamp": 1784102450,
+        "name": "offline-render-debug.png",
+        "title": "Offline tile render on device (debug)",
+        "mimetype": "image/png",
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U03TB4XQ2",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 902114,
+        "url_private": "https://files.fernway.example/files-pri/FFD59C5F9B/offline-render-debug.png",
+        "permalink": "https://fernway.slack.example/files/U03TB4XQ2/FFD59C5F9B/offline-render-debug.png",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "39947bd8-de15-53c3-bbdd-eb504aaa5444",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I volunteer to make the style less ugly",
+    "ts": "1784103135.127687",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b63e738b-0ed2-4344-d252-1174579c2c77",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "closure ingest is reading 4 park service feeds so far, matching is next",
+    "ts": "1784107239.047828",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "060347e0-74ed-3002-d624-d9ebe2bae240",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "accessibility: VoiceOver on the region picker is nonsense right now. It reads \"button button button\". Marking up handles with labels this week",
+    "ts": "1784109633.018143",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "338b8419-e874-fe5e-0eb4-df781ba257fc",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll write the labels",
+    "ts": "1784109931.992363",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c232f2a3-f418-5cb9-bc29-caf8b4c98d7d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "labels done in the doc: \"Move the north edge\", \"Move the south edge\", \"Region size 1.2 GB\", etc",
+    "ts": "1784111413.404409",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "67182e32-493b-5c3b-368e-bae543874e30",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "merged",
+    "ts": "1784111746.036695",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "42c8ddbd-8e88-e68a-620e-0ff0312df94c",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "New devices arrived: Pixel 8, Galaxy S23, an iPhone 12 mini, and iPad mini (6th gen) for the tablet check on iOS. We now have 16 devices. I'm making a photo of the shelf for the wiki",
+    "ts": "1784113251.724229",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F447E56CD8",
+        "created": 1784113251,
+        "timestamp": 1784113251,
+        "name": "device-shelf.jpg",
+        "title": "The device shelf",
+        "mimetype": "image/jpeg",
+        "filetype": "jpg",
+        "pretty_type": "JPG",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 2670011,
+        "url_private": "https://files.fernway.example/files-pri/F447E56CD8/device-shelf.jpg",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/F447E56CD8/device-shelf.jpg",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03DK9LWE",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "431433a8-5692-0aae-7401-3cb7a9ea181a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Good news: VoiceOver reads the picker now. TalkBack on Android reads \"unlabelled\" on the same handles. Dee",
+    "ts": "1784120433.489029",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3d4f4917-3ef1-77cf-f267-2ad64c7e3cb9",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "adding contentDescription",
+    "ts": "1784120570.148102",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "da77542c-b881-f33f-866e-3c96143cfc21",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Found something: on iOS 16.7 the progress ring jumps back to 0 if you rotate the phone mid-download",
+    "ts": "1784128548.573992",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6120a222-4a5b-a29f-af83-1e4b13c57d68",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "filed, thanks. FERN-418",
+    "ts": "1784128697.701949",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-418* Download progress ring resets on rotation (iOS) was created by Oskar Vell · <https://trackly.fernway.example/browse/FERN-418|open>",
+    "ts": "1784133888.667274",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2059 passed (ios-unit, android-unit, lint) in 6m 18s · <https://ci.fernway.example/builds/2059|view>",
+    "ts": "1784134222.163278",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "82188aba-d03b-4ab3-909d-9ca3799f8cf1",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Marketing hat. Wren asked if we should do a waitlist. Proposal: a landing page with a single field, a 60 second video, and a promise of first access to the TestFlight. Cost: a day of my time and some of Ines's. Benefit: we learn how many people actually care before we launch",
+    "ts": "1784136612.917642",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784136612.917642",
+    "reply_count": 2,
+    "reply_users": [
+      "U03IM6CTB",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1784138155.510306",
+    "replies": [
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784137851.582387"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784138155.510306"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "be0ff5a8-62a6-57c0-3260-f99fd5179268",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I can make the page. Two hours",
+    "ts": "1784137851.582387",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784136612.917642",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "71f990b0-9232-41ef-f125-329db6d4825c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "do it after beta 1, not now. Beta first",
+    "ts": "1784138155.510306",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784136612.917642",
+    "parent_user_id": "U03ST8FKP"
+  }
+]

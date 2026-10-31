@@ -1,0 +1,268 @@
+[
+  {
+    "client_msg_id": "613a6544-bc51-cfe4-da02-c3b9a5bf66e6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Weekly intro: StoreKit 2 purchase and restore flows pass in sandbox. Trial period, introductory offer and \"region limit reached\" sheet. Waiting on the price for the product configuration",
+    "ts": "1787556651.486498",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8a5dd8b2-6b83-aecd-880d-aa6da6bed4e8",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I will give you the price this week. I owe you",
+    "ts": "1787557214.908457",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "282a7bcb-2127-1c81-b78e-36762e638b98",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Weekend field test: 14 km loop in the Aberdare range with b1+, 3 downloaded regions, airplane mode on for 5 hours. Notes: 1) closure alerts correctly queued and arrived when I was back in range 2) region storage OK 3) the track recorder stopped at 3h12 on the Xiaomi (battery prompt wasn't merged yet) 4) the GPS dot drifted into a valley for 20 seconds under tree cover. Normal for GPS, not a bug",
+    "ts": "1787562005.732883",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F707DBF978",
+        "created": 1787562005,
+        "timestamp": 1787562005,
+        "name": "aberdare-field-test-notes.pdf",
+        "title": "Aberdare field test notes",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 482211,
+        "url_private": "https://files.fernway.example/files-pri/F707DBF978/aberdare-field-test-notes.pdf",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/F707DBF978/aberdare-field-test-notes.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "mountain",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03IM6CTB"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "832d72a4-e695-c1e0-09ee-dc9c28be5cfb",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "the Xiaomi one is the fix that merges Wednesday",
+    "ts": "1787563831.660835",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "47555c93-9950-b5bc-0e69-9978ff12ed9f",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Google Play Billing: subscription products created in the Play Console, test track, license testers added. Starting the purchase flow",
+    "ts": "1787563844.965418",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dd7a5dab-ab4b-84fd-13f7-694217621438",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Monday standup: On the Samsung Galaxy S23 the download notification shows \"0 of 12 packs\" for a few seconds before it shows progress. P3",
+    "ts": "1787567407.915597",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "30a48840-759a-6498-4489-f16101df4ef9",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Entitlements API: purchase receipt verification for Apple, for Google. Both done in staging",
+    "ts": "1787576722.796685",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "57b1172d-7d35-aa5c-a059-42498cb3069d",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "in sandbox I can flip a test user from free to Pro and `maxOfflineRegions` goes null. Works",
+    "ts": "1787576810.368111",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f7e47200-b014-e9cb-1a74-d5114fdaa017",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'll test purchase flows when they're on a build. Several test cases: buy, restore, refund, family sharing, expired",
+    "ts": "1787577626.873018",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "710f8e9a-4ba0-0af8-eb94-e0e26ff2d31a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "If anyone has a sandbox Apple ID with a tester role I don't need to create 14",
+    "ts": "1787577711.619516",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6160de35-0231-5aaa-4fa6-2f553cce56f7",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'll send you 3",
+    "ts": "1787577924.224216",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

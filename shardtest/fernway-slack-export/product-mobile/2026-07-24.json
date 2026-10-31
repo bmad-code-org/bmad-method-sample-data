@@ -1,0 +1,264 @@
+[
+  {
+    "client_msg_id": "76288ae4-3896-a18a-6b5e-aaf88a13227e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Friday status for iOS offline: picker done, download manager done, resume done, rendering done, update flow in review. Remaining: low-disk handling and cleanup",
+    "ts": "1784877916.487450",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "aba1ac75-9d66-cb94-523e-4a6aec79c1fc",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "feels good",
+    "ts": "1784877991.819149",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6cab007b-75e7-5dd1-e73b-c1665ec5b31d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: downloader on a foreground service survives swiping the app away on Pixel and Samsung. Xiaomi still gets killed after about 20 minutes. working on the battery-optimization prompt",
+    "ts": "1784880652.436932",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4f36a06f-6cd0-a768-65ac-79fa810ad5f8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "our Friday recap tradition continues: I fixed 3 bugs, found 2 new ones, and consumed 9 coffees. One of these numbers is not like the others",
+    "ts": "1784887238.550193",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "43634299-5f0c-f826-48b3-51581a2fb402",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Great progress, both. Quick business item: the ranger federation closures contract is close. They'd like to also showcase Fernway at their autumn conference. Might mean demoing v3.0 before the store date. Priya, thoughts?",
+    "ts": "1784899818.491419",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "28433618-73f5-3a53-ce2d-6f9c10a2ad24",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Demo on a TestFlight build is fine, I'd just not promise features that aren't in. Which features would we show?",
+    "ts": "1784900411.342614",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "992e8d5b-c44c-5635-bf55-912178899183",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "offline maps and closure alerts. The conference is Oct 12",
+    "ts": "1784900733.506468",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ee3588c2-234e-838e-f792-c707bc125cde",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "those two will be in. Fine.",
+    "ts": "1784900788.126939",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a596570c-ba5f-f0e1-8ca4-4691b277ae0d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline asked if we want a 30-day pilot account at no cost, so we can run parallel before committing. Say yes?",
+    "ts": "1784905233.836298",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8634bb24-a115-711f-be58-d7281c338c73",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "yes",
+    "ts": "1784905413.836413",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "eba0b1cf-14b5-da21-ea1a-21fa8856cea8",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "on it",
+    "ts": "1784905457.856797",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3aa52542-ede0-67c8-4927-c3f4f4ee729b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 4 of v3.0.\nGreen: iOS offline maps (download, resume, render), push queue, onboarding assets.\nYellow: Android downloader on Xiaomi, analytics decision (comparison done, pending), paywall pricing (not set).\nRed: none. Reminder that the date is Aug 25 and the freeze is Aug 18.",
+    "ts": "1784908813.741970",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

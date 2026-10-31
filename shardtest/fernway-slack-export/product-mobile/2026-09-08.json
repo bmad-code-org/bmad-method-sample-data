@@ -1,0 +1,657 @@
+[
+  {
+    "client_msg_id": "da45f75f-8b5a-1807-8031-067adba39c39",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android regression prep: Jun's rc build isn't there yet so I'm doing exploratory on b2+. Found: when you download a free third region the sheet opens, but pressing back closes the app on Android 13. Expected: sheet closes, user stays on picker",
+    "ts": "1788858018.995470",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "987f5512-c82c-cd5e-0ec6-b836739bf655",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "system back handled by the sheet host. fixing today",
+    "ts": "1788858609.400652",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8e6c806a-4171-88a3-d956-256e9c4a99ce",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS: verified the free-tier limit across reinstall: the server knows the count. Sign out, sign in, still 2",
+    "ts": "1788862840.656728",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "324b3b7b-325d-cf05-296f-eead9da73a4f",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the count lives in the entitlements table, not on device",
+    "ts": "1788862860.466650",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "444269af-8495-845d-ad97-89182b705a7d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "The 600dp spec is posted: content width 600dp, side margins 24dp min, centered, tablet landscape app bar full width, bottom sheets max 600dp, no two-pane",
+    "ts": "1788865242.353782",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F8B3261D67",
+        "created": 1788865242,
+        "timestamp": 1788865242,
+        "name": "tablet-600dp-spec.pdf",
+        "title": "Tablet 600dp spec",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 540220,
+        "url_private": "https://files.fernway.example/files-pri/F8B3261D67/tablet-600dp-spec.pdf",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F8B3261D67/tablet-600dp-spec.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "85eac3eb-5ddc-16c1-e422-d873d654c097",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I said I'd write this up on Tuesday. Here is the full Plumeline vs Tallyhawk comparison after six weeks of parallel run. Three problems. 1) Offline events: Plumeline queues at most 500 events on device and drops the oldest after that. Fernway is an app people use with no signal for days. In sessions that were offline for more than 6 hours, Plumeline lost on average 38% of events; Tallyhawk lost none (it keeps 5,000 events or 7 days). 2) Deletion: we have EU users, and GDPR erasure requests need a \"delete all data for user X\" call. Plumeline has no delete-by-user-id API until Q4; today it's a support ticket and a manual process. 3) SDK size: 3.8 MB on Android, which is the biggest single SDK in the app.",
+    "ts": "1788872425.319837",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FDADF136B9",
+        "created": 1788872425,
+        "timestamp": 1788872425,
+        "name": "plumeline-vs-tallyhawk-parallel-run.pdf",
+        "title": "Parallel run comparison, six weeks",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03ST8FKP",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 612044,
+        "url_private": "https://files.fernway.example/files-pri/FDADF136B9/plumeline-vs-tallyhawk-parallel-run.pdf",
+        "permalink": "https://fernway.slack.example/files/U03ST8FKP/FDADF136B9/plumeline-vs-tallyhawk-parallel-run.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "scream",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      },
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA",
+          "U03DK9LWE",
+          "U03TB4XQ2"
+        ],
+        "count": 4
+      }
+    ],
+    "thread_ts": "1788872425.319837",
+    "reply_count": 21,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03ST8FKP",
+      "U03WA5YGD",
+      "U03JH2ZVA",
+      "U03DK9LWE",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1788962745.052196",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788873013.611001"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788873603.855526"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788873926.905851"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788874204.762151"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1788874846.677809"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788874962.534684"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788875443.559127"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788876053.833308"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788876328.200407"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788876659.054544"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1788877226.327768"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788877509.281476"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788877840.976913"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788958849.900695"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788959719.507039"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788959799.096125"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788960054.535390"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1788960333.625773"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1788961834.174003"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1788962438.417490"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1788962745.052196"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "91d7ebb5-638c-8360-bbb1-85cd9e666cbf",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Thank you, this is a real write-up. What do you recommend?",
+    "ts": "1788873013.611001",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "a9ddac13-8e11-229d-f60b-17e8f5c5f60a",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Honestly, I wanted Plumeline. I'm not recommending it for v3.0 anymore. The offline issue goes to the core of what we need to measure for offline maps, and the deletion gap is a compliance risk for us. I recommend we keep Tallyhawk and negotiate the renewal hard. Tallyhawk knows we looked",
+    "ts": "1788873603.855526",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "7094fe04-b31d-6760-4caa-568062bd51dd",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "How hard can we negotiate? They quoted +38%",
+    "ts": "1788873926.905851",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "53d20b86-f43d-1918-1ba4-93899946ba63",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I told them Aug 20 we were considering leaving. They're motivated. I'll try for flat or single digits. They have until Oct 15 to make us an offer",
+    "ts": "1788874204.762151",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "56b66607-f71b-4529-8377-4cea54743262",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Tomas, the pack Verifying state: Can it show the pack index \"3 of 12\"? The big bars looked too long",
+    "ts": "1788874237.128388",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "50093d70-c7ff-0530-70fa-fd6c6aa35c52",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yes. text \"Checking pack 3 of 12\"",
+    "ts": "1788874506.239471",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "22cdd536-b64a-197a-e558-4bc71a627876",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Technical view: because I wrapped the SDK in `Analytics`, removal is a day. Delete the Plumeline provider, remove the dependency, drop the 3.8 MB",
+    "ts": "1788874846.677809",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "967e5fb0-6cc9-e7a3-9b81-e1db54366baa",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "removing 3.8 MB from the Android app makes me happy",
+    "ts": "1788874962.534684",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "fb385810-93cd-af04-dd8f-180baa66d51c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Let me sleep on it. Decision tomorrow",
+    "ts": "1788875443.559127",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "0ecb8f85-879b-e1ec-fc09-4c6abd3b6a8d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Question: do we know what Plumeline does with events older than the queue window when it comes back online, replays the 500 newest, and the oldest are lost? Or the reverse?",
+    "ts": "1788876053.833308",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "7404fecc-0256-6a42-f1bc-a0ecbeaebac0",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "oldest are dropped. So the beginning of a long offline session, which usually contains the \"download complete\" and \"open map\" events, is exactly the part that's lost. That's the worst case for us",
+    "ts": "1788876328.200407",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "6786aeac-0af6-3546-3d6d-4e977461deab",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "oh that's terrible",
+    "ts": "1788876659.054544",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "534d566f-1822-ae1e-4bd5-2a7897777ee6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "and the deletion API? What did they say?",
+    "ts": "1788877226.327768",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "7e42224d-57f6-4072-07c8-cd2eafe67f5d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "\"on the roadmap for Q4\". Support ticket in the meantime, 5 business day SLA. Under GDPR we have a month, but our own policy page says \"within 7 days\"",
+    "ts": "1788877509.281476",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "90824f6f-aa56-5539-2dd8-bd22bdecd5f1",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "then (2) alone is a blocker",
+    "ts": "1788877840.976913",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "640f500c-1a45-715c-33fc-fd5cdcc07339",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Exploratory on Galaxy Tab A7 (Android 13) with b2+: fine in portrait, the landscape app bar is too tall. Will recheck on the rc",
+    "ts": "1788879653.334860",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

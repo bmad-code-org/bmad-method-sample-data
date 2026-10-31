@@ -1,0 +1,828 @@
+[
+  {
+    "client_msg_id": "cf2926d5-70ed-9a8c-8585-da4fd5f8235c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "morning. is the 2.8.3 hotfix still going out today or did that slide?",
+    "ts": "1782891667.336003",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3e1d6da6-961a-878b-0950-a0f0c9567ae3",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "slid to tomorrow I think, waiting on the store screenshots fix",
+    "ts": "1782892352.998554",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f84fd35a-f438-53b1-1814-f8435ca2c4c5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Onboarding revamp, first thoughts before I draw anything. Today's onboarding is 7 screens and 38% of new installs never reach the end. The goal for 3.0: get people to a first saved route or first downloaded region in under 90 seconds. I'd cut it to 4 screens: what Fernway is, pick your home area, pick what you do (hike, run, ride), and a \"get started\" with two big buttons. All permission asks (location, notifications) move out of the carousel and appear in context.",
+    "ts": "1782894616.716159",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "reply_count": 9,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03IM6CTB",
+      "U03PR7RMN",
+      "U03JH2ZVA",
+      "U03ST8FKP"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1782913837.044907",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1782895505.484381"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1782895829.363746"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1782911434.867074"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1782912350.551918"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1782912652.557071"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1782912666.854104"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1782913217.312173"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1782913502.085454"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1782913837.044907"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "d2a2c39b-5df0-37da-44a0-4e87329824bd",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Strongly in favor of asking for location in context. Today we ask on screen 2 and then 31% say no and the map is useless",
+    "ts": "1782895505.484381",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "7196b39d-51c4-f558-89af-bd5cda2b79d5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "exactly. Pre-prompt explains why, then the system sheet",
+    "ts": "1782895829.363746",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "e993dbe0-4901-09c1-fe95-b2d434b51522",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "(not joined yet but reading along via the digest) Board prep is in two weeks. I need three things from mobile for the deck: the v3.0 date, the Pro story in one sentence, and one number that shows momentum. Priya, can you give me the draft by the 10th?",
+    "ts": "1782900056.070541",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "44967376-a33c-9168-575e-321c591ee3be",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes. The date is being discussed. I'll give you the sentence",
+    "ts": "1782900948.359355",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1cade807-7aad-2446-0f7b-a6b3ebf7c6cb",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Questions. (1) where does the notifications permission appear? (2) is \"home area\" a region download in disguise?",
+    "ts": "1782911434.867074",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "a4097706-1f7a-1b19-d80d-5a27c0892f3b",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "(1) after the user saves their first route, with a pre-prompt: \"Want to hear if this trail closes?\" That's when the ask is valuable. (2) Yes, kind of. Picking a home area offers a download of that region, which counts as the first free region",
+    "ts": "1782912350.551918",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "170f26d5-ab5f-5050-1e0e-4eaea5b4a0f7",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I like both. The free region logic is <@U03JH2ZVA>'s `maxOfflineRegions`, so keep it in the entitlements, not in the onboarding code",
+    "ts": "1782912652.557071",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "7d211be2-8b83-cc0a-e30d-fcd055e353ba",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "ok, the onboarding download goes through the same code path",
+    "ts": "1782912666.854104",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "63ef0635-2675-4188-d79c-9be6e73e97fb",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'd love to run this as an A/B but we don't have the traffic for it. 600 new installs a day isn't much",
+    "ts": "1782913217.312173",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "d9f4df51-af48-1296-0f60-3c4649354fac",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "agreed, no A/B. We'll compare before/after cohorts",
+    "ts": "1782913502.085454",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "d53b8a7c-2325-03a5-7213-a3ded1d11e41",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "OK, direction approved: 4 steps, permissions in context, notifications pre-prompt after first saved route. Ines, go draw",
+    "ts": "1782913837.044907",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03IM6CTB",
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1782894616.716159",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_add",
+    "user": "U03PR7RMN",
+    "bot_id": "B05CI1234A",
+    "bot_link": "<https://fernway.example/apps/buildbeacon|BuildBeacon>",
+    "text": "added an integration to this channel: <https://fernway.example/apps/buildbeacon|BuildBeacon>",
+    "ts": "1782917912.679636"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_add",
+    "user": "U03PR7RMN",
+    "bot_id": "B05TR5678B",
+    "bot_link": "<https://fernway.example/apps/trackly|Trackly>",
+    "text": "added an integration to this channel: <https://fernway.example/apps/trackly|Trackly>",
+    "ts": "1782917995.108622"
+  },
+  {
+    "user": "U03ST8FKP",
+    "type": "message",
+    "subtype": "channel_join",
+    "ts": "1782918056.235130",
+    "text": "<@U03ST8FKP> has joined the channel"
+  },
+  {
+    "client_msg_id": "4980ccf7-2986-e621-0c6f-d72ab966ff1f",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "hi all, joining so I can stop asking for numbers in DMs :wave:",
+    "ts": "1782918177.631226",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "wave",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03IM6CTB"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "5811a81f-9e23-8657-ecda-eae9eb5bf457",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Kickoff for v3.0, writing this down so it lives somewhere other than my head. Scope as of today:\n• offline maps (download a region, use it with no signal)\n• Trailhead Pass, the Pro subscription\n• push alerts for trail closures\n• onboarding revamp\nEverything else is a 3.1 conversation unless someone makes a very good case.",
+    "ts": "1782918279.584594",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "rocket",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03IM6CTB"
+        ],
+        "count": 3
+      },
+      {
+        "name": "eyes",
+        "users": [
+          "U03JH2ZVA"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1782918279.584594",
+    "reply_count": 7,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN",
+      "U03TB4XQ2",
+      "U03JH2ZVA",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1782918829.616011",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1782918386.822426"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1782918516.575421"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1782918533.767025"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1782918709.806427"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1782918751.788507"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1782918808.252589"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1782918829.616011"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "a9170b9b-bb37-4e5d-2d54-b471512c0497",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Is \"offline maps\" the whole thing or just download-and-view? Because routing offline is a different animal",
+    "ts": "1782918386.822426",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "81a52982-3d4d-0145-8ff0-aa06f1b5fa05",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Download and view plus your own GPS dot and recorded tracks. No offline routing in 3.0.",
+    "ts": "1782918516.575421",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "5c4c32c5-52ad-5410-c6a7-e5725d35acd8",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "ok good. I can live with that",
+    "ts": "1782918533.767025",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "846640b7-92dd-c343-878c-96444e89f71e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Owners so we stop guessing: iOS offline maps is me. Dee has Android. <@U03JH2ZVA> tile server and whatever the backend needs.",
+    "ts": "1782918709.806427",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "48b92a30-d847-d73f-75ee-44d83c970b1c",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "yep. tile server is mine, I already have the planet extract running on the staging box",
+    "ts": "1782918751.788507",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "ee7e0c19-21fa-06b9-2e43-e4fe4340ba1e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "skip lunch :grin:",
+    "ts": "1782918808.252589",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "0c6ac4ba-0051-824d-46c9-efdc2d21a5ff",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Onboarding is mine for design. I'll have flows by Friday... Thursday if I skip lunch",
+    "ts": "1782918829.616011",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1782918279.584594",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "af25a466-d1fc-4b6a-9663-a6d6ecfae60f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Also: <@U03ST8FKP> can you pull the Android vs iOS split and the device breakdown for the last 90 days? I want real numbers before we argue about support matrices",
+    "ts": "1782919200.645039",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5a2c818a-65b6-78b7-c95f-c610bf7bed06",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "on it. will post here tomorrow or Monday",
+    "ts": "1782919265.117115",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2041 passed (ios-unit, android-unit, lint) in 6m 12s · <https://ci.fernway.example/builds/2041|view>",
+    "ts": "1782921738.857436",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-402* Offline maps: region downloader (Android) was created by Priya Raman · <https://trackly.fernway.example/browse/FERN-402|open>",
+    "ts": "1782924000.855340",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-401* Offline maps: region picker (iOS) was created by Priya Raman · <https://trackly.fernway.example/browse/FERN-401|open>",
+    "ts": "1782924006.472497",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-403* Tile server: region extracts and manifest was created by Priya Raman · <https://trackly.fernway.example/browse/FERN-403|open>",
+    "ts": "1782924117.719461",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "c8ec7425-eb57-75a7-85d1-3a73b3ecf2c1",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'm not in this channel yet but saw the kickoff in the standup notes. will join once I have devices sorted",
+    "ts": "1782926131.713390",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3c3766ce-37fe-b45f-7832-29ede90251a6",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "please do :) we need you for the device matrix",
+    "ts": "1782926180.221436",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

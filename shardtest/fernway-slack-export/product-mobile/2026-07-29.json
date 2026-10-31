@@ -1,0 +1,510 @@
+[
+  {
+    "client_msg_id": "43450655-a1e6-f8c2-1ed4-ff017164e932",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "a7 crashes on launch on my iPhone 8 (iOS 16.7.10). stack trace in the thread",
+    "ts": "1785310836.282123",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F82225E88A",
+        "created": 1785310836,
+        "timestamp": 1785310836,
+        "name": "crash-a7-iphone8.txt",
+        "title": "Crash log, a7 on iPhone 8",
+        "mimetype": "text/plain",
+        "filetype": "txt",
+        "pretty_type": "TXT",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 12984,
+        "url_private": "https://files.fernway.example/files-pri/F82225E88A/crash-a7-iphone8.txt",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/F82225E88A/crash-a7-iphone8.txt",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "thread_ts": "1785310836.282123",
+    "reply_count": 9,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03ST8FKP",
+      "U03PR7RMN",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1785332531.678321",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785311742.583729"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785312008.107384"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785312650.277522"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785312726.458234"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785331810.112186"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785332143.064361"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785332448.374558"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785332506.842290"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785332531.678321"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "da1170b0-dd3f-84b6-1a81-7ebf71d8fb3b",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "That's MapLibre native, the new Metal renderer. It hard-requires iOS 17 for the shader path we use. On 16 it dies on init.",
+    "ts": "1785311742.583729",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "6e84213f-2adf-e275-8bc1-979c2f2dc382",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Options: (a) ship an older renderer fallback for 16.x, which is a couple of weeks of work, (b) raise the minimum to iOS 17.",
+    "ts": "1785312008.107384",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "257b8cca-910b-7676-4a99-ba51c8b6f471",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Numbers: iOS 16 or lower is 3.9% of iOS sessions over the last 90 days, falling about half a point per month",
+    "ts": "1785312650.277522",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "48493fcd-6ba7-f471-adb2-69eab1b6ec82",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "That's a small group. And 17 gives us a lot of other simplification.",
+    "ts": "1785312726.458234",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "040f97b0-8bc3-c215-23fc-f62fe96c50e0",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Context for the iOS 17 decision from today's thread, for people who weren't in it: 3.0 will not run on iOS 16 or earlier. 3.9% of iOS sessions were on those versions in the last 90 days. 2.8.x keeps working for them. We'll show a remote config banner in 2.8.3",
+    "ts": "1785322804.900112",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785322804.900112",
+    "reply_count": 1,
+    "reply_users": [
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1785324000.385875",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785324000.385875"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "9ac23958-79da-a18a-482a-743971d56a84",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "thanks. I might have missed that. I was in a meeting, my fault",
+    "ts": "1785324000.385875",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785322804.900112",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "81541a14-e9f7-45b3-8e7c-824e6248e356",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I don't want to spend two weeks on 3.9% of iOS. Decision: minimum iOS version for v3.0 is iOS 17.0. Anyone below stays on 2.8.x. Tomas, bump the deployment target. Ines, please add a line to release notes. Sam, can we show a banner to iOS 16 users in 2.8 telling them updates need iOS 17?",
+    "ts": "1785331810.112186",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03ST8FKP",
+          "U03IM6CTB"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "ba9ebab8-9f3d-3219-c795-c761dbb6fbb5",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "yes, remote config message in 2.8.3. easy",
+    "ts": "1785332143.064361",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "f3c48173-2a8d-f758-2c94-3a633086b6bb",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'll drop the 16.7 phone from the matrix for 3.0 then. Sad. it was my favorite",
+    "ts": "1785332448.374558",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "0fea1efd-c13a-bae9-f322-cbcae0bcd4f6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "keep it for 2.8.x hotfix testing",
+    "ts": "1785332506.842290",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "e8e9387e-1e8c-5b49-4e81-eabe0a3a7dcc",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "oh right. kept",
+    "ts": "1785332531.678321",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785310836.282123",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "96771b84-f232-69ec-e814-a6bcaf03d340",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "and the Info.plist 14.5 leftover is gone too, everything says 17.0",
+    "ts": "1785333040.112484",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2071 passed (ios-unit, android-unit, lint) in 6m 3s · <https://ci.fernway.example/builds/2071|view>",
+    "ts": "1785339032.329781",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "361633b5-65ff-00ee-509d-e34401ef6df8",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The favorite iPhone 8 is retired from the 3.0 matrix. It will have a small ceremony. Tomas, you may speak",
+    "ts": "1785340813.322842",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f2a4837e-a78a-c921-55c9-dd84deb30c06",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "We thank the iPhone 8 for its service. May it forever run 2.8",
+    "ts": "1785341107.271983",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "salute",
+        "users": [
+          "U03OV1NHS",
+          "U03IM6CTB",
+          "U03DK9LWE"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "8e4db1cc-fbe0-fc5f-9bd3-54926551e5fb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the onboarding illustrations are final. 12 screens, one per carousel step plus the permission pre-prompts",
+    "ts": "1785341417.617676",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F6B0303372",
+        "created": 1785341417,
+        "timestamp": 1785341417,
+        "name": "onboarding-illustrations-final.zip",
+        "title": "Onboarding illustrations final",
+        "mimetype": "application/zip",
+        "filetype": "zip",
+        "pretty_type": "ZIP",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 7392841,
+        "url_private": "https://files.fernway.example/files-pri/F6B0303372/onboarding-illustrations-final.zip",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F6B0303372/onboarding-illustrations-final.zip",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  }
+]

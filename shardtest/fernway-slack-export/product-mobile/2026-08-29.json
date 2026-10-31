@@ -1,0 +1,44 @@
+[
+  {
+    "client_msg_id": "b9cdc9f5-4094-d0a3-0fca-f57f0ae1b2b9",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Saturday: using the closure callout draft on a trail near Sintra. A real closure on the \"Peninha\" route: the callout worked and the text is cut off at 40 chars. \"Reported by Parques de Sin...\" ",
+    "ts": "1787994022.680713",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8924611c-24df-12bf-0409-c1c9c615aed1",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll shorten the name on the server",
+    "ts": "1787994621.063947",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

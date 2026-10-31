@@ -1,0 +1,420 @@
+[
+  {
+    "client_msg_id": "5fdf2b7e-8572-1e34-540f-63fceb3802bd",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "morning. working on estimate for Tuesday, finishing the resume logic first so I don't guess",
+    "ts": "1783928132.272404",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9e860d30-49ac-4baa-0ddb-b520770fe90d",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "pushed `/v1/regions/manifest`. returns bounding box, byte size, tile count and sha256 per region",
+    "ts": "1783933828.967756",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3c31a290-9f14-380f-936b-0b7d74ffbf98",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "nice, that unblocks my size estimates",
+    "ts": "1783933931.447459",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c1e1e200-f142-d7eb-cfef-b2ce8d787a44",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "GPS dot smoothing question. The raw location jitters 5 to 10 metres on foot. Options: Kalman filter in the app, or the system's own smoothing. I tried a Kalman filter with a 5-sample window, which works but lags by two seconds at walking speed",
+    "ts": "1783935655.890649",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "reply_count": 5,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03TB4XQ2",
+      "U03IM6CTB",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1783938312.807132",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783936520.440214"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783937402.513705"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783937715.625624"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783938011.460824"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783938312.807132"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "24475dc0-9c45-c545-d59c-171337e97efb",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android's fused provider already smooths. What I see is it snaps. I'd skip our own filter on Android",
+    "ts": "1783936520.440214",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "0965ef1c-da34-d9cd-a8b1-912ee7c0c3d0",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "OK so only on iOS. And only when the accuracy value is poor",
+    "ts": "1783937402.513705",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "b9f1562b-901b-24ff-fa1f-3b18e601df5e",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "can the dot show an accuracy circle? Like the platform maps do",
+    "ts": "1783937715.625624",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "aabad11a-691d-5998-be29-739c0ec71401",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yes, I'll add it, it explains the jitter to users",
+    "ts": "1783938011.460824",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "4da23737-603b-538b-80b4-a1b88e6d501a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "good. ship it if cheap",
+    "ts": "1783938312.807132",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783935655.890649",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7fddcd20-6273-8df2-d8f4-c3b00b08a2b4",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "device matrix is in the wiki: 6 iPhones (iOS 16.7, 17.5, 18.x), 8 Android (Pixel 6/7/8, Galaxy S21/S23, Xiaomi 13, Moto G, a tablet)",
+    "ts": "1783947953.764336",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0f42ceeb-68af-a881-a21a-12277df68b4f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "the tablet is a Galaxy Tab A7. Please tell me it's worth keeping",
+    "ts": "1783947990.986805",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0ee64630-46b9-bfab-f094-6298d5f31ced",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "for now yes :)",
+    "ts": "1783948204.681052",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7fcc46b7-0ad6-4bb6-9abf-fcff66b4fef3",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Remind me why Fernway shows elevation gain in feet for US users and metres for others? Is that a setting? I found three places that do the conversion differently",
+    "ts": "1783951246.290461",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "20ee71a1-59e2-664c-7278-c57a8c707ec2",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "there's a units setting, default by locale. The three places are all my fault. I'll centralise it",
+    "ts": "1783951830.666994",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2ae7443a-678c-2937-ba35-fa11abd1cfe1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "actually, shared formatter: `UnitFormatter`. Android has the same, so I'll write the spec and Dee mirrors it",
+    "ts": "1783952458.036686",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e63f667c-97d9-0905-f42f-67cfe00aeef4",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "yep",
+    "ts": "1783952758.321236",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3a0cef35-d00e-d270-139c-46e492a480da",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "FYI Plumeline emailed me (a newer analytics tool). Not doing anything about it yet but the pitch is interesting",
+    "ts": "1783957517.948140",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2055 passed (ios-unit, android-unit, lint) in 6m 9s · <https://ci.fernway.example/builds/2055|view>",
+    "ts": "1783958551.389108",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  }
+]

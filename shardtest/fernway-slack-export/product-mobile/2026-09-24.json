@@ -1,0 +1,280 @@
+[
+  {
+    "client_msg_id": "ee5234b4-d9d6-e843-f00d-3308a9c300c2",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android regression, tablet class: 23/23 pass on A7 and A9 (the A9 arrived Tuesday). The closure report flow with a docked keyboard works",
+    "ts": "1790240434.414774",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "98b72e11-a475-18e4-77b8-ffd8dd717eed",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "thank you Oskar. Lovely",
+    "ts": "1790241013.647362",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "abec90a3-22be-493c-36e3-0a6d33e2658c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Reminder: all-hands is Thursday Oct 8, after the release. Wren will cover 3.0",
+    "ts": "1790247636.396742",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "442f7548-8b9d-4117-9b15-937826bb4d30",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Tallyhawk update. After weeks of back and forth: they cap the renewal increase at 12% (not 38%) if we sign by Oct 15, with a 12-month term. I tried flat. They won't. I recommend we take 12%. I own the contract and I'll sign after Wren OKs. I also want the data export clause: we can export raw events on request, since I now know what happens when you can't leave",
+    "ts": "1790254848.083647",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03WA5YGD",
+          "U03PR7RMN"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1790254848.083647",
+    "reply_count": 4,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03ST8FKP",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1790256127.181482",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1790255722.750528"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1790255803.653408"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1790256044.166744"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1790256127.181482"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "74caea6a-1643-5140-5c5d-117589c27de7",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "12% I can live with. Thank you, Sam. Sign before Oct 15, you decide the timing",
+    "ts": "1790255722.750528",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790254848.083647",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "ff4451be-c617-8933-9967-2b807e82b7de",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll sign once the release is out, as a safety margin, but before the deadline",
+    "ts": "1790255803.653408",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790254848.083647",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "45c5dcd7-532a-1501-1fc4-e59291b6a2fc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Good. And it means we keep the wrapper so a switch is cheap if the next renewal is silly",
+    "ts": "1790256044.166744",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790254848.083647",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "3ff322b5-ae87-ed9a-9ad7-8810ecf737e9",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "exactly",
+    "ts": "1790256127.181482",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790254848.083647",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "e2dcaf72-9280-1e2b-807e-c1dc35905fd3",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android regression: 112 of 172 run, 108 pass. The tablet landscape margin was fixed in rc1b",
+    "ts": "1790259613.673247",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "67578e48-5aff-ffa7-22ad-bff5d36bfdc2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "rc1b is up",
+    "ts": "1790260827.199494",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a5a58023-b225-16ad-9749-1d2a17c7a5ac",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Reminder that iOS 3.0 is manual release (we choose the day). Apple lets you set \"release after approval\" or \"manual\". Manual.",
+    "ts": "1790262039.230512",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

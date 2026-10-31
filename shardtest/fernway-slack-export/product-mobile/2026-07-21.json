@@ -1,0 +1,500 @@
+[
+  {
+    "client_msg_id": "aaf0978a-cd3d-8f6c-e7ec-f0f9df857824",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "quick one: Which minimum iOS version are we on again? Right now the project says 15.0 and I'd like to know if I can drop some availability checks",
+    "ts": "1784619007.522739",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2846b377-5a9d-8add-ef03-a163f603ab5a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "project file says 15.0, but the Info.plist for the extension says 14.5. that's a leftover",
+    "ts": "1784619689.600385",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "750a5469-97a0-a11a-e253-e46ee95af3d4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "ugh. will clean up, but the real question stands for later",
+    "ts": "1784619759.845039",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e812b1d3-0a12-99ba-5035-f509189b2e69",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Closure timezone bug of the day: ranger feed timestamps are local to the park. A park near the date line (the Pacific island park they sent as a sample, Hana'ole) had `startsAt` that the server parsed as UTC, so the closure appeared 10 hours early. Fixed by mapping parkId to an IANA zone, falling back to the park centroid timezone",
+    "ts": "1784628043.063048",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "reply_count": 5,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03JH2ZVA",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1784630195.313419",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784629239.323046"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784629547.038918"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784629851.626607"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784630132.354831"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784630195.313419"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "04adf221-9a29-d9a0-69c6-1c911e5d4339",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "good catch. Did anyone get a wrong alert?",
+    "ts": "1784629239.323046",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "9513cdbe-25e2-ca89-b929-c7d6b9f10022",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "only staging. No users",
+    "ts": "1784629547.038918",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "f5e98dab-db5e-2036-e073-6a4158bd97f3",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "DST: what about closures starting at 02:30 on a DST change day?",
+    "ts": "1784629851.626607",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "f72976aa-f2ac-6165-ed6a-1436dafc1046",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I have a test: skipped hour resolves to the next valid time. Nobody schedules closures at 02:30 on DST day. Right?",
+    "ts": "1784630132.354831",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "5accd67e-ccb0-e269-4895-376d54e623e1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "it's rangers. Someone will",
+    "ts": "1784630195.313419",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784628043.063048",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "52b1402a-05a7-23eb-749f-60835ca6613a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decision on Android tablets after reading all of this and talking to Wren: we drop Android tablet support for v3.0. The Play listing will be phone-only. No tablet-specific layouts. Tablet users stay on 2.8.x. We can revisit for 3.1.",
+    "ts": "1784639710.162365",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03DK9LWE",
+          "U03TB4XQ2",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "836a0b8f-ed91-cd11-5852-d77586f62c39",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Thank you. That gets me the two weeks back for the foreground service and downloader",
+    "ts": "1784639857.545854",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "8bda7ebf-803c-366f-bb65-38b2765d20cd",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the three tablet frames are deleted from my Figma :broom:",
+    "ts": "1784639893.455670",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "dcd1a71c-2643-3551-e6d7-1a21604d103f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Writing the decision up for the record since it's in a thread: Android tablets are out of v3.0. Reason: tablets are 0.6% of sessions, no tablet-only payers, and the work costs about two weeks of Android time. Revisit for 3.1. Dee will configure the Play Console device catalog to exclude tablets when we upload the 3.0 build.",
+    "ts": "1784640639.353760",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03DK9LWE",
+          "U03ST8FKP"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "9d41e3e3-b99f-2c0f-fdab-485450ff3e30",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll note it in the support matrix doc",
+    "ts": "1784643029.628278",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f420f2d3-f4bd-bbf0-268a-1f003ffec9db",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "A process reminder following the tablet decision: when a decision is made in a thread, I (or the owner) write \"Decided:\" at the start of a message and copy it into the decision log in the wiki. Today's tablet one is in",
+    "ts": "1784646018.033546",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "pushpin",
+        "users": [
+          "U03IM6CTB"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "client_msg_id": "2f678e0e-0d2c-6f3f-1f3f-1f2f8a9ecc8c",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server side: signed URLs for region downloads expire after 10 minutes. downloader should refetch the manifest on 403",
+    "ts": "1784647214.712457",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f07c4052-f6df-b1f0-ccbc-f815ff75a83d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "got it",
+    "ts": "1784647305.073884",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2064 failed (ios-ui-tests) in 11m 2s · <https://ci.fernway.example/builds/2064|view>",
+    "ts": "1784648435.419546",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "9bf59a2f-ca0c-66dd-fdb8-7c09b34af502",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "snapshot flake in onboarding, Ines's new assets. rerunning",
+    "ts": "1784648522.205990",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2065 passed (ios-unit, android-unit, lint, ios-ui-tests) in 12m 6s · <https://ci.fernway.example/builds/2065|view>",
+    "ts": "1784649341.967216",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  }
+]

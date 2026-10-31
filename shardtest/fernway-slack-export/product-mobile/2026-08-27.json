@@ -1,0 +1,319 @@
+[
+  {
+    "client_msg_id": "225363c7-7687-be9a-dbe6-e2ab277703bb",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Offline map cleanup (low disk eviction) merged",
+    "ts": "1787815840.421735",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8bdf0796-d9ea-7739-37e8-acc9c9b3bbb2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Ranger federation asked if we can show closure notes in the map callout. 40 characters from the feed. Easy for me, UI is Ines's call",
+    "ts": "1787817025.023775",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bc42349d-1161-6ca2-d1bb-441474ee48d4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Another nit for the group: do we want the app to ask for a review (SKStoreReviewController) at all in 3.0? My vote: after the first completed offline hike, never earlier",
+    "ts": "1787823015.122195",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1ef3aa42-213d-7fb2-4246-1ca73d10fa57",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes, after the first completed offline hike. And only once",
+    "ts": "1787823624.921303",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "95f7b809-0084-a8b0-6837-43b3052bca04",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "and never after a closure alert, that's a bad moment",
+    "ts": "1787823915.990200",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1ba105b3-5d1e-b87d-a270-a437d3b04e7f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "agreed",
+    "ts": "1787823979.624546",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "044ea17a-618f-76e8-3c55-4bddf240c931",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "out tomorrow afternoon. Tomas covers the pipeline",
+    "ts": "1787828400.963165",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c93a7df1-475b-a1ac-4ce7-eff7a06afbd1",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "callout design draft, with the closure reason and \"reported by\" line",
+    "ts": "1787836235.752265",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FA522A9176",
+        "created": 1787836235,
+        "timestamp": 1787836235,
+        "name": "closure-callout-draft.png",
+        "title": "Closure callout draft",
+        "mimetype": "image/png",
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 214331,
+        "url_private": "https://files.fernway.example/files-pri/FA522A9176/closure-callout-draft.png",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/FA522A9176/closure-callout-draft.png",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "ab30be50-e9f1-6f45-c5f0-eedd28c291ba",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Great. 3.0 if it's cheap, otherwise 3.1",
+    "ts": "1787837121.707862",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8017648a-d84c-005b-7452-ccbe4f7e4e94",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "cheap for iOS (an hour). Android?",
+    "ts": "1787837426.354199",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bec7ca87-e395-9a1c-510b-2907e1613487",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "cheap",
+    "ts": "1787837706.713166",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9c264463-a482-c198-40db-03fc24ffe3ab",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "then it's 3.0",
+    "ts": "1787838349.968724",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6dcc2269-f279-a65c-a9c0-5809633a6eb6",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "The pre-prompt for notifications. Final copy: title \"Want to hear if this trail closes?\", body \"Fernway can notify you about closures on your saved routes. You can change this any time.\", buttons \"Turn on alerts\" and \"Not now\". The system sheet only appears after \"Turn on alerts\"",
+    "ts": "1787839212.580122",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "users": [
+          "U03TB4XQ2",
+          "U03PR7RMN"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

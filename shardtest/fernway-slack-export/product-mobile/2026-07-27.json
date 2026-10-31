@@ -1,0 +1,513 @@
+[
+  {
+    "client_msg_id": "b8c28409-4161-8530-cda8-d3a1b94f24dd",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Weekend hobby: ran the downloader against a 1.8 GB Sierra Nevada region on hotel wifi in Munich. 11 minutes, no errors",
+    "ts": "1785137406.890056",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "674358a9-be59-3fc5-8378-1a61eb698790",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I'm jealous. mine times out at 4 min on a flaky connection",
+    "ts": "1785137533.243572",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8315e483-844d-65b7-4069-b009af8851a9",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "actually, scratch that, found it. my retry has a hard cap of 3",
+    "ts": "1785137580.098642",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "afff81b9-14fb-ea56-6bb6-db7de9da7c5a",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "want me to change the server to 429 rather than 503 on rate limit? 503 triggers the CDN's own retry",
+    "ts": "1785138056.477172",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "909cd1f4-5ca2-cc6a-0352-24510c5774d8",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "yes please, 429 with Retry-After",
+    "ts": "1785138161.347493",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e12d5b5e-ffa1-1ad6-5420-40e61a6fc37f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Battery test results for the tracks recorder. 2 hour recorded hike on iPhone 15: 11% drain with the map on and screen dimmed, 6% with the screen off. On the iPhone 12, 14% and 8%. That is better than the 2.8 numbers by about 2 points because I batch the location updates now",
+    "ts": "1785143453.662529",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785143453.662529",
+    "reply_count": 4,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1785146135.700415",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785144651.748247"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785145535.122309"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785145857.470128"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785146135.700415"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "5d233c9e-6ad1-8121-492f-b0b3928fdb02",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Pixel 7, same 2 hours: 9% screen on, 5% off. The Galaxy S21 is worse (15%) because the fused provider requests every second. I'll lower that to 2 seconds while walking",
+    "ts": "1785144651.748247",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785143453.662529",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7498c374-e80e-d019-66eb-b6e2ade2e6fa",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Do users notice the difference between 1 and 2 second updates?",
+    "ts": "1785145535.122309",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785143453.662529",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "69336260-a9e5-322f-7209-5e56d4a851a0",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "no, I'd be surprised",
+    "ts": "1785145857.470128",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785143453.662529",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7947c28e-ad02-8519-80a0-f8112cb4af3a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "then yes, 2 seconds",
+    "ts": "1785146135.700415",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785143453.662529",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "a76fc84c-25bb-140e-cc78-18be12576b8f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Copy review for the region picker. Current strings: \"Download region\", \"Choose area\" (I removed the second), \"Estimated size\", \"Download over Wi-Fi only\", \"Cancel\", \"Pause\", \"Resume\", \"Delete region\". I'm adding \"Checking your download\" later. Anything that reads wrong to you?",
+    "ts": "1785150056.109062",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785150056.109062",
+    "reply_count": 3,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03OV1NHS",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1785152123.410902",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785151212.489964"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785151824.081802"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785152123.410902"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "f8b1c9d8-1a62-c781-b0f5-7dc60556b2f6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "\"Download over Wi-Fi only\" is a setting, so it should be a toggle label, not a button. Otherwise fine",
+    "ts": "1785151212.489964",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785150056.109062",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "d2479db5-e74e-714b-9ee8-4d937745f37f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "\"Delete region\" should confirm and say the size you free: \"Free up 1.2 GB?\"",
+    "ts": "1785151824.081802",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785150056.109062",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "de6e4951-2adf-1e9b-316d-eaf62f5fc1f0",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "yes to both",
+    "ts": "1785152123.410902",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785150056.109062",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "008d6e84-2a36-4eb1-25d6-295b00771c44",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline pilot account is live. I sent the SDK keys to Jun and Tomas and Dee in a DM",
+    "ts": "1785157826.572536",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fce39bc6-91e4-d912-1445-144a4f9fbcce",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "integrating the iOS SDK in a branch",
+    "ts": "1785158450.875045",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a2d173f2-d817-2838-77cb-6482a41aeafa",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "End of July is coming. <@U03ST8FKP> is the recommendation ready? Wren asked for one",
+    "ts": "1785160854.888529",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785160854.888529",
+    "reply_count": 2,
+    "reply_users": [
+      "U03ST8FKP",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1785162121.370046",
+    "replies": [
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785162042.192314"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785162121.370046"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "12c9577a-3297-2deb-e178-7214ec5396cc",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Writing it up. Short version: switch to Plumeline, run both tools in parallel through beta 2, cut over at launch",
+    "ts": "1785162042.192314",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785160854.888529",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "e59b2c94-f614-a796-2617-919561ad4817",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Post it tomorrow and I'll ask for decision there",
+    "ts": "1785162121.370046",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785160854.888529",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "9eec7397-b26d-1408-e50b-a4db34cd9d4b",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "drive-by data point: 17% of our monthly actives record a track at least once a month",
+    "ts": "1785162602.373945",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

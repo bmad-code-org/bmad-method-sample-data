@@ -1,0 +1,340 @@
+[
+  {
+    "client_msg_id": "fa5fe82b-61ac-76e5-c355-40a6f45c98bb",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "quiet Friday. Release notes final, store assets uploaded, TestFlight external review passed for b3",
+    "ts": "1790321457.995053",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fa88e32d-9abb-3242-323e-d2160321ba11",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "something to look at on Monday: `PrivacyInfo.xcprivacy` flagged a reason for `UserDefaults` that Apple validation doesn't like (CA92.1 vs C617.1). Replacing it. Not blocking",
+    "ts": "1790326835.318592",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "951ee644-ad33-e1b2-6244-0f724469f68a",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Standup: event schema CI check merged, Tallyhawk renewal at 12%. Next: dashboards for v3.0 events",
+    "ts": "1790330422.016150",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8c92b717-b99e-020d-9199-d26e81d28f27",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. v3.0, 11 days from release.\nGreen: iOS (rc2 frozen, regression complete), analytics (Tallyhawk, Plumeline gone, CI schema check), tablets (600dp cap in), closure alerts, release notes.\nYellow: Android regression (112/172), Play Billing restore (FERN-488), staged rollout config.\nRed: none.\nNext week: QA sign-off Monday Sep 28, store submissions Tuesday Sep 29. Release Oct 6. I will not be moving it again.",
+    "ts": "1790341227.032983",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "muscle",
+        "users": [
+          "U03JH2ZVA",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1790341227.032983",
+    "reply_count": 1,
+    "reply_users": [
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1790343035.152919",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1790343035.152919"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "eab0d696-9b32-c4cd-1559-fcc12de270d9",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I appreciate that last line. Everybody has worked hard",
+    "ts": "1790343035.152919",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790341227.032983",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "b07a62cb-a9bd-a93e-1811-5bc92d1d5319",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android regression: 139 of 172 run, 134 pass. Remaining failures are P3 plus the restore flow which Jun just fixed",
+    "ts": "1790344818.838096",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8840512e-ef51-6d28-dab6-065ce0c6e674",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "restore on reinstall is fixed (FERN-488). PR in review",
+    "ts": "1790344841.940287",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5cb3abc8-1608-d471-b909-1461d4c8e021",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "reviewing",
+    "ts": "1790345458.666087",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f475d25e-09f7-7280-d81f-c008865706b2",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "approved, one nit",
+    "ts": "1790346350.282785",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dc8194c8-a61c-3cc2-294c-140bc61ddb60",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "merged",
+    "ts": "1790347218.776036",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "374e59f5-f548-2b34-2e67-b9b52f85761f",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Android staged rollout plan for Oct 6: 10% on day one, 50% after 48h if crash-free ≥ 99.0%, 100% after 4 days. I'll put it in the runbook",
+    "ts": "1790348402.376288",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-488* Android: Play Billing restore purchases on reinstall was moved from *In Review* to *Done* by Jun Havelock · <https://trackly.fernway.example/browse/FERN-488|open>",
+    "ts": "1790348423.418649",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "40008e21-16ff-dfd3-b5d7-952e1ab53771",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "An all-hands note that matters here: Dee's leave has made everyone think about coverage. I'd like each of you to write a handover doc for your area by Oct 30, so we're never in the \"Jun inherits four weeks of context\" state again. Priya, can you set a template?",
+    "ts": "1790352050.323470",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03OV1NHS",
+          "U03ST8FKP"
+        ],
+        "count": 6
+      }
+    ]
+  },
+  {
+    "client_msg_id": "5abefcf4-f596-30f4-edf6-658f731b0315",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes. I'll draft the template next week",
+    "ts": "1790352616.814717",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

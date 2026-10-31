@@ -1,0 +1,553 @@
+[
+  {
+    "client_msg_id": "3c9f940a-9ea5-2591-4dae-7f5abf515e12",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Morning all. Beta 1 is tomorrow. Build `3.0.0-b1` is cut from `main` at 16:00 UTC today and goes to TestFlight tomorrow once Oskar's smoke tests pass.",
+    "ts": "1785741913.623914",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6dc374dc-77a6-4b04-f614-3989930278f4",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "smoke test starts as soon as the build lands. I have coffee and 14 devices",
+    "ts": "1785742289.447823",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "adc6eeb0-3fae-c640-8812-397c69d95d0f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Naming check before I commit it to 40 screens. \"Trailhead Pass\" is the Pro name. Do we say \"Pass\" in short copy, or \"Pro\"? Apple review doesn't care. I care",
+    "ts": "1785747659.946944",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785747659.946944",
+    "reply_count": 3,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03IM6CTB",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1785750030.050298",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785748854.200232"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785749141.683837"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785750030.050298"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "cc1628df-4ef2-1708-176d-a0a7da03da13",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Name is Trailhead Pass. Short form \"Pro\" is fine in the UI chrome (badge on a feature), \"Trailhead Pass\" everywhere a person buys",
+    "ts": "1785748854.200232",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785747659.946944",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "56912d62-cea1-ebbc-fe85-1de513650d02",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "good, that's what I assumed",
+    "ts": "1785749141.683837",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785747659.946944",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "6d1a69b1-5b6c-dde5-5e50-f67893a3f3bd",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I like \"Pass\", it sounds like a ticket into the mountains. Keep it",
+    "ts": "1785750030.050298",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785747659.946944",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "cb69ad8c-31f3-0e86-c351-ca70c49d5b58",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "tangent: our Play listing title is 30 chars max. \"Fernway: Trails &amp; Offline Maps\" is 30 exactly",
+    "ts": "1785751818.096514",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0957f6a7-ea6c-1b18-b4f4-480d5d115c51",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "lucky",
+    "ts": "1785751870.684533",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8300b432-4a1e-d8e3-5722-5d3a52c67244",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "July numbers. Monthly actives 121k (+2.5%). Installs 640/day. Day-30 retention 17%. iOS ratings 4.5 (3,170), Play 4.2 (1,911). Support tickets 188, of which offline related 36 (19%). Waitlist: not started yet. Budget: we spent about 30% of the quarter's paid acquisition budget; I'm holding the rest for launch",
+    "ts": "1785753028.489909",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "470543be-e739-6cd8-0712-6889ac177bae",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "standup: tab bar fix, region sheet states, accessibility pass. Question: ok if I post design review notes in the thread under Friday's recording, instead of Slack messages?",
+    "ts": "1785754826.266351",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0a914d57-1e68-75b2-8343-432a8751550b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes, thread under the recording",
+    "ts": "1785755402.583503",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1c30d7dc-fe71-6731-1a03-a62baeb6a6e7",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Ownership check before beta. Writing it down so nobody is guessing who to ask:\n• iOS offline maps: Tomas\n• Android offline maps and the Android downloader service: Dee\n• Tile server, region manifest, closure ingest and push queue: Jun\n• Analytics SDK wrapper: Jun. Event schema, dashboards, vendor contract: Sam\n• Onboarding and paywall design, store listing: Ines\n• Paywall implementation: Tomas (StoreKit 2), Dee (Play Billing), Jun (entitlements API)\n• Pricing and what is free vs Pro: Wren\n• QA and the beta test plan: Oskar\n• Release management, App Review and Play submissions, final go/no-go: me\nShout if something is wrong or missing.",
+    "ts": "1785762643.922072",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03ST8FKP",
+          "U03OV1NHS"
+        ],
+        "count": 6
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1785762643.922072",
+    "reply_count": 5,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN",
+      "U03JH2ZVA"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1785764519.264798",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785763807.720809"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785763943.904139"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785764432.715503"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785764484.307059"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785764519.264798"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "c10f5a73-6cb9-67e6-700c-0caba0bbed04",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "one correction: I'd like to own go/no-go with Priya, not just Priya. But Priya runs the process",
+    "ts": "1785763807.720809",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785762643.922072",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "4d1c781e-94c4-ee6e-248a-ce7df2510a89",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "fine, I run the checklist, we decide together",
+    "ts": "1785763943.904139",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785762643.922072",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "2bd4bb78-eb52-c8f3-a75f-2f0fd922c340",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'm on four lines in that list. Is that normal?",
+    "ts": "1785764432.715503",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785762643.922072",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "33b3f57a-2a84-d814-ce99-9bec26f9f1bc",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": ":sweat_smile:",
+    "ts": "1785764484.307059",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785762643.922072",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "d42a39e2-b9ea-1e59-54cf-d9958228cfb0",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "it's August, Jun",
+    "ts": "1785764519.264798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785762643.922072",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2080 passed (ios-unit, android-unit, lint) in 6m 20s · <https://ci.fernway.example/builds/2080|view>",
+    "ts": "1785766552.374626",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "7073448e-4622-a513-6316-c525c420e1fd",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Beta process. Reminder: beta feedback goes through the in-app form, bugs go to Oskar, and ideas go to the 3.1 board. Don't file bugs yourself unless you want to chat with Oskar about repro steps",
+    "ts": "1785769243.863042",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* tag `v3.0.0-b1` build #2083 passed (ios-archive, android-bundle) in 14m 37s · <https://ci.fernway.example/builds/2083|view>",
+    "ts": "1785772203.772109",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-431* Offline: resume interrupted pack download was moved from *In Progress* to *Done* by Tomas Beringer · <https://trackly.fernway.example/browse/FERN-431|open>",
+    "ts": "1785774645.458956",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-433* Android: Xiaomi battery optimization prompt was moved from *To Do* to *In Progress* by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-433|open>",
+    "ts": "1785774716.025812",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  }
+]

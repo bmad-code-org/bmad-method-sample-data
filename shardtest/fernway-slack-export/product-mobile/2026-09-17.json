@@ -1,0 +1,267 @@
+[
+  {
+    "client_msg_id": "363e93ea-3ed2-6d1e-a559-7f5d1cab31fe",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS P2s are fixed. rc2 in a few hours",
+    "ts": "1789630509.435023",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3326b261-5d83-d695-5199-c870eb004815",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "iOS regression day 4 of 5. 3 failures so far, all P3",
+    "ts": "1789632941.654052",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "86e3c580-fbc0-08f7-c705-c0b79d054e10",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "iOS regression, day 4 of 5: 150/172 run, 146 pass. The 4 failures were P3. No new storage failures at all in 52 offline cases for 4 days. I am cautiously happy",
+    "ts": "1789635610.107599",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1ce99448-ad5d-af33-50fe-e4bd9d26a25f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Release notes draft is in the wiki. The sentence \"Tablets are supported with a simple layout in 3.0\" is Priya's wording",
+    "ts": "1789642855.864710",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "44aa0011-39dd-9166-b984-2f152bde6e8e",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Heads up that the Tallyhawk dashboard needs a refresh for v3.0 events. I need the final event list from Tomas and Jun by the 25th. Jun, can you export the current list from the wrapper?",
+    "ts": "1789650039.575535",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0a7159c7-7fff-3e6e-3920-305c3b104376",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "handover day. Jun and I have a call at 14:00 UTC for the downloader and the notification service. I'll record it",
+    "ts": "1789650331.957700",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6410b37a-ebdf-6d22-e99d-c12926ea3b6b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "event list as a JSON file in the repo `analytics/events.json`. That is the same file the CI schema check reads",
+    "ts": "1789650601.215514",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5523f212-6a76-116d-97b4-b966822e7962",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "recording is a great idea, thank you",
+    "ts": "1789650634.031418",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6dce5a6c-1a85-1a8a-fda7-ac3962530f74",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "call done. Jun asked 41 questions. I answered 38. The other 3 are in the doc as \"ask Tomas\"",
+    "ts": "1789659019.232668",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3ac498b7-1d80-a2bc-9ede-2421c14b1af7",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "ok",
+    "ts": "1789659092.382846",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-488* Android: Play Billing restore purchases on reinstall was moved from *In Progress* to *To Do* by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-488|open>",
+    "ts": "1789659656.570110",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-488* Android: Play Billing restore purchases on reinstall was assigned to Jun Havelock · <https://trackly.fernway.example/browse/FERN-488|open>",
+    "ts": "1789659665.489258",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "e0dbdd29-8c44-3c47-4ff4-d817d4935643",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "cool, I now officially own restore on Android",
+    "ts": "1789660243.784440",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

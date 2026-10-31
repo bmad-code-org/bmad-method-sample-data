@@ -1,0 +1,383 @@
+[
+  {
+    "client_msg_id": "644b8dee-db43-e305-bcf5-09952622fb3a",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS code freeze is today. I merged the last PR. From here on only bug fixes",
+    "ts": "1789111801.487339",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8ea15f14-8303-7eb9-5385-ee8757409fb9",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Triage summary before the iOS freeze. P1 none. P2: 1 (Android landscape tablet clipping on the paywall sheet). P3: 11 iOS, 9 Android. iOS crash-free over the last 7 days of beta 2: 99.6. Android 99.2",
+    "ts": "1789117224.288007",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "11312298-0959-c7df-37aa-2938fd686ab4",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I have to say this clearly: Sep 15 is not happening. The tablet work, the Plumeline removal and QA on the tablet class all landed after the Sep 4 plan. Oskar's regression needs a full week on the freeze build, and App Review needs 1 to 3 days. I'm proposing Sep 29 as the v3.0 store release, with code freeze today for iOS and Sep 18 for Android. Unless someone shouts by Monday, that's the date.",
+    "ts": "1789131615.220855",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03WA5YGD",
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS",
+          "U03IM6CTB"
+        ],
+        "count": 6
+      }
+    ],
+    "thread_ts": "1789131615.220855",
+    "reply_count": 8,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN",
+      "U03DK9LWE",
+      "U03OV1NHS",
+      "U03ST8FKP"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1789136452.502208",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789132227.533712"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789132374.553155"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789132508.539634"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1789133413.831138"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789133515.284831"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1789134604.476413"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789135236.433628"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1789136452.502208"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "7340f342-03f0-d8c0-e235-ba42fe4e0b23",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'll take Sep 29. Board is going to ask why again",
+    "ts": "1789132227.533712",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "3380188d-87db-5421-38e7-2395111d07f3",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "The honest reason is that we decided twice to add scope after the plan: tablets (customer contract) and analytics rollback (compliance). Both are good decisions, they just cost time",
+    "ts": "1789132374.553155",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "212e35e6-1614-9b31-b595-22efa299d95c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "agreed. I'll say that",
+    "ts": "1789132508.539634",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "4308d27c-2283-278a-c2bb-85925667dccb",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Sep 18 for Android is tight but possible. Note: I'm going on leave soon, but let me raise that Monday",
+    "ts": "1789133413.831138",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "48a51421-c8ef-cc65-c681-9a7e619bc530",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "tablet paywall clipping is on my list, today",
+    "ts": "1789133428.807695",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c08d43d0-66b2-dce0-7ee1-d7ba95810dd4",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "please do",
+    "ts": "1789133515.284831",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "02e7c64d-75e7-07db-7c80-f838ef9d9b51",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "From QA: Sep 29 works if Android freeze is Sep 18 and I get five full days. If Android slips, the date slips. I'd put that in writing",
+    "ts": "1789134604.476413",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "5de8e4ee-8692-d792-5e8b-b5bca90db3b2",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "written. This is the risk I'm watching",
+    "ts": "1789135236.433628",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "d458dc0b-b125-b685-ac63-265ce5765054",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "all I'll say about Sep 29 is \"I hope\" :grimacing:",
+    "ts": "1789135849.917253",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dafd72b8-7b72-4cfe-6dde-eca2745729c7",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "waitlist page says \"Sep 15\". I'll leave it until the date is final",
+    "ts": "1789136452.502208",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789131615.220855",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "1134862e-5194-348e-ef22-d67752968091",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 11 of v3.0.\nGreen: iOS frozen as of today, Plumeline removed, tablet 600dp cap in progress, privacy forms, store assets.\nYellow: Android tablet QA, Android handover (Dee's leave planned), the date.\nRed: the date. Sep 15 cannot hold, Sep 29 proposed above.\nDecisions this week: Android tablet support restored (Sep 3), stay on Tallyhawk (Sep 9). I'm sorry for the churn. Both came from facts we didn't have in July.",
+    "ts": "1789140643.513329",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03WA5YGD",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

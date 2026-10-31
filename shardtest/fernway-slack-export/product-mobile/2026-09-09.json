@@ -1,0 +1,374 @@
+[
+  {
+    "client_msg_id": "dde366b6-6537-f8df-878f-a615ee2ac41e",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Pro badge rules for the UI. The badge shows on: hillshade layer toggle, weekend digest setting, region count past 2. Not on closure alerts for saved routes (that one's a Pro feature but a badge would nag)",
+    "ts": "1788944453.341536",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2834326c-9307-6714-5afa-9abd588f5a6e",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "closure alerts for saved routes are Pro, per Wren's Aug 19 split. A badge is fine",
+    "ts": "1788945628.850041",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "345b5a3d-7e5a-e4cc-a0ba-825d44dbbf91",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok badge it is. I wanted to avoid it but consistent is better",
+    "ts": "1788946204.887861",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9506e193-0d1f-24d2-c16d-327fda001a49",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "standup: Plumeline pilot closing, Tallyhawk back to primary. Renewal talk starts today",
+    "ts": "1788951625.679380",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "89f0ae8f-f698-1789-7abb-1ab61212959d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decision, reversing the Jul 28 call: we stay on Tallyhawk for v3.0 and beyond. Plumeline is dropped. Reasons from Sam's write-up: (1) Plumeline's 500-event offline queue loses about 38% of events in long offline sessions, which is exactly the offline-maps usage we need to measure, (2) no delete-by-user-id API until Q4, which we need for GDPR erasure requests, (3) 3.8 MB Android SDK. Jun removes the Plumeline provider and SDK from both apps. Sam owns the Tallyhawk renewal and the event schema. We never signed anything with Plumeline, it was only the 30-day pilot account.",
+    "ts": "1788958849.900695",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03ST8FKP",
+          "U03JH2ZVA",
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03WA5YGD"
+        ],
+        "count": 5
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "37543548-572a-94fe-3e3c-47e648a5d8b1",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll email Plumeline a thank-you and close the pilot account this week",
+    "ts": "1788959719.507039",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "b54d825b-e154-15fe-db9d-ee39a5641d96",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "and I'll go back to Tallyhawk's sales team with our new leverage: \"we're staying, so what's the price?\"",
+    "ts": "1788959799.096125",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "6abf2c79-609c-fb10-ce1a-0947d353cc24",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "go hard",
+    "ts": "1788960054.535390",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "9ee6e2ad-09ed-62e9-32dd-0c1af5c2c46a",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "removing today",
+    "ts": "1788960333.625773",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "27c630f9-6f0a-d55f-d315-c8162143f58b",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the schema registry thing was nice though. can we steal the idea and validate our events in CI?",
+    "ts": "1788960620.513999",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "72cae779-7aff-6167-f469-f92ccaf07008",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "yes, I'll write the check. A JSON schema file and a CI job",
+    "ts": "1788960740.693645",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ed1587f3-7799-d6d3-463e-9ad3638afa42",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "good idea. low priority",
+    "ts": "1788960801.378570",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b44ec70b-9473-6d7b-9cfd-48c7254ebd09",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Removal checklist: delete provider class, delete dependencies (CocoaPods, Gradle), delete keys from secrets, delete CI step for the schema registry call, update the wrapper tests. One day",
+    "ts": "1788961834.174003",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "cee28c30-1810-abf8-deec-06366a78ea1f",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "to be clear on commercial side: we signed nothing with Plumeline, correct?",
+    "ts": "1788962438.417490",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "0b5424f3-4399-9562-d903-4b58d7ef6f21",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "correct. The pilot was free, 30 days, and their sales extended it twice. It ends Sep 11. No obligations",
+    "ts": "1788962745.052196",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788872425.319837",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "3373028a-74bf-181f-7f95-a795ba19c101",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS: removed the Plumeline package. binary down 1.1 MB. Build time 40 seconds faster",
+    "ts": "1788966023.201341",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "client_msg_id": "c1c0b701-9ef0-3c84-c360-8a27784c552c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Sunday hike in the Catskills with rc1 and no signal: offline maps work, closure alert for a closed road arrived the moment I got reception. One thing: the permission prompt for notifications fired on my second app open, not during onboarding. Not sure it's a bug or design",
+    "ts": "1789917644.853970",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dcd43e31-a58c-82d4-d119-0c7f4292d607",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "that one's by design, the pre-prompt appears after you save a first route",
+    "ts": "1789919452.270722",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

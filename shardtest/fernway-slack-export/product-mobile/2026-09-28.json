@@ -1,0 +1,238 @@
+[
+  {
+    "client_msg_id": "47b3b90b-5058-8366-b798-bbd5dbe6572a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "QA sign-off for v3.0. iOS rc2 plus the notification fix: 172/172 minus two accepted P3 (FERN-460, FERN-462). Android rc1b: 168/172 with 4 P3 accepted (FERN-471, FERN-479, FERN-483, FERN-490). Offline storage section: 52/52 on both platforms. Purchase flows: pass on both. I sign off on both. The release checklist is in the wiki; I own it through launch",
+    "ts": "1790580600.500724",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FBB24B36AC",
+        "created": 1790580600,
+        "timestamp": 1790580600,
+        "name": "qa-signoff-v3.0.pdf",
+        "title": "QA sign-off report v3.0",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 902331,
+        "url_private": "https://files.fernway.example/files-pri/FBB24B36AC/qa-signoff-v3.0.pdf",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/FBB24B36AC/qa-signoff-v3.0.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "tada",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03ST8FKP",
+          "U03WA5YGD"
+        ],
+        "count": 6
+      }
+    ],
+    "thread_ts": "1790580600.500724",
+    "reply_count": 3,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1790605913.372387",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1790600433.483558"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1790605856.287351"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1790605913.372387"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "ce5d147e-aa7a-bc43-376a-4e2447b61b43",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "store listing has the final text, all screenshots in. German and French captions reviewed by a native speaker. Waiting for the green light to upload at submission",
+    "ts": "1790586058.570302",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "94460fce-bddd-67e0-d510-d186447049a6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "standup: Android rc1b is the submission candidate. The only change after QA sign-off will be a version code bump. Please nobody merge anything to the release branch, I will bite you",
+    "ts": "1790593248.374525",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8b9bbb03-8b72-777f-94e6-e7c595cb661a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Thanks Oskar. Go/no-go with Wren at 14:00 UTC",
+    "ts": "1790600433.483558",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790580600.500724",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "6e3f6307-e304-761d-6e58-859ac46631e9",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Go from me",
+    "ts": "1790605856.287351",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790580600.500724",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "4fc0fc3f-78e5-05ef-b5fd-5820b19f0136",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Go from me. Submissions tomorrow",
+    "ts": "1790605913.372387",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790580600.500724",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "826bb0d9-24e3-bef9-212a-45f49c1920b4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'll submit iOS in the morning (09:00 UTC) so I'm awake if App Review asks a question",
+    "ts": "1790606731.145648",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b68e4412-5802-620a-b7ec-d5ef14013d41",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Final checklist walk-through: store text, screenshots, privacy forms, release notes, runbook, support macros (Sam), on-call (Tomas iOS, Jun Android), conference demo region on the CDN. All checked",
+    "ts": "1790607653.709947",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

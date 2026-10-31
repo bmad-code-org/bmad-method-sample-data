@@ -1,0 +1,435 @@
+[
+  {
+    "client_msg_id": "9e559af9-2cb9-a55b-fcd8-fae9637bdadb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Pre-submission checklist for the store assets, which I own. Screenshots: 6.7 inch, 6.1 inch, iPad 12.9, Android phone, Android 10 inch tablet. Preview video: 25 seconds. Captions in English, German, French. Keywords field: 100 characters. Support URL and privacy URL: done",
+    "ts": "1789462826.493306",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FF7CB6CC0C",
+        "created": 1789462826,
+        "timestamp": 1789462826,
+        "name": "store-assets-checklist.md",
+        "title": "Store assets checklist",
+        "mimetype": "text/markdown",
+        "filetype": "md",
+        "pretty_type": "MD",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 3980,
+        "url_private": "https://files.fernway.example/files-pri/FF7CB6CC0C/store-assets-checklist.md",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/FF7CB6CC0C/store-assets-checklist.md",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "816159b6-c7cd-d40d-1bae-62cec4e399f5",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android handover also means my test plan owner for Android changes from \"Dee answers questions\" to \"Jun answers questions\". Updated the wiki",
+    "ts": "1789470024.709448",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "996de05b-98cb-f557-0c78-9518243ec5ae",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Dee's work, who takes what starting Sep 18. Android is where this lands.\n• Android offline maps (downloader service, pack reader, notification, Xiaomi handling): Jun\n• Google Play Billing and restore/expiry: Jun\n• Android tablet layouts (600dp cap, landscape): Jun implements, Ines owns the spec and review\n• Tile pack server and CDN stays with Jun, iOS stays with Tomas\n• Android QA: Oskar, same as before\nThis is a lot on Jun and I know it. Jun, tell me what breaks.",
+    "ts": "1789477209.765141",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03JH2ZVA",
+          "U03TB4XQ2",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1789477209.765141",
+    "reply_count": 10,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03TB4XQ2",
+      "U03OV1NHS",
+      "U03WA5YGD",
+      "U03PR7RMN",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1789484418.817072",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1789477929.138632"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1789478151.856520"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1789478211.689895"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1789478436.065044"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789479051.700026"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789479355.037200"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1789482628.667455"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1789482940.155066"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1789483550.001877"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789484418.817072"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "4c795af2-1453-9bb2-fe1b-822730225230",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Thanks for asking. Honest answer: I can do all of this, but not by Sep 29. Android was Dee's day job for two months and I'm taking over four weeks of her context in a few days. If we still say Sep 29 for release, I'd cut either tablets or Play Billing restore and I don't think either is cuttable",
+    "ts": "1789477929.138632",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03JH2ZVA",
+      "ts": "1789478067.000000"
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "426eedcc-f47b-8168-3113-83a0742d6e0a",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I can take some of the Android Play Billing review load. I know the models",
+    "ts": "1789478151.856520",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "cbac3080-8d1b-0d13-760e-c1839e8ccbd5",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "that helps a lot, thanks",
+    "ts": "1789478211.689895",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "535616d7-6bbe-8a69-5a00-ba59fc04d650",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "And QA can't certify Android until the rc is stable. Android freeze is Sep 18 in the Sep 11 plan, but with the handover, the rc is stable around Sep 22",
+    "ts": "1789478436.065044",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "764f5504-768b-80ac-ade6-1b78c158c27b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "What's the real date, Priya?",
+    "ts": "1789479051.700026",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "370cb7c9-f4ef-5d87-994b-1716abc74bec",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I want to think this through properly and answer tomorrow, with a date I can defend. Let me sleep on it",
+    "ts": "1789479355.037200",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "3287ad64-790b-938b-7549-617e38ebb846",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "handover doc is half written, in the wiki under \"Android handover\"",
+    "ts": "1789480817.828862",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FA0C3CE595",
+        "created": 1789480817,
+        "timestamp": 1789480817,
+        "name": "android-handover-dee.md",
+        "title": "Android handover",
+        "mimetype": "text/markdown",
+        "filetype": "md",
+        "pretty_type": "MD",
+        "user": "U03DK9LWE",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 18771,
+        "url_private": "https://files.fernway.example/files-pri/FA0C3CE595/android-handover-dee.md",
+        "permalink": "https://fernway.slack.example/files/U03DK9LWE/FA0C3CE595/android-handover-dee.md",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "162bb109-a467-dab6-19d5-4bf5ff40a481",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Tablet spec is posted, Jun. If something doesn't fit in 600dp tell me instead of improvising",
+    "ts": "1789482628.667455",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "70881afd-6058-1d42-485e-ba3a76e70a0b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "will do. Also thanks Tomas for offering to review Billing",
+    "ts": "1789482940.155066",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "da9874c6-ec5e-62ad-06c3-90f2c20ee147",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Updating the Android test plan owner. For Android bugs, the first contact will be Jun",
+    "ts": "1789483550.001877",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "eeb84d33-f3a1-c06e-8f32-024e4dc355a1",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Also for the record, so nobody wonders: Tomas stays on iOS offline maps, I stay on release, Sam stays on analytics, Ines on design and store listing, Oskar on QA and the sign-off checklist. Nothing else changes",
+    "ts": "1789484418.817072",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789477209.765141",
+    "parent_user_id": "U03PR7RMN"
+  }
+]

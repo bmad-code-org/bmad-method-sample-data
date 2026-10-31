@@ -1,0 +1,433 @@
+[
+  {
+    "client_msg_id": "feab0a52-910c-e2ac-db65-94d86ff00ad7",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Friday iOS update. Done: pack reader, Range resume, per-pack verify, region delete, update flow stub. In progress: integrity debug screen, update flow. Risks: none new, which is suspicious",
+    "ts": "1786692008.408489",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "076e7c8a-550a-c6b5-a6a6-8517b279a73d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android update. Done: pack reader and delete. In progress: sequential downloader, foreground notification showing per-pack progress. Xiaomi battery prompt in review",
+    "ts": "1786694412.784289",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2f04f526-6b07-1989-ba7a-44e07d9dc6b9",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server update. All 14 pilot regions are built as packs. Largest region splits into 12. CDN range caching confirmed. Wrote the manifest spec to the wiki. Closure feed from the rangers started arriving, JSON, 3 times per day",
+    "ts": "1786698640.010907",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "349db747-34bf-3bcb-bb69-638b13a586d8",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Localization plan. UI strings only. German and French for 3.0, Spanish and Portuguese for 3.1. I've exported the strings: 412 strings for iOS, 380 for Android. The translator quote is in your DMs, Priya",
+    "ts": "1786699841.688423",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786699841.688423",
+    "reply_count": 2,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786701005.020862",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786700710.491848"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1786701005.020862"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "92f89359-badd-b335-6c47-85e1ca34fa13",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "looks fine. Can you keep strings short? German is 30 percent longer",
+    "ts": "1786700710.491848",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786699841.688423",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "5c90bc87-6cdf-1cef-b337-881ec8253f32",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I know. I designed the buttons with 40 percent slack",
+    "ts": "1786701005.020862",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786699841.688423",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "e0849414-27c7-6d30-982d-9fdc808e4c0d",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Triage: I closed 9 old tickets that no longer reproduce after the pack format. For the record the corruption bug tickets: FERN-449 and FERN-452. I'm keeping them open as a reminder until the nightly kill test has run 30 days",
+    "ts": "1786705208.988463",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "86dacc36-c989-9a03-ed7f-5f59abb15f4f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status, v3.0. Honest version.\nGreen: offline maps core (storage, resume, verify), closure alerts end to end, Plumeline wrapper in.\nYellow: Android downloader (notification work), paywall implementation has not started on either platform, store screenshots.\nRed: nothing yet, but paywall is the next thing that bites. <@U03TB4XQ2> <@U03DK9LWE> please start it Monday. <@U03WA5YGD> we still need the Pro price and the free vs Pro split to finish it.",
+    "ts": "1786714854.636385",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1786714854.636385",
+    "reply_count": 2,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786716027.373934",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786715741.504329"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786716027.373934"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "f6214470-b35c-25b4-f29e-bcbd6913e1d2",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Understood. I'll have the split next week. Price I need one more data point on",
+    "ts": "1786715741.504329",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786714854.636385",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "ec2f31c1-7ee4-6afc-d9fc-eb5ec8a7f111",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "the split first, please. Price can lag",
+    "ts": "1786716027.373934",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786714854.636385",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "da25d3b0-5d57-1f8c-c473-0fb6edf94784",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Paywall screen is approved by design review. Price is still \"$X.XX\"",
+    "ts": "1786720251.810888",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "071e90b9-14ed-5eac-a961-3d0259816041",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Design retro for the first half of v3.0. Went well: onboarding flows landed before engineering needed them, region picker iterations were quick, pre-prompts. Didn't: I changed the tab bar after beta feedback and lost a day of Tomas's time, and the paywall waits on a price. Next: dark mode paywall, closure callouts, store assets. Please add anything I missed",
+    "ts": "1786723241.359878",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786723241.359878",
+    "reply_count": 1,
+    "reply_users": [
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1786725055.381716",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786725055.381716"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "0622b0ee-0839-025f-ed88-629b32a86278",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "one addition: the tab bar change cost me about 4 hours, not a day. But the design reviews were useful",
+    "ts": "1786725055.381716",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786723241.359878",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "9c019f5f-50ac-20db-5b65-43b46b456aaa",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Email list for launch is 0 so far, since we haven't started. We do have 41k opted-in app users. Wren, do you want to use those for the launch email?",
+    "ts": "1786726808.096593",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "781311ca-57eb-b596-9a50-d1574b189198",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "yes. On launch day only. Not before",
+    "ts": "1786727401.720063",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2d74c90a-c88e-c564-5c08-57db2ba62945",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "ok, one email, Oct launch day. I wrote the plan. Hmm, I wrote \"Sep 15\". I'll change it",
+    "ts": "1786727549.444593",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b546b746-d61d-d82f-5d12-c4e78ba57faa",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "careful, I'd leave the date empty in documents until it's final :)",
+    "ts": "1786727636.066760",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

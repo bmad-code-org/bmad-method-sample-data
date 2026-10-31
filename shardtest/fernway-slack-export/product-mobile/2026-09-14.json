@@ -1,0 +1,463 @@
+[
+  {
+    "client_msg_id": "2a3939a0-5a0c-5439-24e6-717adca8ba77",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS freeze held all weekend, no new PRs. 6 open bugs: 2 P2, 4 P3. Fixing the P2s today",
+    "ts": "1789371345.513317",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "de3b021f-494a-7266-0081-700063c87c07",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "iOS regression is running on the freeze build `3.0.0-rc1`. 172 cases. Day 1 of 5",
+    "ts": "1789374008.587035",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6dd69227-ecca-ebc2-4265-593cef2015a5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "standup: store listing text final draft, tablet frames, release notes outline",
+    "ts": "1789376429.639297",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f2bd539e-ad52-4bca-5288-b7dd98336077",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Android download service nit I found while preparing: if two regions download in parallel, the second pack never gets its notification progress. I'd like to serialize region downloads (one region at a time) for 3.0",
+    "ts": "1789380028.764275",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5acb43b1-da97-a35c-0515-02f3bca97ae1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS already serializes. Same behavior across platforms",
+    "ts": "1789380653.312844",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "509ce584-06da-a1fd-7be5-7b280c966ebb",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "serialize on Android too then, no problem",
+    "ts": "1789380916.468609",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a2039795-7a5d-d1a5-8e34-3505d2618f8a",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "\"queued\" label in the region list for the second region",
+    "ts": "1789381847.653272",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d4396c30-14b4-0ebe-a54c-4511432d96be",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Reminder for the Android pack team about the Oct 12 demo: we'll show the 12 pack Cascade North region downloading. Make sure the demo region is in the CDN with the final content hash",
+    "ts": "1789383640.541989",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9d11271c-d392-d2c6-40a1-ef8027f637a0",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Heads up that I wanted to say Friday but did not manage: I'm starting parental leave on Monday Sep 21. My last working day is Friday Sep 18. I'll be back in January. I know the timing is bad and I'm sorry about it, it just is what it is",
+    "ts": "1789390843.882416",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03TB4XQ2",
+          "U03IM6CTB",
+          "U03JH2ZVA",
+          "U03OV1NHS",
+          "U03ST8FKP",
+          "U03WA5YGD"
+        ],
+        "count": 6
+      },
+      {
+        "name": "tada",
+        "users": [
+          "U03PR7RMN"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1789390843.882416",
+    "reply_count": 5,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03WA5YGD",
+      "U03TB4XQ2",
+      "U03JH2ZVA",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1789391734.199236",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789391154.342584"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789391243.683492"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1789391425.559579"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1789391559.762425"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1789391734.199236"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "47126aba-d42d-2e39-448a-eab52c28552d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Congratulations Dee!! No apologies. We will plan around it. Everyone please be kind to Dee this week and ask questions today, not Friday",
+    "ts": "1789391154.342584",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789390843.882416",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "c2953243-f660-50b9-1537-f27135009792",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "congratulations. Take every day",
+    "ts": "1789391243.683492",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789390843.882416",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "f57aeec8-b604-3cde-8359-5a6c95272a99",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": ":tada: :tada:",
+    "ts": "1789391425.559579",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789390843.882416",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "e09a26fe-abc2-5986-f92f-7cb932eb49d8",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "congratulations. I will take your PRs very seriously",
+    "ts": "1789391559.762425",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789390843.882416",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "238eee7d-125e-a3f2-fa15-c604caacb314",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "thank you all. I'll write a handover doc by Wednesday. Android offline downloader, Play Billing, tablet layout, the Xiaomi stuff",
+    "ts": "1789391734.199236",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789390843.882416",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "c2c32581-a52d-42c9-993f-47f5bb415534",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I'll draft how we split Dee's work tomorrow and post it here",
+    "ts": "1789392609.637246",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c621e21a-48c2-66de-d74c-2a03bcbdb6b2",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "iOS regression day 1: 40/172 run, 40 pass. The offline section is first. Also found: German strings overflow on the free tier sheet (P3). Ines fixes",
+    "ts": "1789394411.984624",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d9607149-f882-4f79-bac0-620a73ef64a4",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I finished reading the Android code that I don't know. It is more tidy than I feared. Dee, if you read this: thank you for the comments",
+    "ts": "1789398031.547139",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* tag `v3.0.0-rc1` build #2127 passed (ios-archive) in 9m 5s · <https://ci.fernway.example/builds/2127|view>",
+    "ts": "1789398035.740055",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "ab781100-5622-c314-b932-5a8b43259249",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "A small funnel for the waitlist: 612 signed up, 200 got TestFlight invites, 143 installed, 91 opened the app in the last 7 days. Better than I expected",
+    "ts": "1789405254.149525",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

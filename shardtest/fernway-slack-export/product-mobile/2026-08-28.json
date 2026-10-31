@@ -1,0 +1,293 @@
+[
+  {
+    "client_msg_id": "fa8e801f-dd50-637b-4c08-433af16739bd",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Friday iOS update. Paywall: done minus the price. Offline maps: done. Closure alerts: client done. Remaining: a few Verifying state polish items, a crash on iPhone SE in the region delete",
+    "ts": "1787901631.953675",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7260c78e-ca38-4510-6a61-78b2dd4379ff",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: sequential downloader done. Paywall: purchase flow done. Remaining: restore, expiry. Xiaomi done",
+    "ts": "1787904943.889517",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3fcb4315-2d0c-e54f-5369-6158cf3271c1",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server: all done except the Android notification channel IDs in push payloads, which I keep forgetting",
+    "ts": "1787908240.882879",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d0c78299-029a-6e89-04de-13eb57288d60",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "One thing I want to be on the record: the Xiaomi work is fine but I'd like it written down that I told everyone it would take two weeks and it took 11 days. Dee: 1. Estimate: 0",
+    "ts": "1787914856.212266",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9500fc0e-c730-3a57-9756-33ae069c5771",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "it is hereby recorded",
+    "ts": "1787915441.213409",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "clap",
+        "users": [
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "9c55a772-0bc1-fad8-320c-df8ce42e2c52",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status, v3.0, 3 days before beta 2.\nGreen: offline maps (both), closure alerts, paywall purchase flow, entitlements.\nYellow: Plumeline parity (event drop on offline sessions), store listing, Android restore flow, Pro price (still not set).\nRed: none.\nBeta 2 goes out Monday, build from Friday's `main`. Oskar's test plan starts Monday.",
+    "ts": "1787922042.802499",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 4
+      }
+    ],
+    "thread_ts": "1787922042.802499",
+    "reply_count": 2,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1787925673.446053",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1787925634.542789"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787925673.446053"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "fdb613cd-6f62-a9c4-b2e4-d846a8fd462f",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Price decision by Wednesday. I mean it",
+    "ts": "1787925634.542789",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787922042.802499",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "6401b433-8e36-fe9f-e47e-dc041fb61258",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "noted, Wednesday",
+    "ts": "1787925673.446053",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787922042.802499",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2109 failed (ios-ui-tests) in 12m 18s · <https://ci.fernway.example/builds/2109|view>",
+    "ts": "1787929243.605243",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "43d04e54-0a4c-6bca-d195-8f82dd955c4d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "the Verifying copy changed. snapshot update",
+    "ts": "1787929543.594947",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2110 passed (ios-unit, android-unit, lint, ios-ui-tests) in 12m 4s · <https://ci.fernway.example/builds/2110|view>",
+    "ts": "1787930411.322783",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "6ed18958-121f-c3ec-25e1-91179902d479",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Friday evening: one P2 is open for beta 2 (FERN-455), the rest P3",
+    "ts": "1787931647.558056",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

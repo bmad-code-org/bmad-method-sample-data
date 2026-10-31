@@ -1,0 +1,382 @@
+[
+  {
+    "client_msg_id": "0366f16d-98be-3c0c-26f6-cfbac027de0d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Starting StoreKit 2 for the paywall. Question: do we gate \"number of offline regions\" client side only, or does the server know?",
+    "ts": "1786951857.815193",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3e765c4f-000c-dc9f-3587-0203efd45168",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server should know. Entitlements API will return `maxOfflineRegions` for the user. Client also checks, but server is the source",
+    "ts": "1786952756.564476",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2646c37d-fc65-2f29-c0ca-c9e439161644",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "great. what is the field called for Pro?",
+    "ts": "1786952770.758051",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2dcb05e6-3e0d-7b5d-75b5-fb3be38774dd",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "`null` means unlimited. Free number comes from config",
+    "ts": "1786953033.031946",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0ad41623-1965-7805-5d5c-f385a4b1a940",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Bug triage of the week. P1: none. P2: Android pack verify spinner stuck at 100% (FERN-455), iOS cellular warning missing on iPad (FERN-441). P3: 14. I'll go through them all in the triage meeting at 14:00 UTC",
+    "ts": "1786957222.078925",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786957222.078925",
+    "reply_count": 2,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786959608.986947",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786958447.790452"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786959608.986947"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "2398a60e-1df9-0b56-384d-04661663372e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "the iPad one: it's not a real iPad bug, the UI uses `NWPathMonitor` and iPad Wi-Fi + cellular reports `.other`. I'll fix it",
+    "ts": "1786958447.790452",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786957222.078925",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "a38d6f43-3b59-ca14-67e8-134f117e437c",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "FERN-455 is the spinner never hiding when verify finishes during an orientation change. Reproduced",
+    "ts": "1786959608.986947",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786957222.078925",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "706180d5-8e2b-29cf-ae02-d0aa650601eb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Friday idea for 3.1: share a region with a friend (a link that opens the region sheet). Tomas already did deep links this week, so it's \"just\" a share sheet. Parking it on the 3.1 board",
+    "ts": "1786964422.855347",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4c7309b3-2750-3c0f-108c-d0c9dcc890b5",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "PR: Android foreground notification with per-pack progress. Doesn't flicker anymore",
+    "ts": "1786972211.330957",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1a154309-c080-0339-87e4-16a7def7f57f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Beta 2 test plan draft in the wiki. 170 cases, 52 offline. I also added a new section: storage corruption. Kill app during download at pack 1, middle, last. Kill during verify. Fill the disk during download",
+    "ts": "1786973434.152776",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "793a4a4f-2bf4-4c36-0e8f-6d8fede197e9",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "that's the right section. Thanks Oskar",
+    "ts": "1786974010.030798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2096 passed (ios-unit, android-unit, lint) in 6m 5s · <https://ci.fernway.example/builds/2096|view>",
+    "ts": "1786975556.123366",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "13452e5f-d68b-3a08-9705-add6069f06ba",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Weekend digest, if we do it: a notification Friday at 18:00 local with closures affecting saved routes in the next 3 days. Pro only. Wren said Pro candidate on the 6th. Decision needed so Ines can draw the settings",
+    "ts": "1786978814.487521",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786978814.487521",
+    "reply_count": 2,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786980350.823056",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786980035.365612"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786980350.823056"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "30b82f4a-4af2-8339-773a-fd5fc777b4a5",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Yes, the weekend digest is Pro. I'll write down the whole free vs Pro split this week or next",
+    "ts": "1786980035.365612",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786978814.487521",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "778794b4-896c-b8f7-a3b7-90e0f66da580",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you. Jun, Ines: draw it as Pro",
+    "ts": "1786980350.823056",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786978814.487521",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "8aa9db5a-1a3c-e351-b07c-48da2948d01c",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Parallel run, daily check: Tallyhawk 41,208 events yesterday vs Plumeline 40,611. -1.4%. Still mostly offline-session drops",
+    "ts": "1786982432.701137",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

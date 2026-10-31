@@ -1,0 +1,695 @@
+[
+  {
+    "client_msg_id": "d6d76e25-b1be-bc5e-95e4-22fc0c7c1ec7",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Morning. FYI I'm moving the update-regions flow behind a feature flag so QA can toggle it without a new build.",
+    "ts": "1784531904.848244",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "41e163fc-97a5-b183-3e6d-9ced33ac5738",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "yes please. last week I rebuilt three times for one toggle",
+    "ts": "1784532129.546291",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "80c21e73-0105-8d33-13fb-5ebd7e98f6d7",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "personal question for the channel: pizza on Friday at the office for those in the 3 offices, who's in? Remote folks get a voucher",
+    "ts": "1784539825.847988",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "pizza",
+        "users": [
+          "U03TB4XQ2",
+          "U03ST8FKP",
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "client_msg_id": "b721240f-02cf-e335-4b4a-5e2eff684630",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'm remote. Voucher please. I have a better pizza than any office anyway",
+    "ts": "1784540707.841681",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a1c27d43-e5b7-f2b3-c5d4-1550a1c73d4b",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": ":joy:",
+    "ts": "1784541006.845310",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7c46f6a8-0a55-264a-a315-0d1d5c75f034",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Question for all: is the Friday afternoon \"no merges\" rule still working or can we drop it? I notice we mostly ignore it",
+    "ts": "1784545220.448662",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784545220.448662",
+    "reply_count": 3,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03OV1NHS",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1784547019.246300",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784545854.645813"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1784546155.607484"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784547019.246300"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "aeb74220-a471-b176-8cf0-217756536822",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I support dropping. We have good CI",
+    "ts": "1784545854.645813",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784545220.448662",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "89af7147-988e-f2c7-d242-c101e286be63",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I support keeping a lighter version: no merges after 18:00 UTC Friday. QA can't catch what lands Friday night",
+    "ts": "1784546155.607484",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784545220.448662",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "ab0849d9-0a54-3960-c329-c6f8756a66d3",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "OK: no merges after 18:00 UTC on Fridays. That's all",
+    "ts": "1784547019.246300",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784545220.448662",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "d66a68da-1666-444f-18f0-74a09ab8abd3",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Android breakdown for 3.0 planning, as Priya asked for in the support matrix thread.\n• Android is 29% of sessions. Of those, phones are 97.9% and tablets 2.1%. Tablets are 0.6% of all sessions.\n• Tablet sessions are longer (median 14 min vs 9) but they save fewer routes.\n• Of the tablet sessions, 81% are Samsung Galaxy Tab A series.\n• No tablet-only paying users in the last 12 months. Two paying users have a phone and a tablet.",
+    "ts": "1784553051.207251",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03DK9LWE",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1784553051.207251",
+    "reply_count": 11,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN",
+      "U03WA5YGD",
+      "U03ST8FKP",
+      "U03OV1NHS",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1784639893.455670",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784553924.015818"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784554086.409260"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784554856.078000"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784554923.875302"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784555062.678665"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1784556034.832756"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784556603.122798"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784557249.347930"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784639710.162365"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784639857.545854"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784639893.455670"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "ea92d3e8-394c-b6dd-297c-110074e13abe",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "This is the number I needed. Real talk: proper tablet support for 3.0 means two-pane layouts for the map screen and the saved-routes list, a landscape state for the region picker, and a QA pass over three screen classes. I would say two weeks of my time, and the thing I'm on is offline maps.",
+    "ts": "1784553924.015818",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "344d25f0-c633-2036-a9a5-f1d203490a10",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Two weeks is roughly 40% of the time we have left for Android offline. Wren, I think this is the cheapest cut we have.",
+    "ts": "1784554086.409260",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "af54d4f8-cde4-6b59-36e3-879058754035",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Is anyone hurt if we remove tablets?",
+    "ts": "1784554856.078000",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "dd886e8d-dda7-b061-d83f-c66d3b2544fc",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "The people on tablets would see the phone UI stretched or, if we exclude tablets in the Play Console, they'd lose the update and the app would vanish from their Play Store search. 0.6% of sessions.",
+    "ts": "1784554923.875302",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "f3604d12-14f1-1bc7-7834-9ea09153914e",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'll sleep on it. Priya, decide tomorrow.",
+    "ts": "1784555062.678665",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "0d75cf0c-846c-30f7-0b90-243898cda7f5",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "QA view on tablets: the two-pane layouts would triple my Android matrix on that screen. If tablets are dropped I keep the A7 for 2.8.x checks. If they're kept I need an A9 and a Pixel Tablet",
+    "ts": "1784556034.832756",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "3922d768-cba5-aab0-fbd9-4b198be7f17d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "support data: in the last 12 months, 9 tickets mention \"tablet\", 6 of them are \"the app looks stretched\". No tickets say \"I need tablet support\". For what it's worth",
+    "ts": "1784556603.122798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "2e331ccb-724c-1763-435c-3f8bc83a8505",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'd say the stretched complaint is the real cost of leaving them on the phone layout",
+    "ts": "1784557249.347930",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784553051.207251",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "23cc16c7-279c-e209-9b30-159f05da31ff",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "If we drop tablet layouts I can skip the three tablet frames in the Figma. saves me a day too, just saying",
+    "ts": "1784557822.980940",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "488f71c3-0913-370d-3dac-9e6a0737e264",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Meanwhile closure alerts: matching works, now building the push queue. Using FCM for Android and APNs direct for iOS",
+    "ts": "1784559949.991978",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d439a606-0299-089a-bbec-7471f246466b",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "APNs direct is right, we want the time-sensitive interruption level for closures",
+    "ts": "1784560141.027824",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "20b50c13-ef60-9d26-f049-a15641815b7d",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "ok good",
+    "ts": "1784560232.500147",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b291e01e-d9c2-ba9b-d0eb-ae77618e49e2",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "careful with that interruption level, Apple is strict about when it is allowed. Closures that affect a saved route within 48h seems defensible. A daily digest is not time-sensitive",
+    "ts": "1784560280.716961",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2f2146f3-9304-c37c-c03f-b1f4c84250c8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "agreed",
+    "ts": "1784560339.473006",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9a1437f2-a9ec-8387-9b58-9750788f9078",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Reminder: don't link the Figma frames to tickets by copying the long URL, use the short link. The long links break after Ines renames pages",
+    "ts": "1784563256.829272",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2063 passed (ios-unit, android-unit, lint) in 6m 22s · <https://ci.fernway.example/builds/2063|view>",
+    "ts": "1784563340.959353",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "15c68e8c-3e26-af5c-963f-798fa42b6219",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I rename pages like a person who respects themselves. Use the short link",
+    "ts": "1784563545.109371",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

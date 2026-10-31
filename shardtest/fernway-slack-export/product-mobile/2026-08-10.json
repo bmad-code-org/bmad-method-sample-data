@@ -1,0 +1,619 @@
+[
+  {
+    "client_msg_id": "c9e1e41b-7671-e8d4-4cce-8182dca8caf1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Updated estimate for the pack format on iOS. Reader: done (spike). Downloader with Range resume and verify: 1 week. Update flow for the new manifest: 3 days. Integrity debug screen for QA: 2 days. Migration: none (beta data is thrown away). Cleanup, tests, buffer: 1 week. Total about 3 weeks from now.",
+    "ts": "1786347023.998195",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "reply_count": 7,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03JH2ZVA",
+      "U03PR7RMN",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1786372504.618914",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786347950.244807"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786349435.870324"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786368017.361382"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786368355.211742"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786369223.377552"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786372250.832295"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786372504.618914"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "e7be6f43-1650-a1d8-8c53-b13e16169451",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: 2.5 weeks, partly because the foreground service is already chunk based.",
+    "ts": "1786347950.244807",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "463f89ed-a4ba-2ad0-0040-40d9bd944c98",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server: pack builder in two days, manifest changes in one, CDN config in one. It's mostly done before the clients need it",
+    "ts": "1786349435.870324",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "150ce0be-2a99-79be-055b-424791e6b6f7",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Test plan changes for the pack format. New cases: kill during header write, kill between packs, replace a pack with a truncated copy, replace with an altered one (sha mismatch), delete a pack out of a 12 pack region while offline, fill the disk. 28 new cases. I'll keep the 38 old cases, many still apply",
+    "ts": "1786352402.016865",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "963a7fe8-c601-e2be-73c7-72d3289700f8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "please add \"force-quit then airplane mode then relaunch\". that one breaks everything eventually",
+    "ts": "1786353026.405579",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1f0c59c1-acbd-51a9-1d04-91b02a867970",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "added",
+    "ts": "1786353095.094715",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4c89d788-5470-5edb-6832-91a1cad82162",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "A small retro wish from QA: when decisions change, please say it in the channel, ideally with \"decision changed\" in the message, because I only learned of the storage reversal from the wiki. Not blaming anyone",
+    "ts": "1786359618.434490",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786359618.434490",
+    "reply_count": 2,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786361155.274259",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786360847.894686"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1786361155.274259"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "499cb521-2cf1-65a2-f48b-037c824d6928",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "fair. I'll use \"Decided:\" and mention \"reversing\" if it reverses something, so it's greppable. I did that on the 6th I think, the wiki was lagging",
+    "ts": "1786360847.894686",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786359618.434490",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "9e6943cb-9fbe-9de3-766f-a88c5b14d171",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "you did. The wiki was the one I read, my fault",
+    "ts": "1786361155.274259",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786359618.434490",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "4193b60f-846b-d55b-f753-e2703c677955",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "So feature complete lands around Aug 31, not Aug 18. That moves the store date by three weeks.",
+    "ts": "1786368017.361382",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "387214ab-e625-8c76-dc83-d6b51ce5055e",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Three weeks is a lot but it's the honest answer. Board gets told today.",
+    "ts": "1786368355.211742",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "8c1d22ef-95d2-97b5-e70a-8db96d5410a8",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decided: v3.0 store release moves from Aug 25 to Sep 15. New dates: beta 2 on Aug 31, code freeze Sep 4, App Review submission Sep 8, release Sep 15. Reason: the offline storage rewrite from the Aug 6 decision.",
+    "ts": "1786369223.377552",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS",
+          "U03ST8FKP"
+        ],
+        "count": 5
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "72956b77-1d5f-91a0-b8ca-8a188522d716",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll move the store screenshots to after beta 2. Shot list stays due today, as promised",
+    "ts": "1786369349.668954",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "46f5552a-5e6a-75f3-c936-799b6d2e6902",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "shot list attached",
+    "ts": "1786369409.576453",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FFF1EA6727",
+        "created": 1786369409,
+        "timestamp": 1786369409,
+        "name": "store-shotlist-v3.pdf",
+        "title": "Store screenshot shot list v3",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 301442,
+        "url_private": "https://files.fernway.example/files-pri/FFF1EA6727/store-shotlist-v3.pdf",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/FFF1EA6727/store-shotlist-v3.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "1288dc6b-54e7-a38d-9802-4d193e4e214d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline's answer on the 500-event cap: not configurable on our plan, \"the roadmap has it for next year\". We would have to raise it with sales",
+    "ts": "1786371051.498090",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03ST8FKP",
+      "ts": "1786371635.000000"
+    }
+  },
+  {
+    "client_msg_id": "6cb9f5ef-dc6f-0d03-7840-b03478b3870c",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "for context: Tallyhawk keeps 5,000 events on device for 7 days. hikers who record a 3 day trip can easily exceed 500 events",
+    "ts": "1786371177.827937",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2c70d02f-e9e9-44e3-4cf0-3f461d14582a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "noted. let's not decide anything on this Monday, but write it in the migration risk list please",
+    "ts": "1786371283.609781",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ff9bb814-eeb6-c7c7-1b95-ee83c97691c7",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "added",
+    "ts": "1786371319.198029",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "49931774-858d-dd1f-a6e9-82ba9996ff48",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Added detail on Android: the 150 MB pack cap is not decided yet. If we agree, per-pack progress needs UI changes in the notification",
+    "ts": "1786372250.832295",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "4a407f32-b416-b2da-aebc-fc18ad74f68f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "pack size cap is a separate decision. Let's decide it separately, this thread is about the date",
+    "ts": "1786372504.618914",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786347023.998195",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "f36fe6b4-1342-e93a-c107-5290833700bc",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Board update went fine. They took the Sep 15 date well, the main question was \"does the new storage mean more risk?\". I said the beta found it and we fixed it early. They want a status line each month. Priya, can you give me three sentences per month that don't contain the word 'storage'?",
+    "ts": "1786381235.835311",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03ST8FKP",
+          "U03IM6CTB"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1786381235.835311",
+    "reply_count": 1,
+    "reply_users": [
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1786381827.791193",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786381827.791193"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "e6e6dd75-2b0b-c1b6-d177-4ee12d465fa8",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I will try. Anything involving the file layout is \"offline reliability\"",
+    "ts": "1786381827.791193",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786381235.835311",
+    "parent_user_id": "U03WA5YGD"
+  }
+]

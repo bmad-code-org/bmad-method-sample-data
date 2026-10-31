@@ -1,0 +1,1229 @@
+[
+  {
+    "client_msg_id": "bd56a428-e78b-e03b-136c-4c2fb7a723fc",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Bad one. Killed the app mid-download of the Sierra Nevada region on iPhone 15 (17.5): relaunch, tap \"Resume\", map shows blank tiles and sometimes the app logs `SQLITE_CORRUPT: database disk image is malformed`. Reproduced 3 times out of 8 tries on iOS and 2 out of 7 on Pixel 7. The Monarch Peak region (120 MB) did not fail in 10 tries.",
+    "ts": "1785916822.626950",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F74D82B28A",
+        "created": 1785916822,
+        "timestamp": 1785916822,
+        "name": "corrupt-region-repro.mov",
+        "title": "Repro of corrupt region after kill",
+        "mimetype": "video/quicktime",
+        "filetype": "mov",
+        "pretty_type": "MOV",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 22944812,
+        "url_private": "https://files.fernway.example/files-pri/F74D82B28A/corrupt-region-repro.mov",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/F74D82B28A/corrupt-region-repro.mov",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "scream",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 2
+      },
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1785916822.626950",
+    "reply_count": 33,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03JH2ZVA",
+      "U03OV1NHS",
+      "U03PR7RMN",
+      "U03IM6CTB",
+      "U03ST8FKP",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 8,
+    "latest_reply": "1786022111.580843",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785918041.688655"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785921019.031192"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785921627.607210"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785923108.374263"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785925826.403764"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785925944.251930"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785926449.442435"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785926742.231230"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785926929.132290"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785927731.570300"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785927781.694698"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785929459.912668"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785929739.566919"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785930329.109136"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785930643.643281"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785930754.542239"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785933040.648400"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785933303.304129"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785935745.981067"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785936634.717966"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785936935.417136"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785937856.268359"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786002634.503103"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786002746.277631"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786003520.146392"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786005040.623487"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1786005608.114344"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786005955.439691"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786008605.881335"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786010414.123208"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786011644.071058"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1786011958.110992"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786022111.580843"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "78224cdc-a326-fa54-ec65-0c845066cd05",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Oh no. OK. We write chunks in transactions, so a kill should roll back. Unless WAL mode is leaving a stale `-wal` that doesn't match after the file is re-fetched from byte offset N. Looking",
+    "ts": "1785918041.688655",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "831bfff2-591b-e6fb-1e33-291c42b8312b",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "standup: Plumeline parallel run, first week of data. Waitlist page copy. Blocked on nothing",
+    "ts": "1785920439.264972",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "49be9549-d499-cd1f-9401-23dfe0e09514",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Found a piece: when the system kills the app during a background URLSession transfer, iOS keeps writing the downloaded bytes to a temp file, and we then replay chunks into the db after relaunch. If two paths append the same chunk we double-apply a page. That's my bug.",
+    "ts": "1785921019.031192",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "ca6ae0b3-6807-40d0-5b01-2ec0b0255b3f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I can patch that. But the 1.8 GB regions also take forever to `VACUUM` after deletes, and that has hurt twice already",
+    "ts": "1785921627.607210",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "f990a52b-3db1-48c0-80ff-ae4c3c85db4a",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "On Android I think it's the same class: we write a temp chunk, we get killed after writing but before the transaction commits, relaunch re-requests the same byte range. I'd say it's the same problem, one codebase concept, two implementations",
+    "ts": "1785923108.374263",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "2e50d2fa-36f2-f65c-be8f-b306bb3cf635",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Tangential idea, please shoot at it. What if the region isn't a database at all. The server cuts each region into one flat pack file with a fixed header, a tile index and the tile data, and the client just appends bytes to a file. Resume = `Range: bytes=N-`. Verify with the sha256 in the manifest. A tiny SQLite stays for metadata only: which regions you have, versions, sizes.",
+    "ts": "1785925826.403764",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "c54daffa-0c10-79cb-8a57-e28f51436787",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "No transactions across a big blob, no VACUUM, no corruption model beyond \"the file is shorter than the manifest says\", which you can detect with a size check",
+    "ts": "1785925944.251930",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "bulb",
+        "users": [
+          "U03DK9LWE"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "73136782-e287-2efe-d3ce-2ecc946814df",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Reads: we'd mmap the file and look up the tile in the index. Fine on iOS. Random reads are cheap",
+    "ts": "1785926449.442435",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "0ffed701-3dab-e576-30be-32c063a5fa75",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Honestly the loose-file option I dismissed was a different thing. One big pack per region is not hundreds of thousands of small files",
+    "ts": "1785926742.231230",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "a6b4bf8e-b688-163d-001e-5e2f583e10f5",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android can mmap too. I like deleting a region by deleting one file. Today we run SQL deletes plus VACUUM and I hate it",
+    "ts": "1785926929.132290",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "4cb633d6-9326-089c-e37e-345c9ddd41e6",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "From QA: can I get one thing, a way to see the pack's integrity in the debug menu. Corruption bugs are hard to prove otherwise",
+    "ts": "1785927731.570300",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "820b1292-9156-60af-e6a7-3b42375dbc03",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the header holds a checksum per index block. I can expose that",
+    "ts": "1785927781.694698",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "9f7a39a9-84a2-96de-e0bb-d29d61702d7d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Oskar, how many different devices have you seen it on? Is it iOS only or both?",
+    "ts": "1785929459.912668",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "3d3df826-bbed-cb97-55a3-c58dd226e079",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Both: iPhone 15 and iPhone 12 on iOS, Pixel 7 and Galaxy S21 on Android. Not on the Moto G because the download never completes there, memory kill, a different bug",
+    "ts": "1785929739.566919",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "75e2d43b-98c5-1a41-93c3-13e3595cf85f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "what do users see when it happens? Because if it's blank tiles with no message, that's my side to fix too: a \"This region is damaged, re-download?\" state",
+    "ts": "1785930329.109136",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "420bcf82-1609-d247-6b5c-456f0d0aac97",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "with a pack file we can check the size against the manifest on open and show exactly that",
+    "ts": "1785930643.643281",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "1ddf485f-0d72-b910-5a6e-96e0fa7e3e81",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll design it either way",
+    "ts": "1785930754.542239",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "9b4f540d-d63b-042a-ddb9-aa4c00f916cd",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "how common would this be for real users? Anyone know the kill rate for downloads? I can tell you that 23% of region downloads in the internal beta were interrupted at least once",
+    "ts": "1785933040.648400",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "98b63078-2ece-5939-1587-b41dd08b5dd6",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "that's high. Regardless of approach we have a real-world interruption rate, not an edge case",
+    "ts": "1785933303.304129",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "10473743-e048-dbc4-0c98-4d5e62226209",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "While Tomas and Dee debate: the CDN. Packs on a CDN with range requests is the standard way to ship large files, same as game patchers. I've seen it work for 50 GB files. A 1.7 GB file is a joke by comparison",
+    "ts": "1785934835.230482",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ba4a092a-f7b8-756f-ee0f-b17f7e94f784",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "thank you for that framing. I was nervous about relying on range requests",
+    "ts": "1785935412.357707",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c5a7b50c-e753-8714-6cf1-a848d58db414",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I read all of this. This changes a decision from a month ago, so let's be careful. Questions: how long does the switch cost, and is the patch-only path (fix the double-apply) enough to ship with SQLite?",
+    "ts": "1785935745.981067",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "7ff67cd3-6b86-278b-9a01-9ecdb534d674",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Patch-only: 2 days, and then we live with VACUUM time and a 1-in-N risk we've learned we don't fully understand. Switch: iOS about 3 weeks including the server change, tests and migration of beta data (beta data can just be thrown away)",
+    "ts": "1785936634.717966",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "b3b34dd6-1146-6d04-d3ec-384bfda5ddd8",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android about the same, slightly less since the downloader is already chunk-oriented",
+    "ts": "1785936935.417136",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "d4b3ea62-9ded-3ac2-6b5c-9d2bfeac04de",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I'll decide tomorrow morning my time. Everyone please react with what you'd pick so I can count",
+    "ts": "1785937856.268359",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "one",
+        "users": [
+          "U03TB4XQ2"
+        ],
+        "count": 1
+      },
+      {
+        "name": "two",
+        "users": [
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      },
+      {
+        "name": "eyes",
+        "users": [
+          "U03OV1NHS"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "b5bcbd38-c46e-2d89-b4c9-3cf9ca9f7121",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Accessibility pass on b1. Dynamic Type at the biggest size breaks the region card (title wraps to 4 lines and overlaps the size). Contrast of the grey \"Update available\" badge is 3.1:1, below 4.5:1. Both easy",
+    "ts": "1785938456.735741",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785938456.735741",
+    "reply_count": 4,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03IM6CTB",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1785939697.567458",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785939046.574076"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785939310.575046"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1785939640.542792"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785939697.567458"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "111d19b9-ab8f-3210-d04c-fa218ec08d73",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'll fix the card layout",
+    "ts": "1785939046.574076",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785938456.735741",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "9f7f00b4-af68-4c56-959d-f2ec75465d3c",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll darken the badge to #5B6B5E",
+    "ts": "1785939310.575046",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785938456.735741",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "d0640d3e-6d01-5e89-1a82-bad354c5e48c",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "add a regression test: VoiceOver reading order on the region list. I've broken it three times",
+    "ts": "1785939640.542792",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785938456.735741",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "9a8f078c-bf64-83d5-193a-556d28a21b96",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I wrote a UI test for it",
+    "ts": "1785939697.567458",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785938456.735741",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "82275fb7-0540-2669-9b22-2b0aaa562e8f",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "unrelated: found out why Plumeline sees fewer offline sessions. Their SDK holds events in memory when offline and flushes on reconnect. If the app is killed in between, they're gone. Need to ask them about the persistent queue setting",
+    "ts": "1785942050.155857",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03ST8FKP",
+      "ts": "1785942207.000000"
+    }
+  },
+  {
+    "client_msg_id": "64a6bd12-d492-474a-5901-e3d38b4e821f",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll set `persistentQueue=true` tomorrow",
+    "ts": "1785942614.025496",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ce02bb52-c0aa-0db5-a46d-c3d8f6c7f3c6",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Paywall edge cases before I write them wrong. (1) refund: Google tells us the purchase state changed, we downgrade at next sync. What about regions the user downloaded above the free limit? (2) family sharing on Apple (3) grace period when a payment fails, 7 days on Play and 16 days on Apple (4) restore on a new device (5) free trial 7 days then auto-renew",
+    "ts": "1785945653.994735",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "reply_count": 7,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03PR7RMN",
+      "U03TB4XQ2",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1785949233.232265",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785946832.300441"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785947451.698126"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785947753.645108"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785948332.368181"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785948653.368760"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785948948.409455"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785949233.232265"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "b20d61cc-ab57-37b4-5e4e-39a80027e913",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server rules, proposal. On downgrade the user keeps downloaded regions (we never delete someone's data), but can't download new ones until they're under the cap. Existing extra regions stay usable until they delete one",
+    "ts": "1785946832.300441",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "aec69091-8d13-2c6d-f3ec-5f8a83cfb8a2",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I like that. It's gentle. Nobody gets a map taken away in the mountains",
+    "ts": "1785947451.698126",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "a03bd65b-4918-eaff-b7ce-5713adeebe2e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Family sharing: Apple will tell us via the transaction, `ownershipType` is `FAMILY_SHARED`. I'll treat it as Pro. Is that okay commercially?",
+    "ts": "1785947753.645108",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "6c2de44c-56a3-4cc0-da7b-1151e485abf0",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Yes. Family sharing is a feature we want",
+    "ts": "1785948332.368181",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "e9e15f17-c4e6-c1e8-33f3-70999ae3798c",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "grace period: Pro stays active during grace. After grace, status becomes `expired` and we apply the downgrade rule above",
+    "ts": "1785948653.368760",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "9c8eaf77-9e6d-1afd-170d-e201d1194b03",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "and the free trial is 7 days. Wren?",
+    "ts": "1785948948.409455",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "0d303d58-5abc-215d-62d0-7cdef01426cc",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "7 days, yes",
+    "ts": "1785949233.232265",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785945653.994735",
+    "parent_user_id": "U03DK9LWE"
+  }
+]

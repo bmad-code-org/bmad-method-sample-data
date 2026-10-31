@@ -1,0 +1,201 @@
+[
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* tag `v3.0.0` build #2135 passed (ios-archive, android-bundle) in 15:12 · <https://ci.fernway.example/builds/2135|view>",
+    "ts": "1790671837.051578",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "e1f151f8-a8b4-64da-46ac-95659ade2465",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS 3.0 build uploaded and submitted for App Review. Status: Waiting for Review. Scheduled release: manual",
+    "ts": "1790673006.832868",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dba2153d-2ed7-ffdb-84f5-48ea9d2843af",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you. Manual release means we press the button on Oct 6",
+    "ts": "1790673129.587832",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "22150728-f83f-236a-3025-fff950151f2f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'm turning off my alarm for the first time in two weeks. Enjoy this moment",
+    "ts": "1790676024.772214",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6e1a6e02-530f-5447-268e-44169ba56a1b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Android bundle `3.0.0 (rc1b)` submitted to Play production, staged rollout configured: 10 percent first, then 50, then 100. Device catalog: tablets included",
+    "ts": "1790686814.377433",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c132b821-343d-2365-d065-cb0367f5762d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you Jun. Great job on a week of context handover",
+    "ts": "1790687429.396734",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f842aa2a-be5d-90ef-6a77-da7b1425a063",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll sleep for a week after Oct 6. maybe",
+    "ts": "1790687558.664793",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8f3fa370-d63a-2c20-6548-2848343d1960",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Today's only analytics change: events for `app_review_prompt_shown` and `pass_screen_viewed` added, validated in CI. After release I'll watch `purchase_started` / `purchase_completed` closely",
+    "ts": "1790690451.561302",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5ff66465-b524-74bd-689d-08cfdd8b92f2",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Thanks to everyone for today's submissions. Whatever the stores say, I'm proud of how you handled the last month, especially the three unplanned changes. Tablets, analytics, and the storage rewrite. Each time the decision was made in the open with a reason. I'd like to keep that",
+    "ts": "1790701251.456766",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03OV1NHS",
+          "U03ST8FKP"
+        ],
+        "count": 6
+      }
+    ]
+  }
+]

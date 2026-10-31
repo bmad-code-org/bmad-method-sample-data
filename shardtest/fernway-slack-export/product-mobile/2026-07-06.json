@@ -1,0 +1,757 @@
+[
+  {
+    "client_msg_id": "ba27dba6-e8fe-f1f9-1c0c-81bac6a6cf03",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "morning! pushed the first pass of the region picker. no tile download yet, just the UI and a stubbed list",
+    "ts": "1783323023.484469",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5917d1a3-f60f-79dc-1e61-7a439d4b3c74",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "looks good on my phone. the bounding box handles are a little hard to grab",
+    "ts": "1783323267.096089",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5712f356-6dd1-28ce-15f4-9468445bbc13",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yeah, I noticed. making the hit area 44pt",
+    "ts": "1783323325.935248",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "afe45e43-9c2e-5af9-3575-da974692daf0",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android downloader design sketch. Foreground service `RegionDownloadService`, one coroutine per region, a repository emitting `StateFlow&lt;DownloadState&gt;`, notification channel `region_downloads`. Cancel from notification supported, pause not supported in 3.0",
+    "ts": "1783326636.480161",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d1d46664-b57c-5efe-24dc-d4e410959359",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "do we offer pause on iOS? currently my sketch has it",
+    "ts": "1783327539.502880",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "892a0502-2623-81dc-0634-97479e66a616",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "pause is cheap on iOS because URLSession gives it for free. Offer it on iOS. Android: pause = cancel with resume. The UI says \"Pause\" on both, I don't want the user to care",
+    "ts": "1783329034.024033",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "99aca29f-381d-ade3-dd43-df0ba7005489",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "fine, I'll do pause as cancel plus keep the partial file",
+    "ts": "1783329309.942804",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8493ccde-4bbf-3a35-0f24-db3019fa6f3a",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "wait, so the word on Android is \"Pause\" but it's really \"stop and resume\"? Is the notification going to say \"Paused\"?",
+    "ts": "1783329620.141845",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "638e0214-eb98-d0a2-4b3c-e793cecc4e25",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "yes",
+    "ts": "1783329721.111261",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "76456596-6d06-1fd4-a0a8-5486f8e988c1",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok, then same word on both",
+    "ts": "1783329805.097320",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5f30f7be-60dc-885f-1590-b2f22c2fb703",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Tab bar discussion before I build it. Today: Explore, Map, Routes, Profile. For 3.0 Ines drew 5 items: Explore, Map, Regions, Routes, Profile. Do we really need Regions as a tab? It's where the offline downloads live and I think it deserves a tab. But five tabs on an SE is cramped",
+    "ts": "1783337403.583379",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783337403.583379",
+    "reply_count": 2,
+    "reply_users": [
+      "U03IM6CTB",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1783338959.238325",
+    "replies": [
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783338622.889671"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783338959.238325"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "156b70b7-63dc-6154-a4ff-e009937d6dc5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "The SE shows five icons fine at 44pt. Regions is the new headline feature, it belongs in the bar. Labels stay one word",
+    "ts": "1783338622.889671",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783337403.583379",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "cddd114c-44bf-8f60-5715-9a0964035524",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "agreed on five. If someone sees the SE as cramped we revisit",
+    "ts": "1783338959.238325",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783337403.583379",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "user": "U03WA5YGD",
+    "type": "message",
+    "subtype": "channel_join",
+    "ts": "1783345837.582381",
+    "text": "<@U03WA5YGD> has joined the channel"
+  },
+  {
+    "client_msg_id": "84c39621-e172-d613-dfe6-d3a394f92098",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Hi team. Joining to follow v3.0 more closely. Please keep decisions in threads so I can catch up without reading everything. Thanks :pray:",
+    "ts": "1783345891.910351",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03WA5YGD",
+      "ts": "1783345938.000000"
+    },
+    "reactions": [
+      {
+        "name": "wave",
+        "users": [
+          "U03PR7RMN",
+          "U03ST8FKP",
+          "U03IM6CTB",
+          "U03DK9LWE"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "client_msg_id": "6bb967de-ef2d-24c9-7c24-af35cde2957f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Welcome <@U03WA5YGD>. Yes, that's the plan. Decisions get written in the thread where they're made, and I'll try to reply \"decided\" so they're searchable.",
+    "ts": "1783347007.447109",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "28918c9a-5f33-81fc-27bd-3098d361d04b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "perfect",
+    "ts": "1783347152.842533",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "09cdbbed-3750-4b61-7c0b-05a482b24df6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Trail-closure push alerts: I can get the ingest + matching running by end of July. Matching = closure polygon vs. the user's saved routes and downloaded regions. Anyone object to using downloaded regions as the trigger for alerts?",
+    "ts": "1783351548.909858",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "reply_count": 7,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03IM6CTB",
+      "U03JH2ZVA",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1783352612.544148",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783351898.918958"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783352011.418488"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1783352338.551138"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783352416.886499"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783352486.592396"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783352579.503467"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783352612.544148"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "f4aab42b-6a6c-0a5f-54b1-e35399cc37e4",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "makes sense, people who bother to download a region care about it",
+    "ts": "1783351898.918958",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "4044c825-f787-e99e-63e5-005d1ea9df40",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "do we notify for every closure or only ones intersecting a saved route?",
+    "ts": "1783352011.418488",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "bb549167-bcfe-b924-c42c-d16da151ae56",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "both are possible. my instinct: regions get a daily digest, saved routes get an immediate alert",
+    "ts": "1783352338.551138",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "828c050f-f66e-8278-80cb-52b9c386e95a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I like that. Ines can you draft copy for both?",
+    "ts": "1783352416.886499",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "193c486b-21ca-c112-a57f-5f0802f26184",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "yes. tone question for later: do we say \"closed\" or \"closed to hikers\"? some closures are for bikes/horses only",
+    "ts": "1783352486.592396",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "d79a997f-160c-9d14-e716-cfa1a0db2ea6",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "\"closed\" with a subtitle describing who it applies to",
+    "ts": "1783352579.503467",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "f9c80838-e25a-2315-6086-dcefdb89a2dd",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "good, that works",
+    "ts": "1783352612.544148",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03JH2ZVA"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1783351548.909858",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2046 passed (ios-unit, android-unit, lint) in 6m 3s · <https://ci.fernway.example/builds/2046|view>",
+    "ts": "1783354851.027608",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "67445287-42c2-d749-4bd1-9ff24fddace6",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Monthly numbers for June, since people ask: monthly actives 118k (up 4% on May), new installs 600/day, iOS 71 / Android 29. Day-30 retention 17%. Paid conversion: none, no paid tier yet. Rating: 4.5 on iOS (3,102 ratings), 4.2 on Play (1,880 ratings). Top complaint in reviews: \"can't use offline\", 61 of the last 200 reviews",
+    "ts": "1783355442.159000",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03WA5YGD",
+          "U03PR7RMN"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1783355442.159000",
+    "reply_count": 2,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1783356086.105379",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783356029.658813"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1783356086.105379"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "41c3ebc3-cb2a-6da0-a0ee-1d97f239a522",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "the review complaint is the pitch for 3.0 in one line",
+    "ts": "1783356029.658813",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783355442.159000",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "4c559789-ef6c-acad-5ed4-9ca2bd574713",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "use it",
+    "ts": "1783356086.105379",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783355442.159000",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "68dcacf2-229d-d7a4-c636-f5c545b25300",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Android/iOS split for the last 90 days coming tomorrow, one dashboard export is acting up",
+    "ts": "1783356936.236431",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03ST8FKP",
+      "ts": "1783356987.000000"
+    }
+  }
+]

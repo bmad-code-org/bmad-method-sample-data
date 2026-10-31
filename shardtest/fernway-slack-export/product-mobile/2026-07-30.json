@@ -1,0 +1,354 @@
+[
+  {
+    "client_msg_id": "21b1609c-1cb0-308e-f373-e23ae2c4c157",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Low-disk handling: if free space after download would be under 500 MB, we block and show the sizes. Fine?",
+    "ts": "1785396053.068019",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d993bb6a-a764-3254-fc53-c60e7f1eda8d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes, 500 MB is a sensible floor",
+    "ts": "1785396618.978081",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "28d16eb7-ab15-eefa-14a0-f9dc175658ee",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "cool",
+    "ts": "1785396680.170230",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0bd5301f-a73e-3b4e-44cf-eb4fb2f663a2",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: same rule. Using `StatFs` for free bytes",
+    "ts": "1785399136.269565",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "85ef0509-bcf4-6de9-5495-9ba5b8f09029",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Wren, when are we picking the Pro price? Ines needs it to finish paywall copy and the stores need the SKUs",
+    "ts": "1785403856.728569",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785403856.728569",
+    "reply_count": 2,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1785405332.662106",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785405029.882743"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785405332.662106"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "e4763189-7a23-ebb0-9948-9ef89c486c82",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'm running a price survey. I'll have results by the third week of August. Ines, keep the placeholder",
+    "ts": "1785405029.882743",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785403856.728569",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "b063168e-55bf-c988-dd0a-a60cf7962dc4",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok",
+    "ts": "1785405332.662106",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785403856.728569",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "78432c00-817b-6080-df88-0b046416cb20",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Plumeline iOS SDK integrated on a branch. a `track()` call round trip shows in their live view in under 2s",
+    "ts": "1785416704.015544",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a916191d-0309-a9bb-b458-412858bde83f",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I see them! first events arrived",
+    "ts": "1785416906.909584",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "62161f85-95f4-02b3-d01c-0eb963a34c3e",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "oh and the Android SDK is 3.8 MB, so not 2",
+    "ts": "1785417057.949866",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "80916cf9-2e27-c814-254c-c983f91fddee",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "ugh. okay, nothing we can do now, we'll live with it",
+    "ts": "1785417169.270528",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2075 failed (android-lint) in 4m 51s · <https://ci.fernway.example/builds/2075|view>",
+    "ts": "1785421526.017179",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "adab263c-672f-cfaa-5239-a18ac9d88295",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "unused resource from my downloader notification. fixing",
+    "ts": "1785421623.102135",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2079 passed (ios-unit, android-unit, lint) in 6m 15s · <https://ci.fernway.example/builds/2079|view>",
+    "ts": "1785422415.025093",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "082e85a4-aa05-2c47-4ad5-e44f52399dbc",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "test plan for beta 1 is in the wiki, for Aug 4. It's 140 cases. the offline set is 38",
+    "ts": "1785424819.129996",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dfd50844-bcf8-0432-7c60-5ba289dd8047",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "reading it now",
+    "ts": "1785424926.720141",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

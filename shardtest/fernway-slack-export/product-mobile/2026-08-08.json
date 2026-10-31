@@ -1,0 +1,79 @@
+[
+  {
+    "client_msg_id": "e965de5f-1738-e974-18eb-ad26ee78fd81",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Saturday hike with b1 and no signal in the Ngong hills. Offline map worked flawlessly, 20 km. Region storage was still the old format. GPS dot was a bit jumpy at the start. I have 31 photos for FERN-449",
+    "ts": "1786183977.915072",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F34696029F",
+        "created": 1786183977,
+        "timestamp": 1786183977,
+        "name": "ngong-hills-offline-test.jpg",
+        "title": "Offline map in the Ngong hills",
+        "mimetype": "image/jpeg",
+        "filetype": "jpg",
+        "pretty_type": "JPG",
+        "user": "U03OV1NHS",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 3411921,
+        "url_private": "https://files.fernway.example/files-pri/F34696029F/ngong-hills-offline-test.jpg",
+        "permalink": "https://fernway.slack.example/files/U03OV1NHS/F34696029F/ngong-hills-offline-test.jpg",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "mountain",
+        "users": [
+          "U03TB4XQ2",
+          "U03IM6CTB",
+          "U03PR7RMN"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "af8a6f7c-153e-fe29-b25f-e1aecb01087f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "the jumpy dot is the first-fix smoothing. it needs 5 seconds of samples. not new, but I'll tune it",
+    "ts": "1786185625.742625",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

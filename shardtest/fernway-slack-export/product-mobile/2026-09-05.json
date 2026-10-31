@@ -1,0 +1,23 @@
+[
+  {
+    "client_msg_id": "ade6da2b-ada8-b939-c1b6-b0b50223c7eb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Weekend note: the Peninha closure callout on the Sintra route is still cut off. Jun's change helped but \"Parques de Sintra-Cascais\" is long. Shortening it to \"Parques Sintra\". Not urgent",
+    "ts": "1788604248.489759",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "client_msg_id": "b8ff7c47-d4ee-3f64-eb86-50b330409dd9",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "pack downloader: Range resume works. kill at any point, relaunch, continues from the byte it stopped",
+    "ts": "1786433710.659523",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5af84132-25bb-7aaa-3716-fa15ff9098fd",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "will pound on it as soon as it's on a build",
+    "ts": "1786433786.162249",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "57f90cb2-9149-3e4a-7d62-e091b4b7f3a2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "`.fernpack` for Monarch Peak (118 MB) on staging, builds in 40s. Sierra Nevada pack is a 1.7 GB single file. CDN has to cache that with range requests enabled, I'm checking the config",
+    "ts": "1786436131.938214",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1bd0db53-f852-998a-b697-ab409c79b895",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Cloudflare-style edge range caching works but only if the origin supports `If-Range`. adding that",
+    "ts": "1786437600.997611",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d14e5773-1be8-d0d5-09ce-1ce2291b9bb4",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Closure callout wording. Draft: \"Closed: Skyline Loop. Rockfall. Hikers, Horses. Until Aug 20.\" For indefinite closures: \"Closed until further notice\". Planned: \"Closing Aug 21 for maintenance\". Yes? No?",
+    "ts": "1786440628.708650",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "67d65a27-9665-6717-a922-4e309216f81a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes to all. Keep the `appliesTo` icons too",
+    "ts": "1786441239.188139",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f7a11d30-0c8d-04b1-bd6c-3609e66ae466",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the feed has `reason` as free text, up to 200 characters. You will get weird things like \"Bear activity - bear cubs observed near trailhead - please use alternate route\"",
+    "ts": "1786441510.249392",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5485da40-d76a-b0c0-ba47-3ec876b45f34",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll truncate to 40 characters in the callout and show full text on tap",
+    "ts": "1786441810.587336",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "aa6b6c6a-fc11-2fc5-4300-920cddeb3925",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "The storage rewrite is the biggest unplanned thing in the plan so far. I want to know where it could bite us a second time. Tomas, Dee, Jun: each give me your top two risks by Wednesday",
+    "ts": "1786442419.566244",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7b337370-2122-402c-20a3-a984fdc26e4c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "(1) pack index memory on old devices (2) verify time on large packs. With 150 MB packs, both shrink",
+    "ts": "1786444235.117624",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f5a33596-cb51-1ee6-860e-e30f088673cc",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "(1) CDN cache behaviour with range requests (2) manifest and pack versions getting out of sync when I rebuild during a user's download. I'll add an ETag check",
+    "ts": "1786444852.570919",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "048825f1-0d8e-1b75-edea-c74124ee4362",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "standup: pack downloader, per-pack verify. Question to Jun: pack filenames, are they `&lt;regionSlug&gt;-&lt;n&gt;.fernpack`? ",
+    "ts": "1786446013.743107",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3b2d20b3-8c2f-9461-c237-917f02b930f6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "for 3.0, yes. Later with content hash in the filename for CDN caching, I'll tell you",
+    "ts": "1786446659.811794",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b8cfe3c1-da16-6dae-109c-2da7a6faf39d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "PR up: the Android pack reader. Memory mapped, index lookups via binary search on a sorted tile id array",
+    "ts": "1786453822.854282",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1746b28b-96b3-2697-d950-1879fa323a46",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'll review tomorrow",
+    "ts": "1786453973.549643",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2087 failed (android-unit) in 7m 50s · <https://ci.fernway.example/builds/2087|view>",
+    "ts": "1786456244.429161",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "77188132-367b-1dbc-e924-41cd68a9ad80",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "the old `RegionStoreTest` still references mbtiles. deleting it with the whole class",
+    "ts": "1786456370.040328",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2088 passed (ios-unit, android-unit, lint) in 6m 7s · <https://ci.fernway.example/builds/2088|view>",
+    "ts": "1786456720.181955",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "ba8acbb1-f0ca-71cb-ded2-8be0ef5995c5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'm going to show the paywall screen in design review tomorrow if anyone wants to join. 30 min",
+    "ts": "1786460405.314562",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

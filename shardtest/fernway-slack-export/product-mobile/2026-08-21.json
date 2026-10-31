@@ -1,0 +1,431 @@
+[
+  {
+    "client_msg_id": "673196f7-68de-576d-5744-45953624b1f8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Deep links: `fernway://region/sierra-nevada` and the web `https://fernway.example/r/sierra-nevada` both open the region sheet. Universal links work once the apple-app-site-association file on the web domain includes `/r/*`. Jun, can you add it?",
+    "ts": "1787302835.121974",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787302835.121974",
+    "reply_count": 2,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1787304952.398979",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1787304608.002580"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1787304952.398979"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "dc7388e1-61ba-d216-3314-04a83771a4f2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "done. It was missing the `/r/*` path",
+    "ts": "1787304608.002580",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787302835.121974",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "125a6304-4cc9-df85-9e6a-b7b053925983",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "works",
+    "ts": "1787304952.398979",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787302835.121974",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "ac6b87c8-816f-c616-9c41-bcf7fbff6b5a",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "standup: pack reader merged, downloader sequential in progress. Blocked: none. Yay for deleted code",
+    "ts": "1787310016.327413",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c8514a9b-84cb-0130-15f7-93efa202044a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Answer on Sep 3: no. Reasons: (1) we just reversed our storage design, this is the part of the app that must not lose people's offline maps (2) Oskar needs about five working days of full-regression and beta 2 starts Aug 31, so submitting before Sep 8 means shipping untested storage (3) a bad launch on Labor Day weekend is worse than a quiet one. Sep 15 holds. We can still do a \"coming soon\" campaign for Labor Day weekend with a waitlist.",
+    "ts": "1787317220.454610",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03OV1NHS",
+          "U03JH2ZVA"
+        ],
+        "count": 4
+      }
+    ],
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "cff2956f-424a-a646-cd83-f6474638d58a",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Fair. I would rather be right than early. Sam, can we put a waitlist page up?",
+    "ts": "1787318132.589855",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "cfc90e8d-9bcc-c8be-8e07-ca43283b5253",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "yes, I can do it on the marketing site tomorrow. Email capture plus a TestFlight invite for the first 200",
+    "ts": "1787318421.339368",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "ba98611e-33b9-f0ff-9a52-a5219c993b0b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "do it",
+    "ts": "1787318578.942737",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "19df7f4c-7139-d016-2077-971d67439a47",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Pinning Sep 15 as the working date",
+    "ts": "1787319646.689967",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "client_msg_id": "c8d683d4-5284-a5fd-7487-dfc63c933240",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Hero B final, with the offline-region phone screen",
+    "ts": "1787322654.518151",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F5543E7605",
+        "created": 1787322654,
+        "timestamp": 1787322654,
+        "name": "hero-b-final.jpg",
+        "title": "Hero B final composite",
+        "mimetype": "image/jpeg",
+        "filetype": "jpg",
+        "pretty_type": "JPG",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 1710044,
+        "url_private": "https://files.fernway.example/files-pri/F5543E7605/hero-b-final.jpg",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F5543E7605/hero-b-final.jpg",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "1d5f2f65-937f-9124-f696-5c892d16b96b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Daily digest working with the real ranger feed: 6 closures today across our pilot regions. First real alert delivered to Wren's phone. He tapped through",
+    "ts": "1787324425.329919",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e27bf660-cf85-aa29-a434-fd828d2ba04a",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I did. very satisfying",
+    "ts": "1787324531.207030",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4ac68227-ca66-ca4f-6f02-8fd50e245245",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 8 of v3.0, and a long one.\nGreen: pack format landed on both platforms, 150 MB pack cap, closure alerts with real ranger data, tab bar fixed after beta feedback, free vs Pro split decided (2 regions free).\nYellow: paywall implementation (waiting for the Pro price), Android sequential downloader, store listing, Plumeline parallel run showing fewer events in offline sessions.\nRed: none. But I want to name the biggest risk: the schedule has no slack after Sep 15. Any new scope breaks it.\nDecisions this week: Sep 3 as a release date was proposed and declined. Sep 15 stays. Beta 2 is Aug 31. Please read Oskar's updated test plan.",
+    "ts": "1787326231.982982",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "client_msg_id": "892fef7d-6100-5891-de28-2cc043090d10",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Fernway turns 5 on Oct 3. Wren, do we do something? A hike? A thing on social?",
+    "ts": "1787331630.369624",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "68d710c4-871d-681a-248b-8b127132959c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "a hike. Oct 3, Saturday. Anyone in the Bay Area, Lisbon, Berlin: local hikes, post photos in #general",
+    "ts": "1787332547.104329",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "hiking_boot",
+        "users": [
+          "U03IM6CTB",
+          "U03TB4XQ2",
+          "U03PR7RMN",
+          "U03ST8FKP",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 6
+      }
+    ]
+  }
+]

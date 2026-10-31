@@ -1,0 +1,472 @@
+[
+  {
+    "client_msg_id": "f53c6eae-a6ae-b7ab-98f7-9d58ce55534f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "2.8.3 is submitted. fingers crossed",
+    "ts": "1782979525.264730",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1cb91869-1cf6-2b4d-1611-2ec4a386eecb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": ":crossed_fingers:",
+    "ts": "1782979582.975459",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "471b65b6-17cc-5b34-d13c-c62272140eb9",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Not yet in the channel but a thought on the 3.0 test plan: do we plan to test with real mobile data? I want 3 SIMs in different countries. I can buy them",
+    "ts": "1782983404.554268",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2c01753a-9a4b-6be6-a910-e166fe48f137",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "write me the budget in a DM, don't hold back",
+    "ts": "1782983579.475415",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ec724b61-026f-62f8-8b57-716bed41aad7",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "CI is slow on Android since we added instrumented tests. 19 min. Can we run instrumented on main only, not on every PR?",
+    "ts": "1782988536.115082",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "110f6c14-5b43-807a-2849-eb646c5a49a2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "yes, I can add a label trigger: PRs with `needs-device-tests` get the long suite",
+    "ts": "1782989424.838953",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4e95b1ce-345b-cf6f-dc3b-f61adcaf7359",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "great",
+    "ts": "1782989561.840060",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f5e50d23-571a-c088-a0d6-0f85ae3252d4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "standup notes (written, since half the team is async). Tomas: finishing region picker states (idle, selecting, estimating, downloading, verifying, done). Blocked: none. Question for Jun: will the manifest have a `version` per region so I can show \"update available\"?",
+    "ts": "1782990050.108305",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b11d5629-4e4a-3033-768f-eca1764ca2ab",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "yes. `version` is an integer, bump on rebuild",
+    "ts": "1782991244.238429",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "376dd7e9-7ad1-e802-9bf2-dc8ec3590225",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Heads up from the roadmap review this morning. Wren wants v3.0 in the stores on Aug 18. That is the date going in the board deck.",
+    "ts": "1783002622.845246",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "grimacing",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1783002622.845246",
+    "reply_count": 5,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03PR7RMN",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1783004975.565201",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783004544.783206"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783004612.669695"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783004644.759237"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783004721.095020"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783004975.565201"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "91eb6a97-bb99-f389-a1cd-9cea883a7544",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Aug 18 is seven weeks. Offline maps alone is a big chunk of that. I need to size it properly before I say yes or no",
+    "ts": "1783004544.783206",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783002622.845246",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "d8ac2a9f-f491-0449-924c-92ebbbbdc5c2",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Agreed, nobody is committing to it today. <@U03TB4XQ2> can you size by end of next week?",
+    "ts": "1783004612.669695",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783002622.845246",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "7da144b7-706f-5ad2-cb90-b4fd795cfce3",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I can do Tuesday the 14th",
+    "ts": "1783004644.759237",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783002622.845246",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "be3a334f-36ff-169c-4aa6-b452c5585dbe",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I'll do the same for Android. Rough guess: it's less work than iOS because we already have the downloader service from the GPX import",
+    "ts": "1783004721.095020",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783002622.845246",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "30f24994-7505-c7bb-e08d-4011f622ad1e",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thanks both",
+    "ts": "1783004975.565201",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783002622.845246",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* branch `ines/onboarding-spike` build #2043 failed (ios-ui-tests) in 9m 40s · <https://ci.fernway.example/builds/2043|view>",
+    "ts": "1783008678.302572",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "4d9a400c-902e-96e3-ff9c-bce955ce4aca",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "oh, that one's mine, snapshot tests, I'll re-record",
+    "ts": "1783008869.148732",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d4e2c549-cefd-e548-b7d4-a2fc9f913ad1",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "quick q for anyone: do we have an official source for trail closures or are we scraping park service pages?",
+    "ts": "1783013456.677116",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6a541d52-857d-ae48-23d3-ab92e3ba0bb2",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "We have an agreement in principle with the regional ranger federation for a closures feed. Wren is chasing the contract. Until then assume it's the park service RSS feeds",
+    "ts": "1783014105.752215",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4cc05e00-d608-bc15-e4f5-ac6b83621858",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "cool, RSS first then, I'll keep the ingest pluggable",
+    "ts": "1783014156.325008",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

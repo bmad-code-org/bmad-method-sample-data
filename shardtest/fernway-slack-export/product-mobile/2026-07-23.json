@@ -1,0 +1,525 @@
+[
+  {
+    "client_msg_id": "0fd5e35a-e534-e9b1-abbb-c9b7e6d65fdf",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "download manager: resumed from a killed app for the first time. there was cheering in my kitchen",
+    "ts": "1784791213.824560",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7446facf-3335-19af-bf8b-f67fcdba227e",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": ":clap: :clap:",
+    "ts": "1784791556.542959",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e37ece15-045c-4e63-6b77-8e657aa1e466",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Debate time. Best hiking snack: (1) trail mix (2) a cheese sandwich (3) the dried mango Oskar brought. Wrong answers only",
+    "ts": "1784797251.178206",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "yum",
+        "users": [
+          "U03OV1NHS",
+          "U03IM6CTB"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1784797251.178206",
+    "reply_count": 5,
+    "reply_users": [
+      "U03OV1NHS",
+      "U03IM6CTB",
+      "U03TB4XQ2",
+      "U03ST8FKP",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1784799718.039110",
+    "replies": [
+      {
+        "user": "U03OV1NHS",
+        "ts": "1784797833.280329"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784798158.393417"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784799005.268753"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784799610.983234"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784799718.039110"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "a2048e1c-a3fd-7e8e-0f9c-e775354df12e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "push queue is live in staging. fake closure for \"Skyline Loop\" sent a notification to my test phone in under 3 seconds",
+    "ts": "1784797557.145411",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9fe511fc-9646-f31f-a176-82be66b96397",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "the mango is correct and you know it",
+    "ts": "1784797833.280329",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784797251.178206",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "56e2a08c-ff40-94e3-d5c5-5bef05cb7cec",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "cheese sandwich, because I have a Portuguese heart",
+    "ts": "1784798158.393417",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784797251.178206",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "9d685a90-4810-a705-f32a-7877a6225d7d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "pretzel. I'm German. I accept no other answers",
+    "ts": "1784799005.268753",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784797251.178206",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "2e2f240c-9a28-bfc7-6a74-dee0b390a574",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "none of these, you want a cold boiled potato",
+    "ts": "1784799610.983234",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784797251.178206",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "81e86edc-65dd-3ff5-027d-f02e3f718048",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Sam that's not a snack that's a punishment",
+    "ts": "1784799718.039110",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784797251.178206",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "cf4f32fb-e024-e761-ea54-47e3975123e8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Region updates. When Jun publishes a new pack version for a region, how do we update? Options: (a) re-download the whole region (b) deltas between pack versions (c) per-pack replacement, i.e. only changed packs. We have multi-pack regions on the roadmap, not yet decided",
+    "ts": "1784804453.435135",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784804453.435135",
+    "reply_count": 3,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03PR7RMN",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1784806294.925657",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784805614.725737"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784806240.925701"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1784806294.925657"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "69bfd032-e1c9-ae32-767d-24c0f9aae969",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Deltas are hard on a flat file and not worth it. Since I'm planning for regions to be a set of packs, per-pack replacement gets most of the saving with no new format. Map data changes slowly, most regions will update once every month or so",
+    "ts": "1784805614.725737",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784804453.435135",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "86c7c357-ae50-5a77-7741-e060f12ba20a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Then (c) when multi-pack lands, (a) until then. No deltas in 3.0",
+    "ts": "1784806240.925701",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784804453.435135",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7b9578e6-13d1-975a-85d4-e44db076078d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "agreed",
+    "ts": "1784806294.925657",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784804453.435135",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "258deef0-edfa-dca1-3673-ddd695835ff6",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android Pixel 6 notification channel shows \"Miscellaneous\" instead of \"Trail closures\". Where's the channel name set?",
+    "ts": "1784812510.694342",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "43632b0a-d2f8-9a11-5400-f43cd3f025ec",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "it's not set, I'll add it. FERN-425",
+    "ts": "1784812854.196040",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-425* Android: name the \"Trail closures\" notification channel was created by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-425|open>",
+    "ts": "1784818824.287058",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "726c2d28-0a2b-d911-534e-a88c63d57bc0",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Question for <@U03PR7RMN>: the paywall screen. Do we show the price before the user taps Try Pro, or after?",
+    "ts": "1784820627.559902",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "955fd1e2-f8fa-dad7-08fe-794337f4e55d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "before. Apple rejects hidden pricing, and it's honest",
+    "ts": "1784820926.911212",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "692fa251-5ccb-3ee3-95a1-6edf98eeb98a",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok. what price do I design with?",
+    "ts": "1784820965.402798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b64c3757-343c-86fb-e7f5-1192350dd637",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "placeholder \"$X.XX / year\". Wren hasn't picked it. Don't design around a number",
+    "ts": "1784821219.197292",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "24e76e71-b99d-f55f-51f4-3ffacce6ccc7",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "lol ok, placeholder it is",
+    "ts": "1784821282.184180",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

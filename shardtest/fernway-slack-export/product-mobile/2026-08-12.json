@@ -1,0 +1,589 @@
+[
+  {
+    "client_msg_id": "9cbd43a9-9b13-49d0-f985-033d0b73914b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Heads up on the tile CDN bill. Bandwidth for region downloads doubled versus June, mostly because beta testers re-download regions while testing. I want a rule so one weird region doesn't run away with the bill. Thoughts?",
+    "ts": "1786521923.574282",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "reply_count": 11,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03JH2ZVA",
+      "U03PR7RMN",
+      "U03IM6CTB",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1786527693.852492",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786522846.278888"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786522928.750435"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786523447.106645"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786523637.020243"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786524034.228669"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786525854.890938"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1786525964.611678"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786526119.601445"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786526162.413379"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1786527624.566162"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786527693.852492"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "24749d94-6db1-7911-91cf-bfea1690ef1f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "A cap per pack file would also help the client: a predictable max size means predictable verify time and disk checks",
+    "ts": "1786522846.278888",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "b552b12d-ff73-1fba-8188-b72a6066ea37",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "what's a sensible cap?",
+    "ts": "1786522928.750435",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "4359a54b-5313-995d-815a-393e51081898",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "1.7 GB for Sierra Nevada is silly for a phone. How about splitting big regions into packs of at most 150 MB each, with the region picker presenting them as one region. Server does the splitting. Client downloads packs in sequence and each one verifies on its own, so a failure means redo 150 MB, not 1.7 GB",
+    "ts": "1786523447.106645",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "0ce68584-a4f5-483b-40ab-d5504fbbe270",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "that's a much better failure mode. And resume per pack is trivial",
+    "ts": "1786523637.020243",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "2941faff-607c-b904-3512-f9bded01135d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I like it. Per-pack progress in the foreground notification will be a bit more work but fine",
+    "ts": "1786524034.228669",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "2ab2697b-4d84-e308-5eca-4696d08a3aed",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Does that change the region picker? Users should still pick a region, not 12 packs",
+    "ts": "1786525854.890938",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "252c657f-dc57-bfb4-a37b-883422582ac6",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "They see \"Sierra Nevada, 1.7 GB\". Under the hood: 12 packs. Progress is one bar",
+    "ts": "1786525964.611678",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "6fb7734a-077e-c77a-a4d9-e7d57b39260b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "then I'm good. Decision: packs are capped at 150 MB each. The server splits larger regions. The picker still shows one region with the total size.",
+    "ts": "1786526119.601445",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03JH2ZVA",
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03IM6CTB"
+        ],
+        "count": 4
+      }
+    ],
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "dd6d0e35-48e3-65a0-7c2e-ef5a8b19f33b",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll write that into the manifest spec. `packs: [{id, bytes, sha256}]` per region",
+    "ts": "1786526162.413379",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "3792a25e-ba33-8b9c-19bb-eb505d786da6",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "test case idea: kill during pack 7 of 12 and see if only 7 is redone",
+    "ts": "1786527624.566162",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "8551d5c9-06da-ec09-43a7-06fad31f88a3",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "that's the test",
+    "ts": "1786527693.852492",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786521923.574282",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "916c71f6-4cf3-0135-1a94-f7041eb892f9",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Fun fact from today's CDN logs: 71% of our downloads come from 9 countries and the top region is \"Cascade North\". Not surprising, but it makes the demo region choice easy",
+    "ts": "1786532446.620255",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d6be7669-4bf1-fb5b-1c7c-962fd1790f64",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Quick data: what share of our downloaders are on cellular? Asking for size warnings",
+    "ts": "1786540241.694915",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1b71182d-e041-050e-6600-e5e62ed0c621",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Anyone else seeing the iOS simulator crash with a \"Metal device lost\" on the Sierra pack? It's the 1.7 GB single file I used for testing, before multi-pack splitting. The real packs are 150 MB max, so this is fixed by Jun's change",
+    "ts": "1786541412.530371",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786541412.530371",
+    "reply_count": 2,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786541785.293477",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786541748.354466"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786541785.293477"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "94c1c409-93e9-5543-4bf7-e18d195c7893",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Right, that was the old single-file spike. New builds split it. Old sim data can be deleted",
+    "ts": "1786541748.354466",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786541412.530371",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "bad32eb4-9f9c-7c8d-98f2-bf08048180d1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "deleted, thanks",
+    "ts": "1786541785.293477",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786541412.530371",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "06039ebd-3da4-3ed8-f2c1-86e23918f7c7",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "beta data so far: 41% of region downloads started on cellular. 12% of those were over 500 MB",
+    "ts": "1786542910.534475",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d4a3a4dc-c039-a5f1-03ee-7d7b205969b5",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "good argument for the warning dialog Ines designed",
+    "ts": "1786543026.090691",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "34b23338-8860-dba8-fc1d-d070f4f36cc8",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The kill-test harness is in CI as a nightly job. It downloads a 12 pack region, sends SIGKILL at a random byte count between 1 and 10 times, resumes, then checks sha256 against the manifest. 40 runs overnight: 40 pass on iOS simulator, 38 on Android emulator, 2 failed with a timeout during the emulator boot (not our code)",
+    "ts": "1786545035.614000",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "tada",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1786545035.614000",
+    "reply_count": 1,
+    "reply_users": [
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1786545624.374532",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786545624.374532"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "21ffd60d-bc8f-0d7f-d527-77e24c8943e0",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "the two failures: emulator boot flake. I'll add a retry",
+    "ts": "1786545624.374532",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786545035.614000",
+    "parent_user_id": "U03OV1NHS"
+  }
+]

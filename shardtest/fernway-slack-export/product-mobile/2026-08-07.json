@@ -1,0 +1,540 @@
+[
+  {
+    "client_msg_id": "bbcd6c6f-e54b-5a03-d153-951bf2c13ab7",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "pack reader spike: parse header, mmap index, read one tile. 60 lines. it's almost insultingly simple",
+    "ts": "1786087232.860689",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9cae8010-4c50-ddfb-38d6-b8d5fa6aa0ed",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "that's the idea!",
+    "ts": "1786087336.358263",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "95159b89-0d5c-5ad1-95da-87735e681cf8",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android question for Jun: is the pack little-endian everywhere?",
+    "ts": "1786092040.546730",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ec6d27ba-6137-971d-29fa-652fe45ad669",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "little-endian everywhere, header is 64 bytes, `FERNPACK` magic, then version, tile count, index offset",
+    "ts": "1786092168.780188",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ab86ad36-a677-ee96-c39e-49ab52e1d7e7",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "thanks",
+    "ts": "1786092200.059988",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "33ca5352-10a8-4316-ca13-5e1ea43e8f15",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Post-mortem of the corruption bug, written while I'm still annoyed. What happened: on the kill-and-resume path, the background URLSession finished writing bytes to its own temp file after our process died. On relaunch, we first resumed from the stored byte offset and then, separately, the delegate delivered the completed temp file from the previous attempt. Both paths appended the same range into the MBTiles DB, the second one writing a page twice. SQLite is robust to a lot, not to us appending pages twice. Why we missed it: our tests killed the app between chunks, never mid-chunk, and never with a background session still in flight. Beta found it in 3 days because Oskar kills things for fun. What we change: (1) the pack format makes the damage class impossible: the only state is the file length, (2) kill-tests in CI with a script that sends SIGKILL at random byte counts, (3) a debug screen showing pack integrity",
+    "ts": "1786096800.442742",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 4
+      }
+    ],
+    "thread_ts": "1786096800.442742",
+    "reply_count": 5,
+    "reply_users": [
+      "U03OV1NHS",
+      "U03DK9LWE",
+      "U03TB4XQ2",
+      "U03JH2ZVA",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1786099851.256856",
+    "replies": [
+      {
+        "user": "U03OV1NHS",
+        "ts": "1786098033.451114"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786098624.654067"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786098957.954730"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1786099223.896631"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1786099851.256856"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "28030174-2e7a-cb5c-273f-a852d693185f",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "thank you for writing this. For (2) I can contribute the kill script. I used `kill -9` on a simulator at random times and a Python harness for Android",
+    "ts": "1786098033.451114",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786096800.442742",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "feb02588-c45e-24ca-3779-57ee5c1c9d28",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android version of the lesson: our worker re-requested the same byte range after a kill, and the earlier write was already half flushed. Same class, different path. I'd add: on every resume, truncate the file to the last verified pack boundary before appending",
+    "ts": "1786098624.654067",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786096800.442742",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "cc9bf6c5-a8c1-39c8-7516-6df872855f41",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "good rule, steal it for iOS",
+    "ts": "1786098957.954730",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786096800.442742",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "a5f1cee7-f059-5833-1de3-7d0797d49be6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server could help: send `ETag` per pack and reject `If-Range` mismatch. I'm adding that",
+    "ts": "1786099223.896631",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786096800.442742",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "84aa899c-1081-5a01-593c-2977c30adf14",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Thanks everyone. I want to say thank you to Tomas for the transparency, it makes the next one easier",
+    "ts": "1786099851.256856",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03TB4XQ2"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1786096800.442742",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "9357e47b-3677-bc95-5a3d-3e68c24d7e62",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 6.\nGreen: b1 out and tested by 22 people, closure alerts, onboarding design, iOS pack reader.\nYellow: storage rewrite (decided, in progress), Android notification work, date (will be posted Monday).\nRed: none, but the storage decision is the risk to the whole date.\nThanks to Oskar for finding the corruption in beta 1 and not letting go of it.",
+    "ts": "1786107605.255056",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "clap",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03ST8FKP",
+          "U03WA5YGD"
+        ],
+        "count": 6
+      }
+    ]
+  },
+  {
+    "client_msg_id": "8d8f5ab3-0608-c46f-a3c5-b118744d669d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Friday question: does the new storage change anything in the UI? \"Downloading\" vs \"Verifying\" states?",
+    "ts": "1786108842.882487",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a36abb25-6cad-6071-7a07-a6c684df75cf",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yes, a short \"Verifying\" state at the end while we check the sha256. 5 to 20 seconds for big regions",
+    "ts": "1786109400.659356",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4bf4902c-47be-9c7f-6f93-a75bfeeb1c5d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok, adding a state. and the copy should say \"Checking your download\"",
+    "ts": "1786109475.494402",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "07df53a5-82a5-c29d-1f65-18a52c01b754",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I like that, it explains the pause",
+    "ts": "1786109703.233614",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fa78b314-f83d-d1e7-4f0d-9cb49ecb2c25",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Beta 1 final stats before it's replaced: 22 testers, 186 sessions on trails, 31 hours of offline use, 4 corrupt region reports (all before the fix). Average rating from the survey: 4.2 out of 5. Comments mostly about the saved routes tab",
+    "ts": "1786111216.098342",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8b0f137f-a24d-850e-185c-81bbffea5777",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Plumeline `persistentQueue` is on. Re-ran offline test, events from the offline session are now sent. But the queue says it caps at 500 events and then drops the oldest. I'll ask them if that's configurable",
+    "ts": "1786115443.534326",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c1979653-05a1-73d1-e6d7-0ab2abc50af1",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "add it to my list of questions for them",
+    "ts": "1786115575.159174",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2084 passed (ios-unit, android-unit, lint) in 6m 18s · <https://ci.fernway.example/builds/2084|view>",
+    "ts": "1786118459.782391",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "2e933ef5-1bfa-b625-719a-ab46238198db",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Short note. I took the status of the 'Pro' price to the pricing advisor (the person from my last company, not a company). They will give me a view next week. I won't forget you, Priya",
+    "ts": "1786120254.961323",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8279a34a-3ad3-d7d7-1351-621fe99ebc96",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I'm not worried. I'm patient",
+    "ts": "1786120506.963753",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "client_msg_id": "47fd7702-fb85-8e58-2aed-de16cb353588",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "demo day: region picker with real download progress against Jun's staging server",
+    "ts": "1783668002.872789",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e72d2daa-4ad6-d139-217a-2ebfaade1b96",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "recording coming",
+    "ts": "1783668138.333039",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F265FF726D",
+        "created": 1783668138,
+        "timestamp": 1783668138,
+        "name": "region-picker-demo.mov",
+        "title": "Region picker + download demo",
+        "mimetype": "video/quicktime",
+        "filetype": "mov",
+        "pretty_type": "MOV",
+        "user": "U03TB4XQ2",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 18730241,
+        "url_private": "https://files.fernway.example/files-pri/F265FF726D/region-picker-demo.mov",
+        "permalink": "https://fernway.slack.example/files/U03TB4XQ2/F265FF726D/region-picker-demo.mov",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "0fb748cb-996e-8415-042e-a125fd0ba043",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": ":heart_eyes: the progress ring is exactly what I drew",
+    "ts": "1783669229.962346",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1bc2697d-5b7b-ac4f-d6e0-1247d8f0b4c0",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "thank you, took three tries",
+    "ts": "1783669311.104152",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9e6d47db-8d35-2015-2420-91bc89da7604",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "ran 40 parallel downloads against staging, server held. CPU at 30%",
+    "ts": "1783670128.723818",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "muscle",
+        "users": [
+          "U03TB4XQ2",
+          "U03PR7RMN"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "d858f104-5e20-25ee-f328-748e41e2051c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 2 of v3.0.\nGreen: region picker with real downloads, tile server under load, onboarding direction approved, closure ingest from RSS.\nYellow: Android downloader (foreground service), GPX import bug FERN-411, analytics renewal is coming up.\nRed: nothing.\nGood week. Thank you all.",
+    "ts": "1783690215.420470",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03IM6CTB"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "client_msg_id": "e6e4fb34-fe60-8c76-7892-40b904ac26e9",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Great week all. Reminder that Monday is a decision-light day for me, I'm travelling.",
+    "ts": "1783693845.824220",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9201ae65-ce64-126c-4c9f-ba55fff6be8a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "something to watch next week: our iOS 16 pool is falling fast in the testing group. I will say more when I have numbers",
+    "ts": "1783695615.540059",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3146417f-29a0-f236-607a-b7a89aef0452",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Board deck draft in the shared folder. The mobile slide reads: \"v3.0 brings offline maps, trail closure alerts and Trailhead Pass. Target release: see roadmap.\" Priya, that last bit needs to be fixed once we know",
+    "ts": "1783702841.111603",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FF956E4DEE",
+        "created": 1783702841,
+        "timestamp": 1783702841,
+        "name": "board-deck-q3-draft.pdf",
+        "title": "Board deck Q3 (draft)",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03WA5YGD",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 2210988,
+        "url_private": "https://files.fernway.example/files-pri/FF956E4DEE/board-deck-q3-draft.pdf",
+        "permalink": "https://fernway.slack.example/files/U03WA5YGD/FF956E4DEE/board-deck-q3-draft.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ]
+  },
+  {
+    "client_msg_id": "a03a1064-9d02-fe63-320e-4e4a347a9c9f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I'll make sure the date line gets updated every time it moves",
+    "ts": "1783704052.859125",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

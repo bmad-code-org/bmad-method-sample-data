@@ -1,0 +1,556 @@
+[
+  {
+    "client_msg_id": "91a0370c-3dae-a54c-45fd-cf3c2efcba65",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "(a bit late) Happy birthday <@U03TB4XQ2>! Lunch is on us, both offices",
+    "ts": "1787130015.863732",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "birthday",
+        "users": [
+          "U03TB4XQ2"
+        ],
+        "count": 1
+      },
+      {
+        "name": "tada",
+        "users": [
+          "U03IM6CTB",
+          "U03PR7RMN",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03ST8FKP"
+        ],
+        "count": 5
+      }
+    ]
+  },
+  {
+    "client_msg_id": "8d602e93-0bf6-bfd8-65f0-1e7b04a25d5c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "thank you!! I'm in Berlin at 11am, ice cream",
+    "ts": "1787130352.498403",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "836e0b14-67be-b69a-9da0-5b14e7cd00ca",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "housekeeping: the 3.1 board has 31 ideas. Without voting the board becomes a graveyard. I'll run a poll in a week. Please add ideas with a one line problem statement, not a solution",
+    "ts": "1787133633.324972",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "62e96154-ea0b-c5ed-0eef-ed1db497c424",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Store listing hero image, A or B? A is the ridge at sunrise (what we used for 2.x), B is a hiker looking at the phone with a map on a trail. I like B, it shows the product, but A is prettier",
+    "ts": "1787144406.917431",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F8AE6F0B2B",
+        "created": 1787144406,
+        "timestamp": 1787144406,
+        "name": "hero-a.jpg",
+        "title": "Hero A - ridge at sunrise",
+        "mimetype": "image/jpeg",
+        "filetype": "jpg",
+        "pretty_type": "JPG",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 1822400,
+        "url_private": "https://files.fernway.example/files-pri/F8AE6F0B2B/hero-a.jpg",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F8AE6F0B2B/hero-a.jpg",
+        "is_public": true,
+        "public_url_shared": false
+      },
+      {
+        "id": "F80B2CD350",
+        "created": 1787144406,
+        "timestamp": 1787144406,
+        "name": "hero-b.jpg",
+        "title": "Hero B - hiker with phone",
+        "mimetype": "image/jpeg",
+        "filetype": "jpg",
+        "pretty_type": "JPG",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 1693013,
+        "url_private": "https://files.fernway.example/files-pri/F80B2CD350/hero-b.jpg",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F80B2CD350/hero-b.jpg",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "two_hearts",
+        "users": [
+          "U03PR7RMN"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1787144406.917431",
+    "reply_count": 13,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03ST8FKP",
+      "U03IM6CTB",
+      "U03WA5YGD",
+      "U03JH2ZVA",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1787148002.144578",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787145053.762920"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1787145124.400715"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1787145316.647923"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1787146219.680000"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787146507.365693"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1787146710.954679"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1787146831.127813"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1787147135.545154"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1787147175.869895"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1787147242.717737"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1787147455.771764"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1787147746.408000"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787148002.144578"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "25af7ece-49ef-ceda-8c07-fe4772eeb2a8",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "B. Show the product",
+    "ts": "1787145053.762920",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "d3319b1a-30a7-2fdd-354d-2141cd7ce865",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "B, but can the phone screen show the offline region state instead of the plain map? That's the new thing",
+    "ts": "1787145124.400715",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "0f894756-7bfa-1b26-1ab0-8e6a8a6bbdeb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "yes, I can composite that",
+    "ts": "1787145316.647923",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "54923fa1-8723-688f-b77f-1087ca7b189a",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "B. Also, unrelated to the picture, I'm going to lock the free vs Pro split here so the paywall can proceed: Free gets 2 offline regions. Trailhead Pass (Pro) gets unlimited regions, plus closure alerts for saved routes. Free keeps the daily region digest. Price comes next week.",
+    "ts": "1787146219.680000",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "eabe1daf-e069-a918-a0e3-ff640504b32c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Writing that down as decided: free tier is 2 offline regions; Pro is unlimited. Tomas, Jun, you have what you need for the entitlements.",
+    "ts": "1787146507.365693",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "e05b3944-40ab-5e6d-3129-3c46261e2069",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "`maxOfflineRegions` = 2 from config for free. shipping that to staging today",
+    "ts": "1787146710.954679",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "85e296d0-9d07-f95f-56d0-817ed17baeeb",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "paywall copy updates: \"2 offline regions free, unlimited with Trailhead Pass\"",
+    "ts": "1787146831.127813",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "cc56bd66-77b4-7fc6-87df-361e74ad2cac",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "will the second region count both halves if it's split in packs?",
+    "ts": "1787147135.545154",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "be8a5984-4a1e-59a9-c3c9-afea27d9de58",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "no. a region is a region, packs are a storage detail",
+    "ts": "1787147175.869895",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "4e45a009-6ef6-6885-80a9-4e88e06e3a50",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "good",
+    "ts": "1787147242.717737",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "989ace82-e171-7f06-e568-064470cda3c2",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "For the record, I'll configure the paywall funnel events: `paywall_shown`, `region_limit_hit`, `purchase_started`, `purchase_completed`",
+    "ts": "1787147455.771764",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "fd3c3d02-6bd1-b181-840f-f95e9aef41d8",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "and the hero picture is B, correct?",
+    "ts": "1787147746.408000",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "ea6da461-c43e-f64b-255e-554b7293c015",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "B. And to repeat the unrelated decision since it's buried: free = 2 offline regions, Pro = unlimited",
+    "ts": "1787148002.144578",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787144406.917431",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "2dbfcf56-4227-f4f6-9f60-6f7c5553620c",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I added \"download a 3rd region as a free user\" to the test plan. Expected: paywall sheet, not an error",
+    "ts": "1787149852.479081",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

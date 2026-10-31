@@ -1,0 +1,392 @@
+[
+  {
+    "client_msg_id": "db293abb-b130-7337-4a2b-497a27badb74",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Code freeze day is today in the original plan lol. Obviously not. Moving on",
+    "ts": "1787037956.739599",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "39394b13-f4b0-9d12-e37d-1e7de27a32f7",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the original code freeze day now has a lovely meeting-free calendar. I'm going to use it to finish the store listing text",
+    "ts": "1787038841.805062",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7cc071bc-1957-7b6f-5398-19d6b3485d95",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Ticket hygiene day. I closed 14 tickets that are obsolete after the storage rewrite (MBTiles chunk transactions, VACUUM scheduling, db migrations). If you see an open ticket mentioning SQLite storage that I closed in error, reopen it",
+    "ts": "1787045415.226764",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bbbde88e-aed8-4394-4ad5-8aa3889295c4",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Pushed trail closure digest. A user with 3 downloaded regions gets one notification at 08:00 local with all closures in them. Tested with 4 timezones",
+    "ts": "1787058000.883809",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "be5e3b56-a419-a0c4-eb6f-42ca322e74fe",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "In Lisbon time, Ines got hers at 08:00. In Nairobi at 08:00. Singapore at 08:00. Good",
+    "ts": "1787059223.067689",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3bb59f3b-094d-84f0-bdcc-78a06df6320e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "and it's not sent on days with no closures",
+    "ts": "1787059343.318350",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-406* Tile server: chunked MBTiles download endpoint was moved from *In Progress* to *Closed* by Jun Havelock · <https://trackly.fernway.example/browse/FERN-406|open>",
+    "ts": "1787059811.515357",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "b900da79-9a0f-0b30-b886-bed9d117d917",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "great. We might want a 'quiet hours' preference in 3.1 though",
+    "ts": "1787059813.558980",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bf992df9-99e4-ff58-8b64-78c64dab5c44",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Onboarding v3 funnel from the internal beta group (22 people, so tiny numbers, but interesting): 21 of 22 reached the end, 18 granted location, 17 downloaded their \"home area\" region. Compare with 2.8: 74, 62, 4 per 100. The onboarding changes work in principle. Don't believe the exact numbers",
+    "ts": "1787059836.905579",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03IM6CTB",
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "6ad7bafa-ef45-f5d2-b31d-3a7574c106d4",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll write it on the 3.1 board",
+    "ts": "1787060109.629617",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cf9c74ff-fe31-6acb-12ff-2c9a5cbac0c6",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll take the 'in principle' :)",
+    "ts": "1787060433.817798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "170da195-85aa-2aba-8857-795a909cf56b",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "German localization question: do we localize place names or leave them as in the map data?",
+    "ts": "1787062239.261209",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5467ddfe-c8fb-12c4-975f-90bcb1bf3851",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "leave map labels as the data says. localize UI strings only",
+    "ts": "1787062508.112431",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "284df2ac-ba72-5799-bdb0-99642082e9ae",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "ok",
+    "ts": "1787062580.509103",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4804b4df-99ee-e47a-2927-a7db7688e1f3",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The kill-test nightly has run 7 nights without a corrupted region. We need 30 for me to close the tickets. Lots of kills ahead",
+    "ts": "1787065244.955571",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "494b52bd-92d2-b9b3-ea12-b9d30a2b91b9",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Update on the Co-op. They want a pilot starting this autumn: 140 stations, their own hardware, a shared account per station. The contract is being drafted. I'll share the draft when it has the final lawyer's text. I know you asked to see anything with a deliverable, Priya. I'll make sure",
+    "ts": "1787072428.523058",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1787072428.523058",
+    "reply_count": 1,
+    "reply_users": [
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1787072703.471622",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787072703.471622"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "ed08d439-fe72-552e-eb25-91cfb8af74b0",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you",
+    "ts": "1787072703.471622",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787072428.523058",
+    "parent_user_id": "U03WA5YGD"
+  }
+]

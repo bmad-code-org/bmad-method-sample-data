@@ -1,0 +1,635 @@
+[
+  {
+    "client_msg_id": "c945e439-8a68-b347-b3ac-687d1a27d074",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "standup: Wrote the offline test cases in the wiki, 38 of them. Added a section on weak signal (\"one bar, flaky\") since a lot of real users are in that state. Next: set up a network link conditioner profile for 3G flaky",
+    "ts": "1784716247.865862",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "29dc023c-d3a1-30e3-06a9-d7e2dcf53d12",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Analytics demo notes. Plumeline vs Tallyhawk vs Statwhistle.\n*Plumeline:* funnels and retention comparable to Tallyhawk, nicer cohort builder, a schema registry tool that blocks malformed events, SDKs for iOS and Android. Pricing is about a third cheaper than Tallyhawk's renewal quote.\n*Tallyhawk:* what we have. Mature, slow UI, renewal +38%.\n*Statwhistle:* cheapest, SDK is rough on Android, no schema checks.\nMy lean is Plumeline. Migration is real work: we need to port about 90 events and the dashboards.",
+    "ts": "1784725211.048434",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1784725211.048434",
+    "reply_count": 14,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03ST8FKP",
+      "U03JH2ZVA",
+      "U03DK9LWE",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1784733193.061471",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784726441.572229"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784726699.880734"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784727003.474768"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784727175.792370"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784727221.198687"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784727930.746480"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784728243.921457"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784728501.136412"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784731227.275335"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784731824.315606"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784732158.907771"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784733045.270866"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784733120.217258"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784733193.061471"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "44664e09-3f4e-cf86-bb91-79cc452bc0c4",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "What does migration cost us in engineering time?",
+    "ts": "1784726441.572229",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "b3b50e12-8026-68ff-13f1-8c498bb50ed2",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline says a day or two per platform for the SDK, and I would own the event schema and dashboards. Jun, you're the one who knows the backend events.",
+    "ts": "1784726699.880734",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "cb288282-11cb-271e-b401-d83cab242965",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I can do the SDK integration in about 3 days for both platforms if Dee/Tomas handle their call sites. Server-side events are an afternoon",
+    "ts": "1784727003.474768",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "9537baeb-74d7-e167-ece1-ebd74792c0b6",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "And we'd need to be finished by beta 2 so we see real data before launch",
+    "ts": "1784727175.792370",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "4a4ad8c0-c0f1-2851-d50e-c2eaf9225329",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "yes, I'd like two weeks of parallel run with both tools so I can check counts match",
+    "ts": "1784727221.198687",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "5bbe5eac-88d2-89fc-b1de-75fb5e74bb15",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android SDK size? Our APK is already at 62 MB",
+    "ts": "1784727930.746480",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "4f46131a-02c8-6d39-addb-2c13f45a0a20",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "they say 2-4 MB depending on modules. I'll ask for the exact figure",
+    "ts": "1784728243.921457",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "ed44e771-a71f-f6f6-a23d-f756006cbf33",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "ok. not a blocker unless it's big",
+    "ts": "1784728501.136412",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "26501c45-b8e2-4fd3-4540-f34d0528a7ef",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS side: Swift package, fine for us",
+    "ts": "1784730641.556678",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "407b81e3-f1d3-0642-852a-867dff9c2c26",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Privacy question while we're at it. Plumeline stores data in the US by default, EU region available at +20%. We have 14% EU users. Do we need the EU region?",
+    "ts": "1784731227.275335",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "389f3b8b-fc73-b979-5eef-1758873866a6",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Tallyhawk is US-only today and we're fine, we have a DPA. Plumeline offers the same. EU hosting is nice to have",
+    "ts": "1784731824.315606",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "30c38ea9-f815-7ed0-1043-a1d7697764fc",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "not paying +20% for nice to have",
+    "ts": "1784732158.907771",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "b00f963d-87c1-3dd1-3f75-6628ab0ba7bf",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "plus there's a compliance question I should have asked: the delete-by-user-id endpoint. Plumeline said \"available soon\". I'll get a date in writing",
+    "ts": "1784733045.270866",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "d3c89c52-c36d-7b98-b481-227524aa2dbb",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "add to the migration risk list",
+    "ts": "1784733120.217258",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "13d93c19-77ae-1c94-b91c-33bebd3e0e49",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "added",
+    "ts": "1784733193.061471",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784725211.048434",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2069 passed (ios-unit, android-unit, lint) in 6m 5s · <https://ci.fernway.example/builds/2069|view>",
+    "ts": "1784734226.421391",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-411* GPX import fails on tracks with more than 50k points was moved from *In Progress* to *Done* by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-411|open>",
+    "ts": "1784734800.257183",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-428* Onboarding: 4-step carousel (iOS) was moved from *To Do* to *In Progress* by Tomas Beringer · <https://trackly.fernway.example/browse/FERN-428|open>",
+    "ts": "1784736012.054595",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-429* Onboarding: 4-step carousel (Android) was created by Priya Raman · <https://trackly.fernway.example/browse/FERN-429|open>",
+    "ts": "1784736076.789280",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "fce153c8-7be2-ac6b-dfa4-1036f3691812",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Partner news so you hear it from me. We're in talks with a group of ranger stations (the Trailhead Co-op) about a pilot. They want closures and trail conditions on a single app at their stations, and a way for rangers to publish. Nothing is signed. If it happens, I'll tell you what we need to build, which I expect is not much. I wanted you to know now",
+    "ts": "1784739621.624321",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA",
+          "U03ST8FKP"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1784739621.624321",
+    "reply_count": 2,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1784740325.364259",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784740211.131667"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784740325.364259"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "7a5725f5-7d54-d5f6-0dfa-cc76bd16cc93",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Thanks for the early warning. Please loop in mobile before anything with a deliverable is signed",
+    "ts": "1784740211.131667",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784739621.624321",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "1e7fdebc-6d17-fdea-2de2-fbe580377453",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "will do",
+    "ts": "1784740325.364259",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784739621.624321",
+    "parent_user_id": "U03WA5YGD"
+  }
+]

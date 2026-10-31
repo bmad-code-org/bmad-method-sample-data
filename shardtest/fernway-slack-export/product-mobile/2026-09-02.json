@@ -1,0 +1,612 @@
+[
+  {
+    "client_msg_id": "ec2606af-5ad9-a7cd-add4-c7c96f6b8d69",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Tablet test class. With the A7 and a borrowed A9 coming I'd like to define what \"supported\" means in test terms. Proposal: (1) app launches in portrait and landscape (2) every screen is usable with no clipped controls (3) region picker and map fill the screen (4) paywall sheet is capped at 600dp (5) closure report flow works one-handed on a 10 inch screen. 22 cases",
+    "ts": "1788339642.502342",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03DK9LWE",
+          "U03IM6CTB"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1788339642.502342",
+    "reply_count": 2,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1788342008.005170",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788341407.071797"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1788342008.005170"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "6d133fc7-fadd-6dd5-15fa-f8fb41b62d78",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "that matches the scope (a 600dp cap with fluid map). Add: keyboard text entry in the closure report with the hardware keyboard dock. Rangers will dock the tablets",
+    "ts": "1788341407.071797",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788339642.502342",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "e8eabf79-9919-7820-2229-16d2680123e7",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "added. 23 cases",
+    "ts": "1788342008.005170",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788339642.502342",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "60644b8c-2977-0c42-ccd8-427d8b341f4f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "App Review risk list for 3.0, so nobody's surprised: (1) subscriptions need a restore button and a visible terms link, we have both (2) background location: we use \"while in use\" only, not \"always\" (3) push notifications in the review notes: explain time-sensitive (4) a demo account is not required because no login wall (5) the map data attribution must be visible in the app: OpenStreetMap contributors link in the map footer",
+    "ts": "1788343216.717306",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788343216.717306",
+    "reply_count": 1,
+    "reply_users": [
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1788363007.410306",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1788363007.410306"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "137e707a-725a-3edc-8b7a-4e51a934ae13",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "standup: StoreKit config uploaded, SKUs in sandbox waiting on the price. Fixing last UI test",
+    "ts": "1788346844.334683",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c6c4c6cc-8587-92c4-fc37-6cd10aa9b96b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Pricing is set. Trailhead Pass is configured in both stores and in the entitlements config. The number is in the pricing doc <https://docs.fernway.example/pricing-v3|Pricing v3>, I'm not going to write it in a Slack channel with 22 people. Tomas, Dee, Jun: please confirm your side picks it up",
+    "ts": "1788354017.654080",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1788354017.654080",
+    "reply_count": 5,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03JH2ZVA",
+      "U03IM6CTB",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1788356520.101236",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1788354940.388379"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788355205.583761"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1788355844.197768"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1788356434.807290"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788356520.101236"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "81a59268-9878-c5fd-5ecf-4789d0ba1479",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "confirmed, both the monthly and annual SKUs appear in sandbox",
+    "ts": "1788354940.388379",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788354017.654080",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "88d4527a-562f-32cc-d5ae-772686ad8f4a",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "confirmed on the test track. License testers see them",
+    "ts": "1788355205.583761",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788354017.654080",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "c5a6ae1a-36c6-389d-ae60-e9283526a564",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "entitlements config updated. staging shows both",
+    "ts": "1788355844.197768",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788354017.654080",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "ee873f0e-85f1-1d33-1851-57fc6155298d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "paywall copy: I can now replace the placeholder everywhere. Done in Figma, handing off screenshots",
+    "ts": "1788356434.807290",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788354017.654080",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "14f096be-1c61-4ff3-edc8-3cb85184a4fc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you Wren",
+    "ts": "1788356520.101236",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788354017.654080",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2119 failed (android-bundle) in 3m 12s · <https://ci.fernway.example/builds/2119|view>",
+    "ts": "1788358809.347012",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    },
+    "thread_ts": "1788358809.347012",
+    "reply_count": 6,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03TB4XQ2",
+      "U03JH2ZVA",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1788360936.438297",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788358934.989900"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1788359129.217395"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1788359438.706841"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788359710.740787"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788359899.089376"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1788360936.438297"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "4baa04c6-9f12-66dd-e3c2-c6398fde8d6e",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "what is it complaining about? \"Unsupported class file major version 65\"",
+    "ts": "1788358934.989900",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "client_msg_id": "7671a86b-cc2b-4158-780e-8dc1ee5b119b",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "that's Java 21 class files being read by a Java 17 toolchain. Someone updated the Play Billing library, which now ships Java 21 bytecode",
+    "ts": "1788359129.217395",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "client_msg_id": "d0231948-2b06-be2a-eb79-dee6380e0938",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "CI image has JDK 17 and 21. Gradle picked 17",
+    "ts": "1788359438.706841",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "client_msg_id": "c89c3d53-a50d-937b-02b2-637e0044abda",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I don't want the toolchain choice to be random. Proposal: pin JDK 21 for all Android builds in `gradle.properties` and CI, no more auto-detect",
+    "ts": "1788359710.740787",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "client_msg_id": "cfae0021-8b1f-c7cc-0836-fc615d033a3c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "agreed. Dee, do it, Jun, update the CI image to only carry 21",
+    "ts": "1788359899.089376",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03DK9LWE",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "client_msg_id": "c47753fd-a3b2-1fa4-1ab8-5d3add96e886",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "PR up: `org.gradle.java.home` removed, `jvmToolchain(21)` set everywhere",
+    "ts": "1788360936.438297",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788358809.347012",
+    "parent_user_id": "U05CIBOT7"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2123 passed (ios-unit, android-unit, lint, android-bundle) in 7m 40s · <https://ci.fernway.example/builds/2123|view>",
+    "ts": "1788362445.548147",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "d6ddcb0b-edcf-03b3-58d9-73e1c7cb978d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "(5) is done and visible. (2) correct",
+    "ts": "1788363007.410306",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788343216.717306",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "35f40a99-5d68-413e-cdaf-9418ef5e710e",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The weekly reminder that a flashlight emoji in a region name breaks the sort order. I tried \"🔦 Night hikes\". It's fine. Everything is fine",
+    "ts": "1788364800.032511",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03IM6CTB",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

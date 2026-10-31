@@ -1,0 +1,572 @@
+[
+  {
+    "client_msg_id": "8af11b67-5b83-1237-f695-e963eae34847",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Thinking out loud about how we store tiles on device. Options I see: (1) one SQLite file per region in MBTiles format (2) a folder of loose files per region, z/x/y.pbf. Loose files means hundreds of thousands of tiny files per region which iOS hates. Leaning SQLite.",
+    "ts": "1783410289.136265",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "reply_count": 10,
+    "reply_users": [
+      "U03JH2ZVA",
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1783437030.928262",
+    "replies": [
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1783410652.052262"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783411365.549632"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783430456.704052"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783430646.753151"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783430739.451268"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1783432816.821335"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783433430.011507"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783434023.434434"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783437030.150330"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783437030.928262"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "f82ac786-2fbc-c0a8-4309-6f991715ec4e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Server side I can emit either. MBTiles is a well-known format and tools exist for it, so debugging is easier",
+    "ts": "1783410652.052262",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "0043c2da-4034-0b4a-2a2f-112291ddbe88",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yeah. also random access reads are fast with the right index",
+    "ts": "1783411365.549632",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "f02efa8a-8acb-8a55-0174-402656d8f992",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Trail difficulty labels. Today we use Easy / Moderate / Hard. A lot of European trails have 4 or 5 levels (SAC scale in Switzerland, red/black in Spain). We could add \"Expert\" as a 4th. Opinions?",
+    "ts": "1783414810.561744",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5b873d60-b0f1-ef79-06fa-d699273a2fc3",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Expert yes. For the Alps, alpine routes need it",
+    "ts": "1783416055.268332",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "15ae666c-020d-95b6-3901-0aa3e6658104",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "does the data support it? The trail source gives us a 1 to 5 grade where I map 5 to Hard",
+    "ts": "1783416601.049433",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6e7bf674-27c9-0ad4-ef98-b7121a0ab38d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "then we split: 1-2 Easy, 3 Moderate, 4 Hard, 5 Expert",
+    "ts": "1783416947.075580",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "74967df5-3ff7-f237-0df7-6499178754ef",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll update the mapping, but old saved routes keep their label until reimported",
+    "ts": "1783417248.632198",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4aab342a-76f4-5988-a1d0-a34657843314",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "standup, written: set up 3 SIMs (Kenya, Germany, Portugal) to test cellular and roaming warnings. Next: device matrix wiki. Blocked: none. Interesting: iOS 18 beta changes how location permission prompts are scheduled, it may affect the onboarding flow. Keeping an eye",
+    "ts": "1783422023.978986",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "104cb022-449a-a3b0-27ac-ce297b893e3a",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android is happy with SQLite too, we already ship it. Only worry is download resumption. With a database you can't resume mid-file without being careful",
+    "ts": "1783430456.704052",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "ae95715f-5d28-c4d0-03f4-b826f3805553",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "we can download in chunks and write into the db in transactions. resume = pick up at the next chunk",
+    "ts": "1783430646.753151",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "54cc003d-f1fa-6b30-84f7-d88d79ece9d2",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "sure. as long as it's tested",
+    "ts": "1783430739.451268",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "e007b7ba-7036-72e1-b6de-d4adae41f91d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "OK: four labels, Easy / Moderate / Hard / Expert. Mapping as Jun says",
+    "ts": "1783431033.126488",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d99aa35b-5158-6480-ba30-ad83b42d6a58",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "One more data point for the SQLite-vs-files debate. I benchmarked tile reads on the staging box with a 1.8 GB MBTiles file: 40k random tile reads in 3.1 seconds cold, 0.4 s warm. A flat file with an index would be about the same. So performance doesn't decide this, robustness and tooling do",
+    "ts": "1783432816.821335",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "07e79b78-6b93-dea1-604a-5c5bfccd6012",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "agreed. My vote is tooling. I can open an `.mbtiles` in any SQLite browser and check what's inside. Debugging a custom binary format blind is a tax",
+    "ts": "1783433430.011507",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "b3f18098-10cf-5516-669a-57f4cfcf4dbe",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I'm hearing a preference for MBTiles with one concern, resume. Tomorrow's decision request should say how resume works so the concern is on the record",
+    "ts": "1783434023.434434",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "d28aae96-7ca8-85c7-90d1-0ffa47bcf5d9",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Can we get this written as a decision tomorrow? I'd like it settled before people write more code.",
+    "ts": "1783437030.150330",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "867d54bc-d3ab-0899-fc79-a59ab751d321",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "yep",
+    "ts": "1783437030.928262",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783410289.136265",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "18a0239e-21d5-45a8-9651-449ed6cb7112",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Posting the Android/iOS split now. Last 90 days, sessions not users.\n• iOS 71%, Android 29%\n• Android devices: Samsung 38%, Pixel 21%, Xiaomi 9%, other 32%\n• Android phones 97.9%, tablets 2.1%\n• iOS min version distribution is in the second tab",
+    "ts": "1783438214.891900",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F5453698F3",
+        "created": 1783438214,
+        "timestamp": 1783438214,
+        "name": "session-split-90d.xlsx",
+        "title": "Session split, last 90 days",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "filetype": "xlsx",
+        "pretty_type": "XLSX",
+        "user": "U03ST8FKP",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 48210,
+        "url_private": "https://files.fernway.example/files-pri/F5453698F3/session-split-90d.xlsx",
+        "permalink": "https://fernway.slack.example/files/U03ST8FKP/F5453698F3/session-split-90d.xlsx",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "29680f94-77dc-5809-6cbf-77d956ab24f6",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "useful. Tablets are tiny, good to know",
+    "ts": "1783438616.128940",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "809b3074-76a1-f241-65a6-edf6ce8ca952",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "noted. I'll come back to this when we do the support matrix",
+    "ts": "1783438660.735744",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e2261867-3974-4249-c3a2-a0f3fc5cd6fd",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "careful, the 2.1% is of Android sessions. Overall it's 0.6%",
+    "ts": "1783438709.708058",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

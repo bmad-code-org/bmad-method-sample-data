@@ -17,6 +17,7 @@ See [`index.md`](index.md) for the full catalog, per-skill testing recommendatio
 - `brds/` — Business Requirements Documents (corporate "the system shall" style)
 - `briefs/` — product briefs (one altitude above PRDs; includes brief→PRD pairs)
 - `prds/` — full PRDs, PRFAQs, OSS RFCs, JTBD specs
+- `shardtest/` — long and awkward inputs (markdown, transcript, PDF, Word, Slack export, multi-file) for testing document sharding, each with an eval file
 - `architectures-solution-designs/`, `projects/`, `other/` — placeholders for downstream artifacts
 
 ## Use

@@ -1,0 +1,540 @@
+[
+  {
+    "client_msg_id": "afe55c72-7ed6-1425-ffa2-9fcca4d69a59",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Sizing for iOS offline maps, as promised.\n• region picker + download manager + resume: 2 weeks (half done)\n• tile rendering from local storage: 1.5 weeks\n• storage cleanup, updates of regions, low-disk handling: 1 week\n• QA/buffer: 0.5 week\nThat's about 5 weeks from today, so about Aug 18 for feature complete. App Review plus beta on top of that means Aug 18 is not a store date.",
+    "ts": "1784013126.205038",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 2
+      },
+      {
+        "name": "thinking_face",
+        "users": [
+          "U03DK9LWE"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1784013126.205038",
+    "reply_count": 11,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN",
+      "U03WA5YGD",
+      "U03IM6CTB",
+      "U03OV1NHS",
+      "U03JH2ZVA"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1784039418.567624",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784014247.899249"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1784016029.047158"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784036726.154468"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784037088.961999"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784037720.097645"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784037900.474149"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784038117.574141"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1784038259.877981"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1784038538.025263"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784038855.744464"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1784039418.567624"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "9961b118-1c5f-b69d-b4d8-faec930709e7",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android is ~4 weeks for offline maps. Plus the foreground service work. So we're a week behind iOS at worst",
+    "ts": "1784014247.899249",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "e8c29f76-0bff-287c-0d5d-d9d380491c6b",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android detail, for completeness. Downloader service on foreground: 1 week. Pack storage and reading: 1 week. Region picker and size estimate: 1 week, partly shared with GPX bounding box code. Update flow: 3 days. Low disk and cleanup: 3 days. QA and buffer: 4 days. Roughly 4 weeks, so the same Aug 18 as iOS, give or take",
+    "ts": "1784016029.047158",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "201c1b1c-7b19-f8b1-3271-0cad7f9e748d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Quick numbers for the offline map estimate. Over the last 30 days, 23% of sessions had at least one moment with no network. 9% had more than 30 minutes with no network. So the offline map is not an edge case for us",
+    "ts": "1784023210.801026",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "46dad034-ca2b-be13-2368-a5c3a0260a61",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "standup, written: onboarding screen 1 to 4 high-fi done, permissions pre-prompts drafted (location, notifications). Feedback wanted by Wednesday: is the home-area picker (typeahead) clearer as a map or a list?",
+    "ts": "1784026848.080491",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "26ef0486-2323-c949-9e90-9145677a6b6e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "list, with a small map preview. You can type \"Sier\" and see Sierra Nevada instantly",
+    "ts": "1784028026.919750",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6c3e4a44-b560-2d1f-32c7-4257b703a3ab",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok, list + map preview",
+    "ts": "1784028340.087794",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "81805163-6212-bf3c-5ac4-df2e9e2877be",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Thank you both. Wren, we can't ship v3.0 on Aug 18. Feature-complete lands around then and we need beta, App Review and a buffer.",
+    "ts": "1784036726.154468",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "a5545cfa-7339-6eae-a7ff-68315220fe01",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I understand. What's the earliest honest date?",
+    "ts": "1784037088.961999",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "b14ad633-98ab-78f5-5027-a82dac17adbc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "One week of beta after feature complete, plus about three days for App Review. Code freeze Aug 11 would be too early for feature complete, so the freeze moves to Aug 18 and we ship Aug 25. I'm comfortable with that.",
+    "ts": "1784037720.097645",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "c5212bc3-353d-2c20-1291-6991dd114b8b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Fine, I'd rather be late by a week than ship broken. I'll tell the board.",
+    "ts": "1784037900.474149",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "11e4b823-9546-f510-c357-bd0436e4cc4f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decided: v3.0 store release is Aug 25. Code freeze Aug 18, beta from Aug 4 on TestFlight, App Review submission Aug 20.",
+    "ts": "1784038117.574141",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 4
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7e2fb7b0-5623-3eb0-30d9-dcb9afc7646f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Updating the project page with the new dates",
+    "ts": "1784038259.877981",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "7d6becf7-ed32-5ede-3e9d-69e6ff986b6a",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "QA note: from my side I need one week of regression on a frozen build, and that is after feature complete. So Aug 18 feature complete → Aug 25 sign-off earliest → release after. I think the Aug 25 store date in Priya's message is tight but ok if nothing goes wrong",
+    "ts": "1784038538.025263",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "73ea5523-cf0e-5ed0-ac69-623c0734f3c1",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "exactly my worry. Nothing should go wrong, so everyone watch each other's back",
+    "ts": "1784038855.744464",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "fdf525db-f777-f29b-cd1f-5619e1791c65",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server side I'm done with the bulk by Aug 1. Tile server, manifest, signed URLs. After that closure alerts",
+    "ts": "1784039418.567624",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784013126.205038",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "ae947fc2-7334-3348-f946-7b0e86e50eb7",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Funnel snapshot while we talk about onboarding: 100 installs, 74 open the carousel to the end screen, 62 grant location, 41 save a route in the first session, 19 return on day 7. The ones who download a region in session 1 return on day 7 at 3x the rate, but only 4% of them do it today",
+    "ts": "1784044807.617954",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "users": [
+          "U03PR7RMN",
+          "U03IM6CTB",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "3637f758-a3fb-51d7-ca5c-661b6f1ca1e4",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "that is the argument for the \"home area\" step. Thanks Sam",
+    "ts": "1784045430.620238",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c84f07af-56ab-eba5-e8b1-4f999962c6aa",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "fantastic data",
+    "ts": "1784045724.507291",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

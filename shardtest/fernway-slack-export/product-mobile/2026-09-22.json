@@ -1,0 +1,360 @@
+[
+  {
+    "client_msg_id": "3d6baf1b-4e23-f500-85bc-ec458613efe2",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Android rc1 is cut, beta 3 goes to the internal track today. Tablet 600dp cap included. Plumeline removal included (that's the 3.9 MB)",
+    "ts": "1790062242.519581",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c5790f96-03ff-8175-268e-0c22b8f165a3",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS b3 is the same code as rc2 plus the notification fix",
+    "ts": "1790064013.391436",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b14a19d4-2c50-a566-0aed-4a540471c864",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "starting the Android regression. 172 cases, 5 days, I'll report Monday",
+    "ts": "1790064310.562891",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4a12b165-e656-f4eb-1a69-03de22f647ce",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Free tier check at the other end: `maxOfflineRegions` is 2 for free in production config. Pro is null. I tested a Pro sandbox account on both platforms. Works",
+    "ts": "1790067644.697979",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4b9775c8-7f09-2b3d-6019-9e91dc37706b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "great. And Wren, the price is set in production, yes?",
+    "ts": "1790068820.174935",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cdcbce53-1fbe-e93d-78f5-afd770fdb7a9",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "yes, set Sep 2 and I checked it again this morning",
+    "ts": "1790069151.107437",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2d07dd64-f0f8-df9d-7546-0abab0f6a55b",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The beta 3 test plan now has 172 cases for Android: 52 offline, 23 tablet, 14 purchase, rest general. I will deliver the daily summary at 15:00 UTC",
+    "ts": "1790069408.654483",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "be578b29-d1a8-7f30-ee5d-85b6b9b0e109",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Quick incident: App Store Connect shows a crash spike for 2.8.4, 0.9% of sessions on iOS 17.0.x in the region delete path. This is the old SQLite code. Not in 3.0, so 3.0 doesn't have it. Do we hotfix 2.8.x?",
+    "ts": "1790074806.437588",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790074806.437588",
+    "reply_count": 3,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03ST8FKP"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1790076600.102410",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1790076015.337798"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1790076319.942076"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1790076600.102410"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "05426e86-3181-110b-0efa-f43ac720aa40",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "How many users on 17.0.x? Is it 2.8 only?",
+    "ts": "1790076015.337798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790074806.437588",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "093c7527-a89b-1f26-265f-fa95fe74b24a",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "iOS 17.0.x is 6% of iOS. 2.8.4 has 71% of iOS installs. So 0.9% of sessions on 6% of the base is tiny",
+    "ts": "1790076319.942076",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790074806.437588",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "be3f0d75-5b0a-807f-b687-b73a6cae6e96",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "no hotfix. 3.0 replaces that code in two weeks",
+    "ts": "1790076600.102410",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1790074806.437588",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "b7c03a46-b610-ddbd-6ef1-1eb1014ed36f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Sample screenshot set for the store listing is ready. I need Jun to confirm the tablet screenshots show the 600dp layout, because the store reviewers check the screenshot matches",
+    "ts": "1790082355.443470",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dd64681c-b355-0c8d-d6ed-908cfd1c6795",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the A9 emulator screenshots match. I sent them",
+    "ts": "1790083246.444733",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* tag `v3.0.0-b3` build #2130 passed (ios-archive, android-bundle) in 15:44 · <https://ci.fernway.example/builds/2130|view>",
+    "ts": "1790086229.898756",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* branch `jun/play-billing-restore` build #2132 failed (android-unit) in 7m 22s · <https://ci.fernway.example/builds/2132|view>",
+    "ts": "1790086343.740290",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "92536181-5a2b-87a4-6bb0-603885e26692",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "restore test needs the license tester account. fixing",
+    "ts": "1790086513.324703",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

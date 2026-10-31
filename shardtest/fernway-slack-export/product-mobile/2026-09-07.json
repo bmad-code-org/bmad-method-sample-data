@@ -1,0 +1,107 @@
+[
+  {
+    "client_msg_id": "84a81192-19e3-d5f7-62a4-1b0f24b6239a",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Labor Day in the US, so not a lot of people here. I'm doing a long dull task: cleaning the region list animations",
+    "ts": "1788770412.386395",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b5e3e66b-4837-bd1d-a2dc-b40e32202c5d",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "same, quiet week at the keyboard in Singapore",
+    "ts": "1788770717.538178",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "791a1ae8-0574-3133-f9cf-2bd769eed718",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "pushing the pack builder improvements: pack files now include a content hash in the filename, so CDN cache never serves stale",
+    "ts": "1788771653.768710",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "119368b8-fbd6-6643-0e2d-bb7732872fc3",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "note for the quiet holiday: I'm running the full Android b2 plan on 8 devices while everyone's away",
+    "ts": "1788775240.129747",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0099ec0d-7ed5-04ff-6c57-538b18626da5",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Labor Day greetings from a long hike. Seeing Fernway from the outside: offline map works great, closure alert came in the elevator on the way down. 5 stars, but I'm biased",
+    "ts": "1788796815.446236",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

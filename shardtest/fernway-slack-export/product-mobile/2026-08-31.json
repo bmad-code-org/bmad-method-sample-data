@@ -1,0 +1,287 @@
+[
+  {
+    "client_msg_id": "2449b2a8-3b55-47f5-2180-8882e74707df",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "b2 is cut. `3.0.0-b2`. Uploading to TestFlight, 10 minutes",
+    "ts": "1788161459.420182",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fb2482aa-0351-b58d-daf4-4421f362ddc9",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "b2 on TestFlight",
+    "ts": "1788163246.182371",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b01d8827-0b28-57c5-3ae2-931951473288",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "starting the plan",
+    "ts": "1788163320.281027",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f4b24308-32a5-084a-e3c4-16091e093933",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Store listing text draft for review. Title: \"Fernway: Trails &amp; Offline Maps\". Subtitle: \"Hike with maps that work without signal\". Description opens with the three promises: offline maps, closure alerts, your own tracks. Also three screenshot captions per device size",
+    "ts": "1788166800.030939",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "F6BAA31292",
+        "created": 1788166800,
+        "timestamp": 1788166800,
+        "name": "store-listing-draft.md",
+        "title": "Store listing text draft",
+        "mimetype": "text/markdown",
+        "filetype": "md",
+        "pretty_type": "MD",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 6411,
+        "url_private": "https://files.fernway.example/files-pri/F6BAA31292/store-listing-draft.md",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/F6BAA31292/store-listing-draft.md",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "thread_ts": "1788166800.030939",
+    "reply_count": 2,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1788182507.185046",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1788182421.965945"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1788182507.185046"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "9d6fa2f1-60e0-dd78-2d0b-4fdaebae4401",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "standup: b2 smoke test passes on 6 iPhones and 8 Android devices. Beginning the 170 case plan. Interesting: the offline section on b2 is 52 cases and takes about 10 hours to run by hand",
+    "ts": "1788174012.631057",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e2f564c3-6cb6-ae19-5ee6-3bc589af068d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android b2 on the internal track",
+    "ts": "1788181835.736777",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bb75041b-41a7-8a0b-634e-4c07e20901d9",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "great. Please remove 'revolutionary' from the description, no one believes it",
+    "ts": "1788182421.965945",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788166800.030939",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "ef07bd22-2c5e-6a20-0426-7159912f4f6e",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "revolutionary has been deleted with prejudice",
+    "ts": "1788182507.185046",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1788166800.030939",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* tag `v3.0.0-b2` build #2114 passed (ios-archive, android-bundle) in 15:20 · <https://ci.fernway.example/builds/2114|view>",
+    "ts": "1788183616.137943",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "7183a9dd-945e-8dc3-1280-59e7c4735cda",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Waitlist is at 612 emails. The first 200 TestFlight invites sent",
+    "ts": "1788183921.608074",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d5ed84ff-4e4f-eb02-ac11-f15a5c74fd79",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "612! that's a good number",
+    "ts": "1788184001.642426",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "tada",
+        "users": [
+          "U03PR7RMN",
+          "U03IM6CTB"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

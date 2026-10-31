@@ -1,0 +1,388 @@
+[
+  {
+    "client_msg_id": "42707290-12c6-6eb7-05c8-d76bb2a49fe4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iPhone SE crash on region delete: `FileManager.removeItem` on a path still open by `mmap`. unmap first. fixed",
+    "ts": "1789025411.082860",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7079078e-e9d2-ec8e-7d48-4fc517d79259",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "verified on the SE. thank you",
+    "ts": "1789025495.906444",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f98effdc-6dae-952f-66dc-424f0ab5fc68",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Plumeline removed from both apps. APK size is down 3.9 MB. iOS binary down 1.1 MB. Tallyhawk is the only provider. `Analytics` wrapper stays",
+    "ts": "1789029951.183816",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "56f335c5-a934-a094-b080-6c9ee41dad05",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I love you Jun",
+    "ts": "1789030248.270997",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5125d6f9-749b-89c9-9925-165db6972768",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Plumeline removal changed the event batching code path. I'm adding a regression case for offline event queueing on Tallyhawk: 5000 events cap",
+    "ts": "1789030827.643010",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "577593bf-e886-7fa1-a515-4eca5d8f2f82",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "a single provider is a lot less code. 600 lines removed",
+    "ts": "1789031455.554640",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "739bd218-4ee9-4e5d-5a71-52f3b65fb76f",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Tablet implementation notes for the record, so Jun and Ines have them. Content cap 600dp via `Modifier.widthIn(max = 600.dp)` for Compose screens and a `ConstraintLayout` guideline for the XML ones. The map screen and region picker are fluid. Bottom sheets capped at 600dp. Landscape: top app bar stays full width. Known gaps: the settings screen at 10 inch has big margins, but it's acceptable. No two-pane anywhere",
+    "ts": "1789038007.480581",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03IM6CTB",
+          "U03PR7RMN"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1789038007.480581",
+    "reply_count": 1,
+    "reply_users": [
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1789039238.364866",
+    "replies": [
+      {
+        "user": "U03IM6CTB",
+        "ts": "1789039238.364866"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "2a895784-401e-93e9-f0df-891d91969dc8",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "thank you. I'll review the margins",
+    "ts": "1789039238.364866",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789038007.480581",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "9e0944f8-72e8-427b-44f7-d51814e49d26",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS freeze tomorrow, final reminder. Please don't open new PRs that aren't bugs. My coffee level is also frozen",
+    "ts": "1789041606.266311",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a5ac128a-95de-fd80-4082-260ba5cf6394",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android tablet: first pass at the 600dp content cap is on a branch. Looks ok on the A7. Not great in landscape, I'm fixing the margins",
+    "ts": "1789045233.911480",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "de1c5412-3148-cbaa-1d15-d6a6c96f6987",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "send me a screenshot and I'll comment. Can you check the paywall sheet too? On a tablet it shouldn't go full width",
+    "ts": "1789046124.662170",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "65b0b59b-ea08-0a24-742a-c657e511e090",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "yes, bottom sheets get capped at 600dp too",
+    "ts": "1789046406.971461",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "045f9df8-690a-6b4b-ac08-37ca2e86c39b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Reminder to everyone to update your tickets. Trackly still shows 19 open items for 3.0. After the freeze only P1/P2 can be pulled in",
+    "ts": "1789048812.797982",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2125 passed (ios-unit, android-unit, lint) in 6m 3s · <https://ci.fernway.example/builds/2125|view>",
+    "ts": "1789053038.226279",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "73fbc5de-89cf-5837-dc52-449bbcc8f4fb",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Board monthly update: three sentences for the board: 1) v3.0 is feature-complete on both platforms, in final QA 2) two scope changes since July (Android tablet support restored for a customer commitment, analytics vendor decision reversed on compliance grounds) 3) the date is moving again, I'll update after Priya's note. I'm leaving \"storage\" out as requested",
+    "ts": "1789059606.368081",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "joy",
+        "users": [
+          "U03PR7RMN",
+          "U03ST8FKP"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1789059606.368081",
+    "reply_count": 1,
+    "reply_users": [
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1789060510.012499",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789060510.012499"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "3be05e51-20d8-7a03-e722-f60b3270aec7",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "thank you. Point 3: I'll post the date tomorrow",
+    "ts": "1789060510.012499",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789059606.368081",
+    "parent_user_id": "U03WA5YGD"
+  }
+]

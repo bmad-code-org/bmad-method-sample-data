@@ -1,0 +1,524 @@
+[
+  {
+    "client_msg_id": "59cff8e5-4e56-e29e-beba-3b55ad76c7d0",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "storage layer skeleton is in, `RegionStore` wraps one `.mbtiles` file with `readTile(z:x:y:)` and chunk-append",
+    "ts": "1783583741.925887",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b9bfdd4f-5399-d5a6-4741-1fdd100e45a1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Here's the call shape if you want to review\n```\nlet store = try RegionStore(url: regionURL)\ntry store.appendChunk(chunk, in: transaction)\nlet tile = try store.readTile(z: 14, x: 2863, y: 6604)\n```",
+    "ts": "1783584098.481486",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c0386258-b996-12ce-2f35-6e925b330652",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "I'll mirror it in Kotlin: `RegionStore(file).appendChunk(...)`",
+    "ts": "1783584231.549288",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5999005c-0b4a-0288-66ff-77548fc12df9",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Moto G is dying in map render, 3 GB RAM, low memory kill. The style has 9 layers and the biggest is the hillshade. Profiled: hillshade raster tiles hold 80 MB of bitmaps at zoom 14. I want to downsample the hillshade at zoom 13 and above on devices with under 4 GB",
+    "ts": "1783587646.899107",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "reply_count": 6,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03IM6CTB",
+      "U03PR7RMN",
+      "U03OV1NHS"
+    ],
+    "reply_users_count": 5,
+    "latest_reply": "1783605629.724994",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1783588557.352182"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783589145.161676"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1783589719.494649"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1783590315.338907"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1783590945.941207"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1783605629.724994"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "af33f65d-5019-cacd-73c6-f93ae638425c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS has the same layer but I don't hit memory issues, iPhones have more RAM. I'd rather keep the layers consistent between platforms. Can you cap the cache instead?",
+    "ts": "1783588557.352182",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "019267dc-e4cb-eebd-43f5-d00dddc20b13",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "cache cap is the first thing I tried. It stops the crash but the map flickers when you pan because it keeps reloading",
+    "ts": "1783589145.161676",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "8db30825-8d7f-26f3-ddd6-ede41c3b0fd5",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "what does the hillshade add? honestly most hikers don't use it",
+    "ts": "1783589719.494649",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "2f04ea40-e240-ce0e-e6a9-e22333fa82df",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "The hillshade is in the Pro pitch (\"see the terrain\"). Keep it, but downsample on low-RAM devices. Dee, you make the call on thresholds",
+    "ts": "1783590315.338907",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "0db3c2e9-4bff-3727-a641-5befd5d671d1",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "threshold 4 GB RAM, half resolution. Deal",
+    "ts": "1783590945.941207",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "3f814f57-5608-19af-9ee7-a0e2a04094d1",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "PSA: `WorkManager` expedited jobs get killed more aggressively on some Xiaomi builds. the downloader needs a foreground service on Android to survive",
+    "ts": "1783602659.514296",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3060a1d7-a054-536c-2690-0264553cdb67",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "fine, put it in the estimate",
+    "ts": "1783602743.967272",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2053 failed (android-unit) in 7m 41s · <https://ci.fernway.example/builds/2053|view>",
+    "ts": "1783603812.273745",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "2f8ec6b6-2297-92bd-c503-1535e5c573fc",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "my bad. flaky `GpxParserTest` again, I'll quarantine it",
+    "ts": "1783604024.510156",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2054 passed (ios-unit, android-unit, lint) in 6m 20s · <https://ci.fernway.example/builds/2054|view>",
+    "ts": "1783605029.537102",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "2f85e083-07f3-ccf9-f77c-3a238ce543e8",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "good, I have two Moto Gs at 3 GB and one at 4. Fine for the experiment",
+    "ts": "1783605629.724994",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1783587646.899107",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "4aa3407b-136e-d6f4-c7ff-57cad8440a03",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Question for <@U03PR7RMN>: on the region picker, do we show estimated download size before the user confirms?",
+    "ts": "1783606549.867305",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "79b096e6-5932-0a55-711b-b29218e43061",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "yes, mandatory. nobody should be surprised by 1.8 GB on cellular",
+    "ts": "1783606831.848206",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a058109e-0a5c-2f6b-c6ac-769f39c00712",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll add a warning state on cellular",
+    "ts": "1783606887.585935",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "64beb786-b3b3-b865-6eda-f94bad016c11",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Typography question: for peak elevations the style uses the same bold as place names. Hikers read elevation first. Could we make elevation tabular figures, regular weight? Tomas, is that doable in the style JSON?",
+    "ts": "1783609217.777329",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "50cb6a21-6d27-601d-235a-88bb19304c4e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "text-font stack per layer is fine. I'll do it, and the glyph PBFs need the tabular digits. Will check Noto has them",
+    "ts": "1783610429.550310",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6ae5a0da-c6af-387a-ecc4-d4c105b055f2",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Noto Sans has tabular digits as an OpenType feature, but glyph PBFs are pre-rendered, so we need the tabular variant in the PBF set. I rendered it, adds 120 KB",
+    "ts": "1783611639.159066",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d4cbb286-361a-1c7d-96cd-02752980c147",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "that's nothing. thank you",
+    "ts": "1783611673.337981",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-411* GPX import fails on tracks with more than 50k points was moved from *To Do* to *In Progress* by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-411|open>",
+    "ts": "1783614642.952337",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  }
+]

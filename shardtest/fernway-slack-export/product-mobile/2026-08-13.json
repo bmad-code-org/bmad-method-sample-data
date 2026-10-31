@@ -1,0 +1,397 @@
+[
+  {
+    "client_msg_id": "d3acba15-9280-0723-5aef-376b89856d86",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Pack downloader merged behind a flag. 150 MB pack cap enforced, sequential packs, per-pack verify. I tested a 12 pack region over a flaky hotspot and it completed on the third attempt",
+    "ts": "1786606209.769161",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5a2a4b3a-5541-6b32-72d4-10d3730629d8",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'll destroy it this afternoon. I have a script that toggles airplane mode every 40 seconds",
+    "ts": "1786606824.350815",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5a5d12c4-324d-f346-03cb-5c8cf903238e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "please be kind",
+    "ts": "1786606895.275143",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8a4443f8-028b-02eb-1797-0bfca7ae2fd0",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Analytics wrapper merged. both vendors fire from one `Analytics.track()`. Tallyhawk stays as primary, Plumeline in shadow mode for the parallel run",
+    "ts": "1786608319.044608",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3f585a79-db66-97bf-c761-d5ebc0af484b",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "wonderful. from tomorrow I'll compare daily",
+    "ts": "1786608407.622513",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cda2ff85-f759-c97a-a34a-febed6181b68",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Release note draft style: no emoji, short sentences. \"Download a region and hike without signal.\" \"Get alerts when a trail you saved closes.\" \"Trailhead Pass unlocks unlimited regions.\" Three lines is the whole note",
+    "ts": "1786615204.724203",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9b6664c3-dec3-e3aa-5a40-a5bc95478ab0",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "out of office tomorrow for dentist. If it's urgent text me, otherwise Tomas has the keys to the release pipeline",
+    "ts": "1786617028.171897",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9fe0c244-5b1b-6cc3-92db-cd05fbfe518c",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android pack reader merged. Region delete = file delete. The VACUUM code is gone, 400 lines removed. I took a screenshot of the diff stat for morale",
+    "ts": "1786626342.826484",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FFD36029F2",
+        "created": 1786626342,
+        "timestamp": 1786626342,
+        "name": "diffstat-pack-reader.png",
+        "title": "Diffstat for the pack reader PR",
+        "mimetype": "image/png",
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U03DK9LWE",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 88123,
+        "url_private": "https://files.fernway.example/files-pri/FFD36029F2/diffstat-pack-reader.png",
+        "permalink": "https://fernway.slack.example/files/U03DK9LWE/FFD36029F2/diffstat-pack-reader.png",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "fire",
+        "users": [
+          "U03TB4XQ2",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      },
+      {
+        "name": "clap",
+        "users": [
+          "U03PR7RMN",
+          "U03IM6CTB",
+          "U03OV1NHS"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "ed6f8c52-1598-3afb-d018-9244d69c0887",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I love a negative diffstat",
+    "ts": "1786627212.171090",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8bb79fba-2267-e697-2542-31a8634f9ef5",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "A crash I saw in the Android b1 vitals: `IllegalStateException: Packs index not mapped` in 0.4% of sessions. Stack:\n```\njava.lang.IllegalStateException: Packs index not mapped\nat app.fernway.pack.PackReader.tile(PackReader.kt:88)\nat app.fernway.map.OfflineTileSource.fetch(OfflineTileSource.kt:41)\n```\nCause: the user deleted a region while the map was still reading from it. The reader should return an empty tile and refresh, not throw",
+    "ts": "1786629655.780188",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786629655.780188",
+    "reply_count": 2,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1786631401.113187",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1786630855.914963"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1786631401.113187"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "70b31b04-faa4-39ad-60e6-cedd72a6e3de",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS can hit the same thing in a different form, a bad access on an unmapped file. Same bug class. Honestly we should ref-count the pack mapping",
+    "ts": "1786630855.914963",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786629655.780188",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "client_msg_id": "b424bd8e-acdd-f530-030a-156f499fc3bc",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "ref-counted mapping with a read lock around delete. I'll make a shared design note",
+    "ts": "1786631401.113187",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1786629655.780188",
+    "parent_user_id": "U03DK9LWE"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2090 failed (ios-ui-tests) in 12m 3s · <https://ci.fernway.example/builds/2090|view>",
+    "ts": "1786631457.308141",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "100a5c29-f74b-3466-3576-1db8dc48d31d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "the \"Verifying\" state breaks the snapshot for the downloading screen. updating",
+    "ts": "1786631598.568452",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2094 passed (ios-unit, android-unit, lint, ios-ui-tests) in 12m 11s · <https://ci.fernway.example/builds/2094|view>",
+    "ts": "1786632498.375575",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "b6ee1147-c4d7-4c13-c74e-06fba1f516c9",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Looking at crash dashboards during the day: one thing, 0.4% Android sessions crash with the reader bug Dee mentioned. If we compare with the crash log from 2.8 sessions with a downloaded region (which don't exist yet), the new one is the only one that crashes. I'll shut up, it's too early",
+    "ts": "1786633218.314148",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

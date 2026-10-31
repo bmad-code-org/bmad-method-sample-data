@@ -1,0 +1,368 @@
+[
+  {
+    "client_msg_id": "2440fc3a-bca9-6e55-fcae-57f13810d173",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "The date that used to be our store date. The calendar says \"v3.0 launch\", it has no meaning now. Deleting it",
+    "ts": "1787643609.464126",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3a8c6b33-3a4e-5b58-573d-ec9a391e1a75",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "rest in peace",
+    "ts": "1787643707.595091",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "headstone",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "25518246-886e-5209-19cf-493f941e034e",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "New thing I'm worried about. The paywall sheet is shown when the user tries a third region. If they have 3 regions in the picker \"queued\" it opens the sheet three times? I need to define behavior",
+    "ts": "1787648426.704420",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3aad3c4c-5558-ff2a-12a0-43c5e9dc833f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "one sheet, dismiss clears the queue of that action only",
+    "ts": "1787649336.356058",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "acf72455-a24b-954b-91c1-b5042c4a10ea",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok, spec: first tap triggers the sheet once. The queued downloads beyond the 2nd are not queued, they're blocked",
+    "ts": "1787649632.989385",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "37b3cbb5-ea60-b18a-22af-b7bc5d19d6d6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server returns 402 with `maxOfflineRegions` in the body. Client shows the sheet",
+    "ts": "1787649922.088263",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b87aa9aa-d3d4-b4e8-39d8-1de24f9809e1",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Push reliability numbers from the internal beta. Sent: 214 closure alerts and digests. Delivered per platform logs: iOS 99.1%, Android 92.5%. Android's low number is the Xiaomi/Huawei style killers and Doze. We use FCM high priority for saved-route closures; digests are normal priority",
+    "ts": "1787655623.033583",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787655623.033583",
+    "reply_count": 2,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1787663706.123603",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1787663434.089687"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787663706.123603"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "1274c5cb-9327-481d-6b22-5004ddf11fa1",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Parallel run, weekly. Over the last 7 days Tallyhawk recorded 291,433 events and Plumeline 287,102. -1.5%. Sessions counted: Tallyhawk 48,811, Plumeline 48,790. Session count is identical, event count is lower, entirely in offline-heavy sessions",
+    "ts": "1787662842.772867",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5b82bdc8-a322-becc-a4b1-e7cf7576dc38",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I also checked two long offline hikes by QA (Oskar's Ngong and Ines's Sintra). Both lost events on Plumeline but not on Tallyhawk",
+    "ts": "1787663108.453246",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f0877b13-e5eb-f391-2b51-f0d2200e0d0b",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "The Xiaomi prompt should help with this too, since it makes the app stay alive",
+    "ts": "1787663434.089687",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787655623.033583",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "18bbe063-bf16-f17f-5ce7-2f1c8d42f770",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Is the loss acceptable?",
+    "ts": "1787663537.345953",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fad9600b-af4d-bc13-3337-a3bed1423db6",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "ok. For 3.0 I accept it. Let's measure after launch",
+    "ts": "1787663706.123603",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787655623.033583",
+    "parent_user_id": "U03JH2ZVA"
+  },
+  {
+    "client_msg_id": "55acf2b8-0573-d5e7-f30f-63ce4c27d065",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "For funnels, yes. For understanding how people use offline maps, which is the headline feature, I'm not comfortable. I'll keep an eye",
+    "ts": "1787663753.124570",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "acbd6f29-1815-3d08-0a22-7379fbf48984",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Weekly triage. P1 none. P2: 2 (Android verify spinner FERN-455, restore flow on Android billing not built). P3: 12. Crash-free over last 7 days of beta 1: iOS 99.5, Android 98.7. Observed: nobody hit the corruption bug since the new pack reader merged on Aug 13",
+    "ts": "1787670055.145370",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787670055.145370",
+    "reply_count": 1,
+    "reply_users": [
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1787670610.157939",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1787670610.157939"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "ddbb6f15-4e12-1405-dade-5f93a4427e38",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "the restore flow isn't built yet, that's why it fails. It's on my list",
+    "ts": "1787670610.157939",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787670055.145370",
+    "parent_user_id": "U03OV1NHS"
+  }
+]

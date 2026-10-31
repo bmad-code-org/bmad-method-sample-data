@@ -1,0 +1,33 @@
+[
+  {
+    "id": "C06PRODMOB",
+    "name": "product-mobile",
+    "created": 1688000000,
+    "creator": "U03PR7RMN",
+    "is_archived": false,
+    "is_general": false,
+    "members": [
+      "U03PR7RMN",
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03JH2ZVA",
+      "U03IM6CTB",
+      "U03OV1NHS",
+      "U03WA5YGD",
+      "U03ST8FKP",
+      "U05CIBOT7",
+      "U05TRKBOT"
+    ],
+    "pins": [],
+    "topic": {
+      "value": "Fernway iOS and Android: planning, builds, releases",
+      "creator": "U03PR7RMN",
+      "last_set": 1688000100
+    },
+    "purpose": {
+      "value": "Everything about the Fernway mobile apps. Decisions get written down in threads. Bots: BuildBeacon, Trackly.",
+      "creator": "U03PR7RMN",
+      "last_set": 1688000050
+    }
+  }
+]

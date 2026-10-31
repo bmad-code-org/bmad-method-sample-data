@@ -1,0 +1,505 @@
+[
+  {
+    "client_msg_id": "313c1439-fb6d-838e-99a0-c148381666b2",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Overnight on the iOS patch: with the double-apply fixed, 0 corruptions in 20 kills on my phone. I still prefer the pack file approach for the VACUUM and delete reasons, but I want everyone to know the patch works",
+    "ts": "1786001701.291278",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cf840c45-a41d-baeb-6c05-35ad86176efc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decision: we are reversing the July 8 storage decision. Offline regions will be stored as one flat pack file per region (`.fernpack`: header, tile index, tile data), downloaded with HTTP Range resume and verified against the manifest sha256. SQLite stays only for a small metadata database (`packs.db`: which regions, versions, sizes). Reasons: (1) corruption on interrupted downloads, 5 of 15 repro attempts, (2) VACUUM time on 1.8 GB files, (3) deleting a region becomes deleting one file. The double-apply patch is not enough for me because the failure class is the whole design. Tomas and Dee build to the new format; Jun changes the server to emit `.fernpack`. The old `.mbtiles` path is dead.",
+    "ts": "1786002634.503103",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03OV1NHS"
+        ],
+        "count": 4
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "617acd66-34a1-3bc5-8350-c59b66a89b0c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "agreed. starting on the pack reader today",
+    "ts": "1786002746.277631",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "bafb6f89-f491-0195-002d-6326ced56ce2",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "same, I'll keep the downloader service and swap out the storage",
+    "ts": "1786003520.146392",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "42911e81-03ec-f31a-e0c3-ff3b01daf64c",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server: I'll have the first `.fernpack` for Monarch Peak on staging by Monday",
+    "ts": "1786005040.623487",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "1798b91d-fb67-96b4-4305-407ee717c398",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "design for the \"damaged region\" state: card turns amber, label \"Needs repair\", one button \"Re-download\". With packs it can say which pack",
+    "ts": "1786005608.114344",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "d750e324-0b7f-861f-0d8e-dd7bf449c606",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "great, I'll fit it in",
+    "ts": "1786005955.439691",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "fdf2a24a-c2fe-6f07-d328-82827d390890",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Product number of the week: 2.8.x has 118k monthly actives; 31% record a track in a month; 9% save a route; the most active hour is Saturday 8am local. That last one matters for closure alerts: the daily digest should arrive before Saturday morning, not at 8am Saturday",
+    "ts": "1786006815.520324",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d9e6f693-8d92-e651-2357-87b1ab3922ae",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I read the thread. Thanks for not hiding the problem. What does this do to the date?",
+    "ts": "1786008605.881335",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "beb727e8-9726-e55d-f563-6428174aeaf7",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the digest runs at 08:00 local. I can add a Friday 18:00 \"weekend closures\" digest",
+    "ts": "1786008652.056808",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5d1bdc9a-5ca8-f2eb-b26f-b0f8108bab09",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I like that. Make it a Pro feature? Not sure",
+    "ts": "1786008934.370111",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "50cc7655-8a57-eed4-09d8-9f1e42a23b61",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "the weekend digest is a good Pro candidate. Let me keep it in mind when I do the split",
+    "ts": "1786009514.563833",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dd84ff9d-4c99-f9ea-8722-c862c1c84873",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "One question for engineering, for my own head. If a user loses their downloaded maps at the wrong moment, it's the worst brand moment we can create: they're on a trail with no signal and a blank map. Does the new design reduce that risk or just move it?",
+    "ts": "1786010414.123208",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "aab68f77-149e-3939-58c8-7cca21a97f54",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll draw it as part of the digest settings",
+    "ts": "1786010425.487563",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ceb49076-d8f8-dfdc-ec4a-fa2684ac801e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Reduces it. The only failure the user can ever hit is \"pack shorter than manifest\" or \"sha mismatch\", and both are detected before the region is marked ready. A region is either complete and verified, or not available at all. No in-between",
+    "ts": "1786011644.071058",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "9a99d2f6-ee9a-0893-490b-8820f34f5915",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "that's the sentence I wanted. Thank you",
+    "ts": "1786011958.110992",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "cf41d5ce-4dd9-eee6-9c00-e7d74e4c87b0",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "The pack format also changes my \"download complete\" animation: it doesn't need a \"verifying\" step per region any more, only per pack. I'll simplify",
+    "ts": "1786014033.483440",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b21936bc-d0c7-89f4-0ba3-9cd6661305d7",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Good question. I need Tomas's and Dee's updated estimates first. I'll post the date on Monday.",
+    "ts": "1786022111.580843",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785916822.626950",
+    "parent_user_id": "U03OV1NHS"
+  },
+  {
+    "client_msg_id": "01d96c22-0ae8-789c-e9d4-8e70cdec2a27",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "b1 crash-free sessions after 2 days: 98.9% (iOS 99.3, Android 98.2). Android is hurt by the rotation crash",
+    "ts": "1786024202.682797",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "58ef0249-92ee-4a79-b8ee-b254e219ac89",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "OK. a good number for a first beta. Not for a launch",
+    "ts": "1786024855.864800",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e14e3eae-a351-69f3-440f-61fa4d03c278",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Playing with the \"damaged region\" state. Would a \"Repair\" action fetch only the failing pack? Jun, can the server serve a single pack by id? Under the new manifest it's yes. The region card says \"1 of 12 packs needs repair\"",
+    "ts": "1786028426.076331",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a16b67a2-3436-4944-807c-8559608f4fec",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "yes, `GET /v1/regions/{id}/packs/{packId}`. Added in the draft manifest spec",
+    "ts": "1786029030.332569",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

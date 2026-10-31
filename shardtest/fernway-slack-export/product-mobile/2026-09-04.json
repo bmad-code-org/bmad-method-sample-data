@@ -1,0 +1,352 @@
+[
+  {
+    "client_msg_id": "310e20e7-79ba-6684-4785-8ac5e81148b6",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Plain Friday. iOS is done except bugs. I'm doing bug triage all day",
+    "ts": "1788507656.343919",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "de4db32c-8950-87df-2120-fcdc69662946",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Plumeline wants to talk about our event cap complaint. Sam is on the call at 14:00 UTC",
+    "ts": "1788509753.263251",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "15e78d3e-b7e8-6461-f5b2-67cc794b4261",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Review answer from Apple on the 2.8.4 hotfix: approved. Nothing to do. Mentioning because I expected a rejection for the \"Verifying\" beta string in the notes",
+    "ts": "1788512416.022275",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fcf9837f-d2c5-eeec-98d9-a4e4fcc01dd5",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "good. Please keep an eye on App Review wait times for 3.0, they sometimes go to 3 days in September",
+    "ts": "1788512728.639077",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "823dc0fa-40a0-6756-7977-6d4deb523787",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Dates, as promised. The tablet work costs a week so code freeze moves from Sep 4 to Sep 11. App Review submission moves from Sep 8 to Sep 14. The release date of Sep 15 will be very tight. I'm not changing it yet, but I'm telling you now: if anything else lands, Sep 15 goes.",
+    "ts": "1788526802.675860",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03WA5YGD",
+          "U03TB4XQ2",
+          "U03DK9LWE",
+          "U03JH2ZVA",
+          "U03IM6CTB",
+          "U03OV1NHS"
+        ],
+        "count": 6
+      }
+    ]
+  },
+  {
+    "client_msg_id": "24602dd3-4b95-f160-93d8-bf0f7388bd33",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "understood",
+    "ts": "1788527131.140706",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "805af2db-cb16-ba8f-fa92-093a9a112235",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'm going to start the regression for Android on Monday regardless",
+    "ts": "1788527401.505028",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bac58566-a877-fe58-27aa-48894a15924f",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Update on Android billing: subscriptions use the new base-plan model. Two base plans, monthly and annual, one offer: 7 day free trial on annual only. Wren confirmed",
+    "ts": "1788530416.617545",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a567f525-a813-3d30-65cc-f4a313a95891",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "hm, I thought the trial was on both. But annual only is right, it nudges people to the annual plan. Fine",
+    "ts": "1788531041.494770",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7e7aeab0-3c66-c56a-0c27-a19eca4994f5",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "call with Plumeline done. Short version: the persistent event queue cap is not changing this year. They offered a partner plan with a higher cap \"in Q4\"",
+    "ts": "1788532851.384975",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "589cf5f8-c8c0-d51b-658e-a033e6df3f4d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll write everything up next week. Tuesday",
+    "ts": "1788532936.878151",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b4745981-c2ac-d058-3a99-7985d8e4a343",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Open question for Dee: on tablets, do bottom sheets look like modal dialogs? Material says use \"side sheet\" at tablet widths. We're not doing two-pane, so I'd say centered dialog with a 600dp width",
+    "ts": "1788534020.212876",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "69e0b187-cb85-6290-4204-e40ad7e2c45f",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "agreed. Centered, 600dp",
+    "ts": "1788534601.657514",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ff04ba64-98f9-5377-a2bc-83349e63552c",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Co-op note, because Dee asked me nicely on Thursday: from now on I will post any customer commitments that touch mobile before signing. First test: the Co-op wants a rangers-only \"publish closure\" button to appear for their accounts. Priya, is that plausible for 3.0?",
+    "ts": "1788539440.073024",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cbf2c429-7276-e913-fa6d-6e076ac8845e",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "it's already built behind a flag, per Jun. It'll appear for accounts with the `closure_publisher` entitlement",
+    "ts": "1788540016.748502",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4596db0b-500d-abff-4c15-d951e97f60eb",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "great",
+    "ts": "1788540334.550429",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

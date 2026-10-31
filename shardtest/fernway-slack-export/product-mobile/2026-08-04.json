@@ -1,0 +1,558 @@
+[
+  {
+    "client_msg_id": "5b99a24b-ae9c-5954-3a8d-60647715d464",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Smoke test results for b1: iOS 35/38 offline cases pass. Failures: rotation reset (known, FERN-418), cellular warning missing on iPad, region delete leaves an empty folder",
+    "ts": "1785828618.730075",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "823c7f8f-04ff-7ea0-61f2-7f4a9152d32f",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "rotation is fixed in the next build. folder cleanup is a one-liner. the iPad one, is that a real iPad or a macOS \"Designed for iPad\" run?",
+    "ts": "1785829521.304621",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a645ef22-3b2a-076c-8bd9-49dfea6a6931",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "real iPad mini, 17.5",
+    "ts": "1785829966.807512",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4d6d8277-4ce0-f00f-25c1-530dfc910e2d",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "oh. ok. I'll look",
+    "ts": "1785830031.961350",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9475e968-f33e-8688-7e7f-6b95e2760ab4",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "Android: 31/36 pass. Failures: Xiaomi dies after 20 min (known), Moto G memory kill (known), region size shown in MiB vs MB inconsistently, notification channel name (fixed), crash on rotating during picker",
+    "ts": "1785831007.312366",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ed2ec096-b2d9-fe6b-0717-e4eb73feebf4",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "MB vs MiB is my bad, I'll pick MB. The rotation crash I can reproduce",
+    "ts": "1785831949.437875",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7416b51d-c4ce-ed52-2fb5-62c5ba450c97",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "TestFlight feedback so far from the 19 who installed b1 (people typed things in the feedback form):\n\"Love the offline map! Took it on a hike and it worked with no signal.\" (7 mentions like this)\n\"The progress ring is hypnotic.\" (2)\n\"Download was slow at my parents' house.\" (3, all cellular)\n\"Where are my saved routes?\" (4. The saved routes tab moved to the profile screen in the new tab bar)\n\"I deleted a region and it still shows in storage\" (2, that's the empty folder)\nThe tab bar one is the surprise. 4 of 19 couldn't find routes",
+    "ts": "1785834004.293681",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03WA5YGD"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1785834004.293681",
+    "reply_count": 5,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03IM6CTB",
+      "U03TB4XQ2",
+      "U03DK9LWE"
+    ],
+    "reply_users_count": 4,
+    "latest_reply": "1785839416.075775",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785835813.008657"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1785836418.648754"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785837041.046722"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785837330.970715"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785839416.075775"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "42063598-39d0-6c2a-5b11-9055069d1ea7",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "the new tab bar was my idea and I should have kept saved routes visible. Ines, thoughts?",
+    "ts": "1785835813.008657",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785834004.293681",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "fb4d9219-7e18-8f98-0740-a1d3c731413d",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "we have 5 tabs: Explore, Map, Regions, Routes, Profile. In b1 Routes was inside Profile because I merged. I can put Routes back as a tab, drop \"Regions\" into the Map screen sheet",
+    "ts": "1785836418.648754",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785834004.293681",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "b085faa4-5aa5-4e7e-599d-5bb38adbb126",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "do it. Routes is where people live",
+    "ts": "1785837041.046722",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785834004.293681",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "94ff4da2-4f39-1160-9a97-0a7fb303e020",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I can switch tab bars without much pain. Today",
+    "ts": "1785837330.970715",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785834004.293681",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "e6323cf5-bd3d-adf3-c978-d2d904fce260",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android has bottom nav with the same 5 items, will do",
+    "ts": "1785839416.075775",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785834004.293681",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "60249616-165e-679c-2157-2b418c3c359f",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "b1 goes out to the internal TestFlight group at 13:00 UTC. 22 people. Please use it on real trails if you can",
+    "ts": "1785848420.615052",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8ebf01e2-6b2b-dc6a-510c-74f225e29331",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I'll take it on the Sintra coast path this weekend :hiking_boot:",
+    "ts": "1785848577.022254",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e45f63b3-efe4-60e6-51c3-ea4d22edbae8",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "testing on a ridge in the Catskills on Sunday",
+    "ts": "1785848674.360120",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "mountain",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "client_msg_id": "a1ccb984-6f60-b754-ad72-c17901693f35",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "internal group has 22 testers, 19 have installed",
+    "ts": "1785850512.589107",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dbbb608a-09f7-7157-6426-63689f621ecb",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline parallel run: iOS b1 events show up in both tools. counts within 1.5% of each other",
+    "ts": "1785851403.757734",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "730b7c3f-9adf-91c6-a138-4b0fe0a3ce38",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "gaps are sessions that start offline. Tallyhawk shows them and Plumeline's number is lower. I'll look at why",
+    "ts": "1785851707.170999",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dc0fc725-6a22-0e0a-f415-84d7302f61f8",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "probably batching on reconnect. will check the queue settings",
+    "ts": "1785852039.129644",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6ed453a7-dbed-4e4b-0c30-067c3193e3ec",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Release engineering notes for beta 1. TestFlight internal: 22 people. External starts with beta 2. App Store Connect has the app record for 3.0, metadata not filled. Play Console has an internal test track with 19 testers. Signing: iOS uses automatic signing with the team profile; Android uses Play App Signing. Bundle id stays `app.fernway.ios` and `app.fernway.android`",
+    "ts": "1785855636.703571",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785855636.703571",
+    "reply_count": 1,
+    "reply_users": [
+      "U03PR7RMN"
+    ],
+    "reply_users_count": 1,
+    "latest_reply": "1785857405.290878",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785857405.290878"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "08bcada0-12dd-fbd9-419b-d1b14571bc47",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Good. I'll prepare the external beta with the privacy form",
+    "ts": "1785857405.290878",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785855636.703571",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-440* Android: crash when rotating device in region picker was created by Oskar Vell · <https://trackly.fernway.example/browse/FERN-440|open>",
+    "ts": "1785864007.040131",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-441* iPad: cellular warning missing in region picker was created by Oskar Vell · <https://trackly.fernway.example/browse/FERN-441|open>",
+    "ts": "1785864128.548968",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  }
+]

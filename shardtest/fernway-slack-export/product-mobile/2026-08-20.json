@@ -1,0 +1,567 @@
+[
+  {
+    "client_msg_id": "c58c8710-bf23-8a4e-436f-20b2e0012341",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Quick update on the pack format: header `version` bumped to 2 because we added a `packIndex` for multi-pack regions. Old v1 beta packs will be rejected with \"update your regions\"",
+    "ts": "1787211058.614747",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4a82f6ac-936e-dba1-5270-f5e51a6f6f48",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "that makes sense; my first-beta test regions need re-download anyway",
+    "ts": "1787211322.087559",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8da14eb8-b3ba-60b4-2a01-9bd4f3420b58",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "App size budget. 2.8.x is 41 MB on iOS and 62 MB APK on Android. The v3.0 offline code adds about 1 MB and the glyph fonts 3 MB. Plumeline would add 1.1 MB on iOS and 3.8 on Android. I'd like to hold at: iOS under 50 MB, Android under 70 MB",
+    "ts": "1787220039.413716",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787220039.413716",
+    "reply_count": 3,
+    "reply_users": [
+      "U03DK9LWE",
+      "U03PR7RMN",
+      "U03TB4XQ2"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1787221532.199716",
+    "replies": [
+      {
+        "user": "U03DK9LWE",
+        "ts": "1787220930.854597"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787221210.457599"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1787221532.199716"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "7aabad20-b642-db0f-5ca7-b1be63891dd3",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android 70 MB is OK, unless more SDKs",
+    "ts": "1787220930.854597",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787220039.413716",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "119467b7-d201-e0ab-55ef-22294435ef2b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "write the budget in the repo `docs/size-budget.md` and fail CI if exceeded",
+    "ts": "1787221210.457599",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787220039.413716",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "client_msg_id": "3efb38a8-7d4f-3de7-3101-721f53547ca9",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'll add a CI check",
+    "ts": "1787221532.199716",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787220039.413716",
+    "parent_user_id": "U03TB4XQ2"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2098 failed (android-lint) in 4m 44s · <https://ci.fernway.example/builds/2098|view>",
+    "ts": "1787223653.050656",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "9013d77e-7097-2645-1c74-26cc596fc4d9",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "lint says my notification icon is too big. it's 3 px too big. fixed",
+    "ts": "1787223839.072240",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2101 passed (ios-unit, android-unit, lint) in 6m 9s · <https://ci.fernway.example/builds/2101|view>",
+    "ts": "1787224218.794101",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "bce45895-276c-a974-08e3-bedaf95dd39a",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Thinking about the date. Labor Day weekend is the biggest outdoor weekend after summer and our best acquisition moment. What would it take to be in the stores Thursday, Sep 3, instead of Sep 15? Even a smaller feature set. I'd rather have the paywall and offline maps on that weekend than have a perfect launch two weeks later",
+    "ts": "1787231704.817889",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "thinking_face",
+        "users": [
+          "U03JH2ZVA",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1787231704.817889",
+    "reply_count": 12,
+    "reply_users": [
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03OV1NHS",
+      "U03JH2ZVA",
+      "U03PR7RMN",
+      "U03ST8FKP",
+      "U03IM6CTB",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 8,
+    "latest_reply": "1787318578.942737",
+    "replies": [
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1787232605.848688"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1787232931.816751"
+      },
+      {
+        "user": "U03OV1NHS",
+        "ts": "1787233519.279191"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1787234448.695270"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787235014.177518"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1787236228.875474"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1787236835.772499"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1787237401.794170"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1787317220.454610"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1787318132.589855"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1787318421.339368"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1787318578.942737"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "0c98fc05-5972-adc4-8138-e915b70d906a",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Honest answer: no. Beta 2 is Aug 31. App Review takes 1-3 days. To be live Sep 3 we would submit around Aug 31, which means no beta 2 and no time for QA on the pack format",
+    "ts": "1787232605.848688",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "5433285b-e716-6132-a84a-314889af4413",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Same. The Android downloader notification and Xiaomi work lands on Aug 28 at best",
+    "ts": "1787232931.816751",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "10e8937a-6185-ab78-a950-0aac81dfcfc9",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "From QA: I can't sign off an offline map storage change without a full run. That's 170 cases, about 5 working days",
+    "ts": "1787233519.279191",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "6d1b31de-77b6-9dad-adf5-56ff175dc0b6",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "server is ready, but server isn't the constraint",
+    "ts": "1787234448.695270",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "b7b6d39b-2ac7-d575-088a-d0f9297d094d",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "I hear the marketing logic. Let me think about the real tradeoffs overnight and answer tomorrow",
+    "ts": "1787235014.177518",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "a90822c4-b55c-7955-b2e7-96b90077485d",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Marketing view. A Labor Day launch would be good for us, but my waitlist plan would not be ready (needs a video and the email). If the date moves, \"we'll announce Sep 15\" is a perfectly fine message",
+    "ts": "1787236228.875474",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "eac014a8-ba01-3e6b-f541-d3bfe0f98664",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "I couldn't deliver the store screenshots and the video by Sep 3 either. 5 day minimum for assets",
+    "ts": "1787236835.772499",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "client_msg_id": "85c66529-0b0b-475d-6710-596578699912",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "that's useful. I'm not trying to bulldoze, I'm testing whether there's a smaller thing we could ship. Priya's answer tomorrow is fine",
+    "ts": "1787237401.794170",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1787231704.817889",
+    "parent_user_id": "U03WA5YGD"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-455* Android pack verify spinner stuck at 100% was moved from *To Do* to *In Progress* by Dee Kowalczyk · <https://trackly.fernway.example/browse/FERN-455|open>",
+    "ts": "1787238055.728122",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": "*FERN-441* iPad: cellular warning missing in region picker was moved from *In Progress* to *Done* by Tomas Beringer · <https://trackly.fernway.example/browse/FERN-441|open>",
+    "ts": "1787238609.721068",
+    "bot_id": "B05TR5678B",
+    "user": "U05TRKBOT",
+    "username": "Trackly",
+    "bot_profile": {
+      "id": "B05TR5678B",
+      "deleted": false,
+      "name": "Trackly",
+      "updated": 1751000000,
+      "app_id": "A05TRKAPP2",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* branch `ines/closure-callout` build #2103 failed (ios-ui-tests) in 12m 40s · <https://ci.fernway.example/builds/2103|view>",
+    "ts": "1787240451.339054",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "ff0a195f-ea15-0ddc-c977-47b2ddf1e672",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "snapshot. updating",
+    "ts": "1787240531.520021",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

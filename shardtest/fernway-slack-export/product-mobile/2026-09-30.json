@@ -1,0 +1,121 @@
+[
+  {
+    "client_msg_id": "5b3f3fad-11a3-7f2d-d84f-c8b592593833",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "App Review: In Review as of 07:15 UTC",
+    "ts": "1790754059.733101",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a4b89dd6-9bfd-23f3-c597-1a56accfd8de",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Play: pending publication. Review status unchanged",
+    "ts": "1790760042.588405",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d43bc629-19e2-a196-4db7-af733ab97472",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "v3.0 events are in the Tallyhawk dashboard test project, with the funnel for paywall and the region downloads. Ready for Oct 6",
+    "ts": "1790760634.397400",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8c7e8631-5e62-bd60-d5af-2efc00c28a5b",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "quiet day. I'm drafting the launch day announcement for Oct 6 and a short thank-you to the beta testers",
+    "ts": "1790762422.831833",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4584ae87-7b6c-5aeb-9922-70a9333b59e8",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "End of month status for the channel. v3.0 is submitted on both stores, release is Oct 6, the plan has not moved. I'll let you know the moment either store says something. Thanks everyone, a long summer",
+    "ts": "1790773220.792576",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "heart",
+        "users": [
+          "U03WA5YGD",
+          "U03TB4XQ2",
+          "U03IM6CTB",
+          "U03JH2ZVA",
+          "U03OV1NHS",
+          "U03ST8FKP"
+        ],
+        "count": 6
+      }
+    ]
+  }
+]

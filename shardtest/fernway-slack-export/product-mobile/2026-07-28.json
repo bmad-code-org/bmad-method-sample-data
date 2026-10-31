@@ -1,0 +1,421 @@
+[
+  {
+    "client_msg_id": "6ef4ae36-b2d8-5c72-4295-aceedbb20dd9",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "standup: Plumeline pilot SDK keys are in my password manager. Starting iOS integration, then Android. Next: wrapper. Blocked: none",
+    "ts": "1785232811.554196",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6f9e77cd-1f94-8609-884e-4e667eb01256",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Recommendation: move analytics from Tallyhawk to Plumeline for v3.0.\nWhy:\n1. Cost. About a third cheaper than the Tallyhawk renewal quote (+38%).\n2. The schema registry blocks malformed events, which bit us twice this year.\n3. Cohort builder is better for the paywall funnel work.\nRisks I know about: porting ~90 events, learning curve for dashboards, SDK size on Android.\nPlan: Jun integrates the SDK by Aug 14. I own the event schema and dashboards. Parallel run until beta 2, then Plumeline becomes the single source at launch. Tallyhawk contract is not renewed (Oct 15).",
+    "ts": "1785243654.165373",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ],
+    "thread_ts": "1785243654.165373",
+    "reply_count": 9,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN",
+      "U03TB4XQ2",
+      "U03DK9LWE",
+      "U03ST8FKP",
+      "U03JH2ZVA"
+    ],
+    "reply_users_count": 6,
+    "latest_reply": "1785250817.583798",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1785245122.590302"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785246043.601133"
+      },
+      {
+        "user": "U03TB4XQ2",
+        "ts": "1785246290.565531"
+      },
+      {
+        "user": "U03DK9LWE",
+        "ts": "1785247813.116021"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785247899.751793"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1785249004.240996"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785249611.053142"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1785249945.385953"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1785250817.583798"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "fc57de6f-6230-6f14-a5f7-c5a50a71792a",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'm in. Cost matters and 38% is silly. Priya?",
+    "ts": "1785245122.590302",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03WA5YGD",
+      "ts": "1785245272.000000"
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "789aa8a1-4ff5-5b80-de34-67bbca69350e",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Fine with me. Dee, Tomas, any objection from the client side?",
+    "ts": "1785246043.601133",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "806aafdf-c499-843c-45d1-9cf8201507c8",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "none. the Swift package is clean",
+    "ts": "1785246290.565531",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "d3e06074-80cc-1519-d346-7b45b8125ff5",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: only the SDK size concern. 4 MB would hurt but 2 is fine",
+    "ts": "1785247813.116021",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "574664a2-02ce-3a9a-19b6-486b52a91902",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll get the real number",
+    "ts": "1785247899.751793",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "f8eb3f15-e2d1-cda9-0c6c-abb10a52139a",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "The 90 events: I counted, it's 87 client events and 11 server events. About 20 of them are in the funnel dashboards. I'll port those first. The rest in the wrapper by name",
+    "ts": "1785249004.240996",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "f2f39213-8e69-1ef0-a7bd-070f83ce3397",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "ok but please don't rename events in the move. One thing at a time",
+    "ts": "1785249611.053142",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "b3fd5c03-f040-e010-48ae-619208d197ee",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll keep names as is. A rename wave is for 3.1",
+    "ts": "1785249945.385953",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "7d69d269-80e2-fd6e-673b-b09427407d94",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Decided: switch analytics to Plumeline for v3.0. Jun integrates both SDKs by Aug 14. Sam owns event schema, dashboards and the parallel run. Tallyhawk is not renewed. Dee and Tomas wire their call sites to Jun's wrapper.",
+    "ts": "1785250817.583798",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03ST8FKP",
+          "U03JH2ZVA",
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 4
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1785243654.165373",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "125c4058-26ee-4024-7ff7-e08dbe8e622a",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll make a thin `Analytics` wrapper so call sites don't touch the vendor. that way a switch later is cheaper",
+    "ts": "1785252648.596634",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3536029a-74f7-e96d-914c-b658b04c72b7",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "that is a smart idea",
+    "ts": "1785252766.225851",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7ae091c9-f1f2-7e2e-2a05-dcdc5e62021b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "do it, but don't gold-plate",
+    "ts": "1785252816.310015",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d86e9b4a-c600-bc51-ace4-aff6b864bffe",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Retention cut: users who enabled closure alerts in the internal alpha opened the app 2.3x more than those who didn't. Sample of 22 so don't quote me. But the direction supports the headline feature",
+    "ts": "1785258015.157655",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

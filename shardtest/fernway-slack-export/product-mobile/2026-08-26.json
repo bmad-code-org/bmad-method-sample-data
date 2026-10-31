@@ -1,0 +1,341 @@
+[
+  {
+    "client_msg_id": "e104e0bf-71e0-de7f-f73f-211fcb0860b1",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Fixed: byte counting on cellular. The bug was double-counting the header",
+    "ts": "1787729720.280399",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1c61caec-4b92-da25-d92a-e0668471f0ff",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": ":tada: that was FERN-437 for weeks",
+    "ts": "1787729813.909886",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3f2ab0e6-9c80-ce4b-e859-d81141128272",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Xiaomi battery optimization prompt merged. It shows once, deep-links to the right settings page for HyperOS and MIUI, and remembers dismissal",
+    "ts": "1787732428.277428",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "40f32bfd-838e-cb8c-c5db-9e6458110981",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "14 nights without a kill-test failure. I'm warming up",
+    "ts": "1787742027.095452",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ebc7aca6-d14b-fe40-317a-af17cf778576",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "standup: entitlement receipts done, Google receipts done. Daily digest tuned. Tuesday blocker: the staging DB is on a tiny instance and keeps hitting the connection limit, bumping it",
+    "ts": "1787742038.259781",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a12ecc70-b242-3f79-630b-0436fa129f0b",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Question for the group: in the region list, do we show the downloaded date or \"last updated\"? Both cause confusion",
+    "ts": "1787749809.572596",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bbae2806-b304-ef42-808e-ae3a59d74121",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "\"Updated\" since the server may have newer packs. Show date only if a newer version exists",
+    "ts": "1787750440.282203",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ff39826d-0988-9ffc-5579-2f5430efbb24",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "that's smart. \"Update available\" badge on top",
+    "ts": "1787750714.348887",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e0e6d7b8-1400-54d6-3f44-1442302bb2eb",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Agreed",
+    "ts": "1787752209.589565",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":x: *BuildBeacon* `main` build #2107 failed (android-instrumented) in 18m 9s · <https://ci.fernway.example/builds/2107|view>",
+    "ts": "1787753749.130222",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "cbb0e94c-9d3a-0378-6f47-732b4f3dafc1",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "an emulator timeout. rerun",
+    "ts": "1787753897.308724",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "text": ":white_check_mark: *BuildBeacon* `main` build #2108 passed (ios-unit, android-unit, lint, android-instrumented) in 19m 2s · <https://ci.fernway.example/builds/2108|view>",
+    "ts": "1787755236.481314",
+    "bot_id": "B05CI1234A",
+    "user": "U05CIBOT7",
+    "username": "BuildBeacon",
+    "bot_profile": {
+      "id": "B05CI1234A",
+      "deleted": false,
+      "name": "BuildBeacon",
+      "updated": 1751000000,
+      "app_id": "A05CIAPP01",
+      "team_id": "T05FERNWAY"
+    }
+  },
+  {
+    "client_msg_id": "55a8dc85-8ba9-10b5-39bc-0c8524f58724",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Support ticket stats for August: 212 tickets, 41 about offline maps (19%), 23 about GPX imports, 18 about subscription questions (before we launched Pro, so I assume confusion about the beta). Median first reply 3h",
+    "ts": "1787756447.715765",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "72163278-b51d-06a8-5539-c0b4e36ef176",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "what do the 41 offline map tickets say?",
+    "ts": "1787757037.023033",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4ff72e2d-9791-ca62-a266-2db79511ee53",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "mostly \"I can't download on cellular\" (14) and \"map is blank when I come back to a region\" (9). The second one smells like the bug fixed by the pack format",
+    "ts": "1787758241.265544",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03PR7RMN",
+          "U03TB4XQ2",
+          "U03JH2ZVA"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "client_msg_id": "f6db340c-4ce4-7902-6039-6b04b5d2e725",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Pricing advisor says: price the annual plan so that the monthly equivalent is lower than a coffee-shop coffee, and make the monthly plan clearly worse than annual. I'm taking that and the survey results into account. Decision soon, I promise",
+    "ts": "1787763603.428454",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

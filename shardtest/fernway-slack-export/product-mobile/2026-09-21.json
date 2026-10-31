@@ -1,0 +1,372 @@
+[
+  {
+    "client_msg_id": "8058f3cc-c085-1677-904d-b584af17a0eb",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Monday. iOS rc2 passed the full regression, 172/172 minus two accepted P3. iOS is ready for submission whenever we say",
+    "ts": "1789975821.794517",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "65759046-ece8-5747-2fe0-25c8a39b68e3",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "I'd like to see the second notification case on a clean install on iOS 17.0 exactly. I'm on 17.5",
+    "ts": "1789977601.172767",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "61537826-85eb-174a-76d7-81bfc8a4699e",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I have a 17.0.3 phone. testing",
+    "ts": "1789978832.201620",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dd7b9869-245b-1492-0727-1f0345f4dbc4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Found it. On a clean install on iOS 17.0.x the pre-prompt appears but the system permission sheet doesn't show after we tap Allow. Works on 17.2+",
+    "ts": "1789983655.857114",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "scream",
+        "users": [
+          "U03IM6CTB",
+          "U03OV1NHS"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "91c2dc34-af65-1dc3-1b8f-3bcc77e10fb4",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "I'm 90% sure it's a bug in how we call the request: we do it before the view is in a window on 17.0. Fix is a 2-line delay to next run loop",
+    "ts": "1789984205.444380",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "45d2f350-d799-5184-bc11-2aa17f5d2acb",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "standup: Android rc1 cut tomorrow. Dee's call recording is 51 minutes long. I'm watching it at 2x",
+    "ts": "1789984843.475889",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "449acbc2-a1e4-82b0-71b7-bd552295e292",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "fix is on a branch, QA can verify",
+    "ts": "1789985742.455171",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "92881fb7-7777-7a56-935d-d0ca40d7e0fd",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "verified on 17.0.3 and 17.5. Good catch Wren",
+    "ts": "1789986612.874574",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2e13d56b-98a1-f4c0-4171-94935f0f9e1b",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Reminder: Android freeze is tomorrow, nothing but P1/P2 fixes after Tuesday",
+    "ts": "1789988440.625156",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "121da4ac-a31a-a697-8102-af266d86678f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Ranger conference demo script (Oct 12): open the app, pick a region (Cascade North), download it, go airplane mode, show the offline map, show a closure alert arriving when we reconnect, show the free vs Pass sheet. 5 minutes. Rangers care about closures, so I'll open with that",
+    "ts": "1789992018.748184",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789992018.748184",
+    "reply_count": 2,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03IM6CTB"
+    ],
+    "reply_users_count": 2,
+    "latest_reply": "1789998914.910775",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789998648.423965"
+      },
+      {
+        "user": "U03IM6CTB",
+        "ts": "1789998914.910775"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "a5282971-f2f1-9daf-21c5-8ad8fdfd5dd4",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Android: I've rebuilt the downloader locally and found the `onTimeout` thing Dee mentioned. On Android 15 a foreground service of type `dataSync` times out after 6 hours and calls `onTimeout`. Fine, we're never anywhere near 6 hours, but I handle it anyway",
+    "ts": "1789996853.179959",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f494b683-3a25-0176-64f2-5cb804918778",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "20 tabs of docs open. This is fine",
+    "ts": "1789997415.236565",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "29b4de99-cce1-4c33-3dd6-7c680658119f",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "I'll present, Ines, can you send the script as a one pager?",
+    "ts": "1789998648.423965",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789992018.748184",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "5863e90d-5c37-2cb3-ed2f-be216eb19473",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "yes",
+    "ts": "1789998914.910775",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789992018.748184",
+    "parent_user_id": "U03IM6CTB"
+  },
+  {
+    "client_msg_id": "203a73d6-9b06-c611-e399-efd05da7eabf",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "The iOS regression is done: 172/172 minus two accepted P3. Thank you Tomas for the notification fix.",
+    "ts": "1790006443.351591",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3720fa27-5321-32e8-056c-ce0b2c4fd22b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Reminder: Oct 3 is Fernway's 5th birthday. Hike somewhere pretty. And the all-hands is on the 8th (after launch). I'll give the numbers there",
+    "ts": "1790010038.636838",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

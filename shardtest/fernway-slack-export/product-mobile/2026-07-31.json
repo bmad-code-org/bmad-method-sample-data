@@ -1,0 +1,236 @@
+[
+  {
+    "client_msg_id": "2fe8f949-adc5-9923-8705-80d39f7d8868",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "tomorrow is Saturday so here is my Friday summary, I'm too lazy for bullets: picker done, download done, resume done, rendering done, update flow merged. low disk merged. Remaining: cleanup and one bug in how I count bytes on cellular.",
+    "ts": "1785483935.605484",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1b9b740d-70c9-5fb2-079d-90b643c1190e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Plumeline wrapper PR is up: `Analytics.track(event, props)` on both platforms, vendor behind it",
+    "ts": "1785486659.900091",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4ae46a1f-1d5a-5e7c-b3c5-26dece86f6f5",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "reviewing",
+    "ts": "1785487522.331274",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5e5f99a0-7347-a178-a0bd-6aac07f56430",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Question: are we using \"region\" or \"area\" in the UI? Product says region, marketing says area",
+    "ts": "1785503749.479197",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "65c82887-2f2b-7d0f-fffa-46d37414581a",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "region, everywhere. \"Area\" is ambiguous with places on the map",
+    "ts": "1785504038.657123",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bcdb6c39-6ff9-1450-98aa-73980bd4de4a",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok, updating copy",
+    "ts": "1785504101.749910",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0a5e1801-d462-f9dc-1251-d43b108b4e4f",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "and I'm adding a glossary page to the Figma",
+    "ts": "1785504159.040857",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a64c20be-a054-c586-04a0-06affb3de143",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Everyone: ranger federation contract signed this morning. Closure feed arrives next week. Thank you <@U03JH2ZVA> for being ready",
+    "ts": "1785505259.424824",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "tada",
+        "users": [
+          "U03JH2ZVA",
+          "U03PR7RMN",
+          "U03IM6CTB",
+          "U03ST8FKP",
+          "U03TB4XQ2",
+          "U03DK9LWE"
+        ],
+        "count": 6
+      }
+    ]
+  },
+  {
+    "client_msg_id": "934e90e0-34df-d98c-ef22-03ea61bac272",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "I'll switch ingest from RSS to their JSON feed once it arrives",
+    "ts": "1785505520.638309",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "39ad1e54-e2ec-d953-dd84-169ca58b928c",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Weekly status. Week 5 of v3.0.\nGreen: offline maps (iOS), push queue and closures, minimum iOS decision, analytics decision, onboarding.\nYellow: Android downloader, store screenshots, paywall implementation not started.\nRed: none.\nBeta 1 on Aug 4. Release Aug 25 (freeze Aug 18).",
+    "ts": "1785506459.037346",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "eyes",
+        "users": [
+          "U03WA5YGD",
+          "U03TB4XQ2"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

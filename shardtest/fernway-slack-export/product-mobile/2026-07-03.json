@@ -1,0 +1,77 @@
+[
+  {
+    "client_msg_id": "22194493-8e49-6e93-9f26-11c63fee70ab",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "quiet day in the US, I'm using it to untangle the region picker view model",
+    "ts": "1783069321.889976",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c2823e65-e894-3ffe-6952-328ece167e95",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "same, holiday brain. here are the onboarding flows as promised (early, because Thursday me was nervous)",
+    "ts": "1783071645.387761",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "subtype": "file_share",
+    "upload": true,
+    "display_as_bot": false,
+    "files": [
+      {
+        "id": "FDC0763BBC",
+        "created": 1783071645,
+        "timestamp": 1783071645,
+        "name": "onboarding-v3-flows.pdf",
+        "title": "Onboarding v3 flows (draft 1)",
+        "mimetype": "application/pdf",
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U03IM6CTB",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "size": 2481920,
+        "url_private": "https://files.fernway.example/files-pri/FDC0763BBC/onboarding-v3-flows.pdf",
+        "permalink": "https://fernway.slack.example/files/U03IM6CTB/FDC0763BBC/onboarding-v3-flows.pdf",
+        "is_public": true,
+        "public_url_shared": false
+      }
+    ],
+    "reactions": [
+      {
+        "name": "tada",
+        "users": [
+          "U03TB4XQ2"
+        ],
+        "count": 1
+      }
+    ]
+  }
+]

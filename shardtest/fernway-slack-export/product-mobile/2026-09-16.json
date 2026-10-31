@@ -1,0 +1,424 @@
+[
+  {
+    "client_msg_id": "6845f38c-eb9e-ff8a-3a01-5b6318b0fa14",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS: moved the free-tier sheet from a modal to a bottom sheet, as Ines asked. The \"2 offline regions free\" copy is localised into German and French",
+    "ts": "1789549218.902780",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c705a509-1027-6f8f-ad5f-196810749a07",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "German \"2 Offline-Regionen kostenlos\" fits. French is long: \"2 régions hors ligne gratuites\". Ok",
+    "ts": "1789550420.858811",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fdebae61-e60a-75ca-2226-d603af5e768e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "CDN: switched the pack files to immutable caching (`Cache-Control: public, max-age=31536000, immutable`) because the filenames contain content hashes now. Bandwidth bill should go down. I'll report",
+    "ts": "1789554656.657672",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "883945ed-7764-2896-7042-c23ae2c1c5e3",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'm writing the 3.1 event schema now. Jun, I'd like a call about naming. `region_download_complete` vs `region_downloaded`. I prefer the first",
+    "ts": "1789556406.391729",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "acb8935f-d7a0-b80c-1b74-159119b7cc31",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "Long design note for the record, since the tablet decision has so many moving parts. Tablets in 3.0 are the phone UI with a 600dp max content width, centered. What changes: bottom sheets, paywall, onboarding (centered card), settings (centered list). What doesn't change: map and region picker fill the screen. What 3.1 may add: two-pane layouts for Routes and Regions, side sheets, a persistent navigation rail on large screens. The Co-op's closure report screen is the only screen designed specifically for a tablet context, and it follows the 600dp rule too",
+    "ts": "1789558203.656733",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03PR7RMN",
+          "U03JH2ZVA"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "client_msg_id": "680a23df-50bf-1f01-f172-2abd05a85edc",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Date, as promised. v3.0 store release is Tuesday Oct 6. The Sep 29 I proposed on Sep 11 is gone. Why: Jun inherits Dee's Android work and the Android release candidate will be stable on Sep 22, not Sep 18; Oskar needs five working days for the full Android regression after that; App Review for iOS and Play review need a buffer. New plan: iOS rc is already frozen. Android code freeze Sep 22, beta 3 on Sep 22, QA sign-off Sep 28, store submissions on Sep 29, release Oct 6 with a staged rollout on Android starting at 10 percent.",
+    "ts": "1789563619.987681",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "edited": {
+      "user": "U03PR7RMN",
+      "ts": "1789563912.000000"
+    },
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "users": [
+          "U03TB4XQ2",
+          "U03JH2ZVA",
+          "U03OV1NHS",
+          "U03IM6CTB",
+          "U03ST8FKP"
+        ],
+        "count": 5
+      },
+      {
+        "name": "pushpin",
+        "users": [
+          "U03WA5YGD"
+        ],
+        "count": 1
+      }
+    ],
+    "thread_ts": "1789563619.987681",
+    "reply_count": 3,
+    "reply_users": [
+      "U03WA5YGD",
+      "U03PR7RMN",
+      "U03JH2ZVA"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1789564534.727611",
+    "replies": [
+      {
+        "user": "U03WA5YGD",
+        "ts": "1789563832.188680"
+      },
+      {
+        "user": "U03PR7RMN",
+        "ts": "1789564088.281555"
+      },
+      {
+        "user": "U03JH2ZVA",
+        "ts": "1789564534.727611"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "cc3a0787-a512-a5d0-9799-d4053cfdb405",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Oct 6 is fine. It overlaps with the ranger conference prep on the 12th, which is good. The board knows",
+    "ts": "1789563832.188680",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789563619.987681",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "cf073d4c-9b23-97e6-003f-afa758462360",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "note Sep 29 above is now submission day. Not release",
+    "ts": "1789564088.281555",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789563619.987681",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "4b3e2288-0cf7-b831-457f-84ef27be3f6e",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "thank you. I'm much calmer",
+    "ts": "1789564534.727611",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1789563619.987681",
+    "parent_user_id": "U03PR7RMN"
+  },
+  {
+    "client_msg_id": "85319946-41fd-e495-47b3-77ff0a6edc45",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "I'll update the waitlist page: \"Oct 6\"",
+    "ts": "1789564822.135206",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5b812e30-0dea-b210-b8b6-63c2c9c301e7",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the store listing says \"available Sep 15\". Fixing",
+    "ts": "1789566029.177469",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0a7f0d75-f7b7-7209-0391-a1766eebaa64",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "adding the date to the test plan header. Oct 6 release, Sep 28 sign-off",
+    "ts": "1789566131.727643",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e8363c71-6bb8-0ec1-8dc2-0dd18e68bcac",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "Long handover update: day 2. I now have the Android project building locally, I have run the downloader against the real CDN, and I've read Dee's notes on the foreground service. Questions queued for tomorrow's call: why the downloader uses one `Worker` for packs but a `Service` for progress, what the retry policy is for 403 vs 429, where the tablet cap lives",
+    "ts": "1789567223.497713",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9a752bf4-e67a-2f6c-82dd-72b5a4fece7b",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "Question: do we still demo to rangers on Oct 12? It's after release now, so just use the store build",
+    "ts": "1789567803.788856",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "365d3288-4e44-0742-9d9f-b68e3c0af6d2",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "yes, store build. Better",
+    "ts": "1789567931.713954",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "09a07f72-635e-e3e2-6e09-8a4d7b7d3e53",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "for the tablet cap, `Modifier.widthIn` in the Compose screens. Dee wrote it in the notes",
+    "ts": "1789570804.954644",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "196e297c-09c5-a810-7e9b-f91271f297cc",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Tallyhawk quote follow-up: the sales rep asked \"why the rush to sign by Oct 15\". I said we have a launch. They said they'd like to see the launch numbers. I said we'd share the rollout after Oct 6. Fine by them",
+    "ts": "1789574453.432932",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

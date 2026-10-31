@@ -1,0 +1,502 @@
+[
+  {
+    "client_msg_id": "f2988f69-c55b-891c-2e50-174e253f602c",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "do we want a dark mode for 3.0? iOS has it already, Android has partial. The map style has a dark variant",
+    "ts": "1784194218.253744",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5f42809b-6fc5-95d5-ccee-8996f2d64ada",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "what would it take?",
+    "ts": "1784194555.547674",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "be4e89eb-1645-5e5d-5402-bfd21a54c20a",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "the style already exists, UI is 90 percent done. Two screens are not themed (paywall and onboarding). I can do those",
+    "ts": "1784194820.281292",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1443b5e3-3025-327d-c3e7-0c8468aea7f5",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "ok, dark mode in 3.0, small",
+    "ts": "1784195149.453680",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9fa7bcb9-9313-5407-87cf-ac3b824c619d",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "Android: the map style switches with the system theme. I need to wire it",
+    "ts": "1784195215.771979",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "04284922-82a2-499f-967a-8bba0664b82c",
+    "type": "message",
+    "user": "U03TB4XQ2",
+    "text": "iOS: same",
+    "ts": "1784195437.028575",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "4b506c296818",
+      "image_72": "https://avatars.fernway.example/tomas_72.png",
+      "first_name": "Tomas",
+      "real_name": "Tomas Beringer",
+      "display_name": "tomas",
+      "team": "T05FERNWAY",
+      "name": "tomas",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "770e26aa-569c-7399-47b1-f867796ddaac",
+    "type": "message",
+    "user": "U03DK9LWE",
+    "text": "standup, written: GPX import fix in review. Downloader: foreground service skeleton. Blocked: waiting on the manifest endpoint from Jun (arrives tomorrow). Question: is Jun fine with me testing against staging at night? I'm in the Central timezone and he's in Singapore",
+    "ts": "1784199636.806633",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "f31f2f4e88b1",
+      "image_72": "https://avatars.fernway.example/dee_72.png",
+      "first_name": "Dee",
+      "real_name": "Dee Kowalczyk",
+      "display_name": "dee",
+      "team": "T05FERNWAY",
+      "name": "dee",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "27215623-23b0-ae35-92b4-7d065956df03",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "any time. Staging has no feelings",
+    "ts": "1784200839.278046",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "10e32d56-f3a9-4560-1ab3-18976cc77c98",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Analytics contract heads-up. Our Tallyhawk contract renews Oct 15 and the renewal quote just arrived: +38% on this year. That's a lot for a tool where we mostly use funnels and retention.",
+    "ts": "1784207100.329668",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reactions": [
+      {
+        "name": "scream",
+        "users": [
+          "U03PR7RMN",
+          "U03WA5YGD"
+        ],
+        "count": 2
+      }
+    ],
+    "thread_ts": "1784207100.329668",
+    "reply_count": 6,
+    "reply_users": [
+      "U03PR7RMN",
+      "U03ST8FKP",
+      "U03WA5YGD"
+    ],
+    "reply_users_count": 3,
+    "latest_reply": "1784208788.573316",
+    "replies": [
+      {
+        "user": "U03PR7RMN",
+        "ts": "1784208042.612388"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784208096.807908"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784208299.997079"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784208655.516887"
+      },
+      {
+        "user": "U03WA5YGD",
+        "ts": "1784208764.756470"
+      },
+      {
+        "user": "U03ST8FKP",
+        "ts": "1784208788.573316"
+      }
+    ],
+    "is_locked": false,
+    "subscribed": false
+  },
+  {
+    "client_msg_id": "51505b29-949b-3206-542a-94df127e3de3",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "Who owns the Tallyhawk relationship today?",
+    "ts": "1784208042.612388",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "58020e77-2bb8-68d0-07c0-d0fd8defe66f",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Me. Nobody has used the dashboards more than I have.",
+    "ts": "1784208096.807908",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "a558bb38-878f-66f6-2242-50f18744e29b",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "38% is not acceptable. What are the alternatives?",
+    "ts": "1784208299.997079",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "1046a012-7d2d-aede-f483-5270017dcee9",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "Plumeline is the one I mentioned Monday. Statwhistle is the other candidate but their mobile SDK is meh. I'd like to do a proper comparison and a demo with Plumeline next Wednesday.",
+    "ts": "1784208655.516887",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "4df43bef-cc0e-713c-42b2-b001530dceeb",
+    "type": "message",
+    "user": "U03WA5YGD",
+    "text": "Do it. I want a recommendation by end of month so there is time to implement in v3.0 if we switch.",
+    "ts": "1784208764.756470",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ea29795835fe",
+      "image_72": "https://avatars.fernway.example/wren_72.png",
+      "first_name": "Wren",
+      "real_name": "Wren Adeyemi",
+      "display_name": "wren",
+      "team": "T05FERNWAY",
+      "name": "wren",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "f120e462-e257-4f59-114a-adfc7177b532",
+    "type": "message",
+    "user": "U03ST8FKP",
+    "text": "will do",
+    "ts": "1784208788.573316",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "332532dcfaa1",
+      "image_72": "https://avatars.fernway.example/sam_72.png",
+      "first_name": "Sam",
+      "real_name": "Sam Torrance",
+      "display_name": "sam",
+      "team": "T05FERNWAY",
+      "name": "sam",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "thread_ts": "1784207100.329668",
+    "parent_user_id": "U03ST8FKP"
+  },
+  {
+    "client_msg_id": "c28c2f31-c513-5793-1963-602cbb5b1881",
+    "type": "message",
+    "user": "U03OV1NHS",
+    "text": "iOS 18 beta 2 on my test iPhone: the location permission sheet for \"While using\" now has a map preview. Our pre-prompt copy refers to \"the box below\". Needs rewriting, since the layout changes with the OS. Tomas, can pre-prompt copy avoid positional words?",
+    "ts": "1784210409.282275",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "ce15c49597ee",
+      "image_72": "https://avatars.fernway.example/oskar_72.png",
+      "first_name": "Oskar",
+      "real_name": "Oskar Vell",
+      "display_name": "oskar",
+      "team": "T05FERNWAY",
+      "name": "oskar",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8e624815-3d86-294f-92c8-c44c700606cd",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "removing \"below\" everywhere",
+    "ts": "1784211029.412669",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fd22cb45-7138-16c8-ce1d-23bdea5e490f",
+    "type": "message",
+    "user": "U03JH2ZVA",
+    "text": "the closure matching works on my laptop. next: fanout to a push queue",
+    "ts": "1784213414.496959",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "6b5843ce9d2d",
+      "image_72": "https://avatars.fernway.example/jun_72.png",
+      "first_name": "Jun",
+      "real_name": "Jun Havelock",
+      "display_name": "jun",
+      "team": "T05FERNWAY",
+      "name": "jun",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "18a9e09d-299c-4f34-301d-b8068924f824",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "store listing question: do we update screenshots for 3.0 before or after the build is final?",
+    "ts": "1784214637.138590",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3aab0aa3-7dd7-b79e-8f4f-f2b9ce21c333",
+    "type": "message",
+    "user": "U03PR7RMN",
+    "text": "after beta 2, but I want the shot list by Aug 10",
+    "ts": "1784215238.919546",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "0b1c8bc395a9",
+      "image_72": "https://avatars.fernway.example/priya_72.png",
+      "first_name": "Priya",
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "team": "T05FERNWAY",
+      "name": "priya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "06f68bc8-eb65-7926-93ce-d2bd349ae910",
+    "type": "message",
+    "user": "U03IM6CTB",
+    "text": "ok",
+    "ts": "1784215304.530238",
+    "team": "T05FERNWAY",
+    "user_team": "T05FERNWAY",
+    "source_team": "T05FERNWAY",
+    "user_profile": {
+      "avatar_hash": "e559744627cc",
+      "image_72": "https://avatars.fernway.example/ines_72.png",
+      "first_name": "Ines",
+      "real_name": "Ines Marchetti",
+      "display_name": "ines",
+      "team": "T05FERNWAY",
+      "name": "ines",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

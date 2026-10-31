@@ -1,7 +1,7 @@
 ---
 title: BMad Method Sample Data
 purpose: Curated, hand-shaped sample inputs and artifacts for testing and demonstrating BMad Method skills.
-total_entries: 110
+total_entries: 120
 last_updated: 2026-06-09
 ---
 
@@ -30,6 +30,7 @@ Folders are ordered roughly upstream to downstream along the BMad funnel.
 | [`briefs/`](briefs/) | Product briefs (one altitude above PRDs); standalone briefs and brief→PRD pairs | 6 |
 | [`prds/`](prds/) | Formal product specifications at the PRD altitude: PRDs, PRFAQs, OSS RFCs, JTBD job-stories specs | 53 |
 | [`brainstorming-samples/`](brainstorming-samples/) | Completed bmad-brainstorming sessions — intent + full HTML output — across consumer products, services, and BMad ecosystem topics | 8 |
+| [`shardtest/`](shardtest/) | Long and awkward inputs for testing document sharding (markdown, WebVTT, PDF, .docx, Slack JSON, multi-file), each with an eval file | 10 |
 | [`architectures-solution-designs/`](architectures-solution-designs/) | Downstream architecture and solution-design artifacts | (placeholder) |
 | [`projects/`](projects/) | End-to-end project examples (single intent walked through the full BMad chain) | (placeholder) |
 | [`other/`](other/) | Catch-all | (placeholder) |
@@ -40,7 +41,7 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 
 | Metric | Value |
 |---|---|
-| Total entries (active) | 110 |
+| Total entries (active) | 120 |
 | Languages represented | English (primary), Spanish (1 PRD) |
 | Entries with planted Spec Law violations, contradictions, or hallucinations | 10 |
 | Brief→PRD altitude-fidelity pairs | 2 (PomodoroLite, HiveLink) |
@@ -266,6 +267,23 @@ Each entry contains a `brainstorm.html` (full session output) and, where present
 | [brainstorm-new-vertical-modules](brainstorming-samples/brainstorm-new-vertical-modules-2026-05-31/) | 686 | New BMad Builder modules for non-software verticals | No separate intent file; session log in `.memlog.md`. 49 module ideas across 3 techniques. **BMad-reroute candidate** — the described product *is* BMad skills/modules. |
 
 ---
+
+### `shardtest/` — long and awkward inputs for sharding (10)
+
+Each folder holds the input and a `<sample>-eval.md` with an expected sharding plan and categorized questions (pinpoint, multi-spot, whole-document, conflict, absence, visual, who-said-what). See [`shardtest/README.md`](shardtest/README.md).
+
+| Entry | Lines | Notes |
+|---|---|---|
+| [tidewater-prd](shardtest/tidewater-prd/tidewater-prd.md) | 11039 | 134K-word LLM-dense PRD, 350 FRs restated across sections and a traceability matrix; planted contradictions |
+| [tidewater-architecture](shardtest/tidewater-architecture/tidewater-architecture.md) | 7382 | 99K-word architecture for the same product, 63 Mermaid diagrams, 20 ADRs; planted and unplanned contradictions |
+| [lanternfall-rulebook](shardtest/lanternfall-rulebook/lanternfall-rulebook.md) | 1661 | 21K-word tabletop RPG rulebook; terms defined once and cross-referenced; a few genuine rule errors |
+| [kestrel-k200-manual](shardtest/kestrel-k200-manual/kestrel-k200-manual.md) | 2160 | Equipment manual with bare-identifier headings mapped only by an opening index (two entries wrong) |
+| [harborlight-offsite-transcript](shardtest/harborlight-offsite-transcript/harborlight-offsite-transcript.vtt) | 5267 | WebVTT, day-long offsite; recurring topics, reversed decisions, action items in passing |
+| [riverton-transit-rfp](shardtest/riverton-transit-rfp/riverton-transit-rfp.pdf) | 81 pages | PDF RFP; Defined Terms, running headers, pricing tables, superseding addenda |
+| [larkspur-employee-handbook](shardtest/larkspur-employee-handbook/larkspur-employee-handbook.docx) | 34K words | .docx handbook; state supplements override general policy |
+| [fernway-slack-export](shardtest/fernway-slack-export/) | 70 day files | Slack export JSON, one channel, three months; decisions in threads reversed weeks later |
+| [sablepoint-project-notes](shardtest/sablepoint-project-notes/) | 1471 | 16 files: kickoff brief and 15 weekly notes in three styles; many sources into one wiki |
+| [meridian-proposal](shardtest/meridian-proposal/meridian-proposal.md) | 192 | Short proposal meant to be read whole; the expected plan is not to shard |
 
 ## Cross-cutting indexes
 
