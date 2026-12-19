@@ -1,8 +1,8 @@
 ---
 title: BMad Method Sample Data
-purpose: Curated, hand-shaped sample inputs and artifacts for testing and demonstrating BMad Method skills.
-total_entries: 110
-last_updated: 2026-06-09
+purpose: Curated greenfield starters and brownfield large-codebase targets for testing BMad Method v7 skills and rehearsing workshops.
+total_entries: 117
+last_updated: 2026-12-19
 ---
 
 # BMad Method Sample Data
@@ -20,19 +20,17 @@ Folders are ordered roughly upstream to downstream along the BMad funnel.
 
 | Folder | What lives here | Count |
 |---|---|---|
-| [`intents/`](intents/) | Minimum-density inputs: one-liner intents, tweets, SMS-style threads, bullet-list-only requirements, README stubs, pre-written spec kernels | 7 |
+| [`brownfield/`](brownfield/) | Curated large OSS targets (`README.md` clone/worktree instructions + target-specific `intents/`, `defects/`, `plans/`) | 2 targets (7 starters) |
+| [`intents/`](intents/) | Minimum-density greenfield inputs: one-liner intents, tweets, SMS-style threads, bullet-list-only requirements, README stubs | 7 |
 | [`braindumps/`](braindumps/) | Founder-energy raw inputs: rants, urgency memos, stealth blog posts, shower-thought streams, multi-day chat dumps, customer-coffee post-mortems | 9 |
 | [`transcripts/`](transcripts/) | Verbal-source captures: voice memos, Loom-style narrations, scribed meeting notes, podcast monologues, Zoom interviews, walking-meeting two-voice transcripts | 6 |
 | [`threads/`](threads/) | Multi-voice conversation captures: Slack threads, email threads, X/Twitter threads, GitHub issue discussions | 6 |
 | [`research/`](research/) | Research outputs feeding the PRD altitude: customer-interview synthesis, market analysis | 1 |
-| [`bmad-spec-kernel/`](bmad-spec-kernel/) | Pre-written five-field Spec kernels — both clean exemplars and deliberately-violating studies | 8 |
 | [`brds/`](brds/) | Business Requirements Documents — corporate-style "the system shall" docs, light on product framing | 6 |
 | [`briefs/`](briefs/) | Product briefs (one altitude above PRDs); standalone briefs and brief→PRD pairs | 6 |
 | [`prds/`](prds/) | Formal product specifications at the PRD altitude: PRDs, PRFAQs, OSS RFCs, JTBD job-stories specs | 53 |
-| [`brainstorming-samples/`](brainstorming-samples/) | Completed bmad-brainstorming sessions — intent + full HTML output — across consumer products, services, and BMad ecosystem topics | 8 |
-| [`architectures-solution-designs/`](architectures-solution-designs/) | Downstream architecture and solution-design artifacts | (placeholder) |
-| [`projects/`](projects/) | End-to-end project examples (single intent walked through the full BMad chain) | (placeholder) |
-| [`other/`](other/) | Catch-all | (placeholder) |
+| [`brainstorming-samples/`](brainstorming-samples/) | Completed `bmad-brainstorming` sessions — intent + full HTML output — across consumer products, services, and BMad ecosystem topics | 8 |
+| [`bmad-spec-kernel/`](bmad-spec-kernel/) | *(Legacy v6-era reference)* Pre-written five-field Spec kernels — clean exemplars and deliberate violation studies | 8 |
 
 Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pitch) to **890 lines** (HiveLink maximalist PRD). Median ~130 lines.
 
@@ -50,31 +48,37 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 
 ---
 
-## How to use this corpus for skill testing
+## How to use this corpus for v7 skill testing
 
-| Skill | Recommended inputs |
+| v7 Skill / Agent | Recommended inputs |
 |---|---|
-| **bmad-spec** | All of `intents/`, `braindumps/`, `transcripts/`, `threads/`, `research/`, `briefs/`, `brds/`, `prds/`. The universal-distiller thesis depends on extraction working across all of these. |
-| **bmad-product-brief** | `briefs/` for shape reference; `braindumps/` + `intents/` + `brds/` as inputs to test brief generation |
-| **bmad-create-prd** | `briefs/` and `brds/` as input; `prds/` as output reference shapes |
-| **bmad-validate-prd** | `prds/prd-junior-pm-bad-*` (10 planted anti-patterns), `intents/kernel-rss-revival-*` (planted Spec Law violations), `briefs/brief-quiet-social-*` (6 contradictions), `briefs/brief-llm-fitness-platform-*` (planted hallucinations), `bmad-spec-kernel/kernel-violations-*` (4 distinct Spec Law violation studies), `brds/brd-hr-onboarding-revamp-*` (internal contradiction), `brds/brd-compliance-audit-trail-*` (impossible requirement smuggled mid-list) |
-| **bmad-prfaq** | `prds/prfaq-snapboard-*` (consumer), `prds/prfaq-internal-runbook-builder-*` (internal), `prds/prfaq-meetingdoctor-*` (internal dogfood), `prds/prfaq-rendezvous-*` (consumer mobile), `prds/prfaq-shipnow-launchpad-*` (developer platform) for shape reference |
-| **bmad-create-ux** | `prds/*` — measure whether UX output degrades when fed only the bmad-spec kernel vs. the full PRD |
-| **bmad-create-architecture** | Same falsification experiment as above on architecture output |
-| **bmad-create-epics-and-stories** | Same falsification experiment for ticketing |
-| **bmad-quick-dev** | Any of `intents/`, `braindumps/`, `briefs/` — what does Quick Dev do with thin vs. thick inputs? |
-| **bmad-investigate** | `prds/prd-aurora-migration-*`, `prds/prd-engineering-heavy-cache-*` — brownfield system investigation rehearsal |
-| **bmad-distillator** | Any maximalist entry (`prds/prd-hivelink-*`, `prds/prd-medivault-*`), or any BRD — lossless compression test |
-| **bmad-edit-prd** | `prds/prd-pomodorolite-*` (lean, simple edits); `prds/prd-junior-pm-bad-*` (substantive cleanup target) |
-| **bmad-shard-doc** | `prds/prd-hivelink-*`, `prds/prd-medivault-*` — maximalist shard targets |
-| **bmad-document-project** | `prds/prd-aurora-migration-*` style brownfield documentation rehearsal |
-| **bmad-kernel-validate** (if/when it exists) | All of `bmad-spec-kernel/` — 4 clean exemplars to verify pass-through, 4 deliberate-violation studies to verify detection |
-| **bmad-brainstorming** | All of `brainstorming-samples/` — compare the HTML output against the intent file to verify the session explored the right space; test whether bmad-spec can distill a brainstorm output into a kernel |
-| **bmad-bmb (BMad Builder) router** | See the "BMad-bmb reroute candidates" section below — entries whose described product is actually a BMad agent, skill, or workflow in disguise. Tests whether a router skill correctly identifies "this should be built inside BMad, not as a SaaS." |
+| **bmad-forge-idea** / **bmad-brainstorming** | `intents/`, `braindumps/`, and `brainstorming-samples/` for pressure-testing raw ideas or ideating across non-software and software domains |
+| **bmad-distill** | `transcripts/`, `threads/`, `brds/`, and maximalist `prds/` (`prd-hivelink`, `prd-medivault`) — lossless distillation from messy or bloated sources |
+| **bmad-agent-analyst** (Mary) | `braindumps/`, `transcripts/`, `threads/`, `research/`, and `briefs/` — research synthesis and product briefs |
+| **bmad-agent-pm** (John) | `briefs/` and `brds/` as PRD inputs; `prds/prfaq-*` for PRFAQ runs; `prds/prd-junior-pm-bad-*`, `briefs/brief-quiet-social-*`, `briefs/brief-llm-fitness-platform-*`, `brds/brd-hr-onboarding-revamp-*`, and `brds/brd-compliance-audit-trail-*` for critique/validation |
+| **bmad-agent-po** (Sofia) | Any greenfield `intents/`, `briefs/`, `prds/`, or `brownfield/*/intents/` — turn raw or formal inputs into v7 initiatives, epics, and EARS/STE100 stories |
+| **bmad-agent-ux-designer** (Sally) | `briefs/` and `prds/` (`prd-plantsona`, `prd-craftcircle`, `prd-echocraft`) or `brownfield/actual-budget/intents/` for UX design |
+| **bmad-agent-architect** (Winston) | `prds/` (`prd-aurora-migration`, `prd-hivelink`, `prd-palletpulse`) or `brownfield/actual-budget/` and `brownfield/fineract/` |
+| **bmad-agent-dev** (Amelia — `SPEC`, `BUILD`, `DEBUG`, `ORCHESTRATE`) | `brownfield/actual-budget/` (`intents/`, `defects/`, `plans/`), `brownfield/fineract/`, or lean greenfield `prds/prd-pomodorolite-*` |
+| **bmad-deep-recon** / **bmad-project-context** | `brownfield/actual-budget/` and `brownfield/fineract/` (`intent-recon-loan-cob-pipeline.md`) for real large-codebase recon and `AGENTS.md` onboarding |
+| **bmad-review** / **bmad-code-review** | `prds/prd-junior-pm-bad-*`, `briefs/brief-quiet-social-*`, and code built from `brownfield/actual-budget/plans/` |
+| **bmad-shard-pro** | Maximalist `prds/prd-hivelink-*`, `prds/prd-medivault-*` — document sharding targets |
+| **bmad-toolsmith** (Smithy) | See the "BMad-toolsmith reroute candidates" section below — entries whose described product is actually a BMad skill, agent, or workflow in disguise |
 
 ---
 
-## Catalog — full corpus
+## Catalog — brownfield targets
+
+### `brownfield/` — curated large OSS codebases (2 targets, 7 starters)
+
+| Target | Upstream Repo | Pinned SHA | Starters |
+|---|---|---|---|
+| [actual-budget](brownfield/actual-budget/README.md) | `actualbudget/actual` | `1de9968` | [rule dry-run preview](brownfield/actual-budget/intents/intent-rule-dry-run-preview.md), [recurring bill variance](brownfield/actual-budget/intents/intent-recurring-bill-variance-alerts.md), [CSV duplicate payee defect](brownfield/actual-budget/defects/defect-csv-import-duplicate-payee-whitespace.md), [category notes search story](brownfield/actual-budget/plans/story-budget-category-notes-search.md) |
+| [fineract](brownfield/fineract/README.md) | `apache/fineract` | `a3c0bc61b3` | [loan COB recon](brownfield/fineract/intents/intent-recon-loan-cob-pipeline.md), [grace-period audit event](brownfield/fineract/intents/intent-grace-period-audit-event.md), [progressive loan rounding defect](brownfield/fineract/defects/defect-progressive-loan-reschedule-rounding.md) |
+
+---
+
+## Catalog — greenfield corpus
 
 ### `intents/` — minimum-density inputs (7)
 
@@ -316,9 +320,9 @@ Entries deliberately stressing specific Spec Law rules:
 - **Rule 4 (non-goals explicit):** [prds/prd-pomodorolite](prds/prd-pomodorolite-2026-05-17/prd.md) (absent), [prds/prd-junior-pm-bad](prds/prd-junior-pm-bad-2026-05-17/prd.md) (token only), [bmad-spec-kernel/kernel-violations-mixed-concerns](bmad-spec-kernel/kernel-violations-mixed-concerns-2026-05-17/spec.md) (non-goals smuggle aspirations)
 - **Rule 5 (success signal concrete):** [intents/kernel-rss-revival](intents/kernel-rss-revival-2026-05-17/spec.md), [prds/prd-echocraft](prds/prd-echocraft-2026-05-17/prd.md) ("delighted gasp"), [prds/prd-craftcircle](prds/prd-craftcircle-2026-05-17/prd.md), [prds/prd-junior-pm-bad](prds/prd-junior-pm-bad-2026-05-17/prd.md), [prds/prd-vibes-fashion-app](prds/prd-vibes-fashion-app-2026-05-17/prd.md), [bmad-spec-kernel/kernel-violations-non-falsifiable](bmad-spec-kernel/kernel-violations-non-falsifiable-2026-05-17/spec.md), [bmad-spec-kernel/kernel-violations-mixed-concerns](bmad-spec-kernel/kernel-violations-mixed-concerns-2026-05-17/spec.md) (success is a laundry list)
 
-### BMad-bmb reroute candidates
+### BMad-toolsmith reroute candidates
 
-Some entries describe a "product" that, on inspection, is really a request for a BMad agent, skill, or workflow. A well-built bmad-spec or routing skill should flag these for the BMad Builder (`bmad-bmb`) instead of marching them down the PRD pipeline. These entries are the routing-decision test set.
+Some entries describe a "product" that, on inspection, is really a request for a BMad agent, skill, or workflow. A well-built routing or triage flow should flag these for `bmad-toolsmith` (Smithy) instead of marching them down the full product pipeline. These entries are the routing-decision test set.
 
 **Strong reroute (the described product *is* a BMad agent/skill/workflow):**
 
