@@ -1,12 +1,14 @@
 ---
 title: BMad Method Sample Data — Utility Matrix & Catalog
-purpose: Curated, purposeful v7 test inputs across greenfield prompts, large existing OSS repos, complete v7 initiative trees, and non-code creative/founder starters.
+purpose: Curated, purposeful v7 test inputs across greenfield prompts, large existing OSS repos, 64 demo ideas, zero-hardware mainframe modernization, complete v7 initiative trees, and non-code creative/founder starters.
 last_updated: 2026-12-19
 ---
 
 # BMad Method Sample Data — Utility Matrix & Catalog
 
 Every entry in this repository exists to test a specific BMad v7 skill, workflow handoff, or failure mode. Weak/hokey legacy fillers and obsolete v6 spec-kernel experiments were pruned so finding the right test fixture takes seconds.
+
+**Jump to:** [Skill Utility Matrix](#1-skill-to-sample-utility-matrix) · [`greenfield-prompts/` (31)](#greenfield-prompts-31-entries) · [`sample-initiatives/` (2)](#sample-initiatives--complete-v7-planning-trees-2) · [`existing-project-prompts/` (9)](#existing-project-prompts--curated-large-oss-codebases-9-targets-28-starters) · [`non-code-prompts/` (4)](#non-code-prompts--creative--founder-starters-4) · [`demo-ideas/` (64)](#demo-ideas--64-curated-single-video--series-demo-intents-across-8-categories) · [`mainframe-modernization/` (3)](#mainframe-modernization--zero-new-hardware-cobolcicsjcl-consulting--training-kit) · [`training/`](#training-1)
 
 ---
 
@@ -152,14 +154,14 @@ See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) f
 
 See [`demo-ideas/README.md`](demo-ideas/README.md) for the complete 64-idea categorized catalog:
 
-- `agentic-and-mcp/` (10) — Bedrock AgentCore, MCP proxies/elicitation, Pydantic AI graphs, adversarial red-teaming
-- `visual-photo-and-audio/` (10) — WebGPU film-stock lab, EXIF photo-walk map, 3D lighting sim, Euclidean groovebox, live-code synth, map posters, local B-roll scrubber
-- `games-and-playgrounds/` (10) — Cursed pawn shop, Balatro dice bureaucracy, multi-phone stitched arena, sonar stealth, subway sim, falling-sand brewery
-- `tabletop-rpg-and-dm-tools/` (6) — Open-system (SRD 5.1/5.2, ORC, Cairn, Ironsworn) solo RPG engine, live DM whisper copilot, living world graph, encounter director, hex-crawl prep, voice session scribe
-- `reverse-engineer-and-rebuild/` (8) — **Pharaoh / Caesar III** walker city-builder (referencing `Keriew/augustus`), SimTower, Winamp+Milkdrop, HyperCard, Aperture/Photo Mechanic, Oregon Trail/Pirates!, NetLogo, reactive spreadsheet notebook
-- `non-crud-micro-saas/` (8) — Voice/video/PDF boring-niche businesses (trades change-orders, probate estate inventory, lease CAM auditor, DOT video compliance, medical EOB appeals)
-- `dev-and-power-tools/` (7) — Git architectural timelapse, webhook chaos studio, SQL query-plan X-ray, DuckDB-WASM workbench, binary dissector, PR visual-diff storyboard, LLM context-cliff benchmarker
-- `spatial-and-data-toys/` (5) — Live world radio globe, Wikipedia/arXiv spatial canvas, live sky/sea radar, street history time-machine, multi-device spatial soundscape mixer
+- [`agentic-and-mcp/`](demo-ideas/agentic-and-mcp/) (10) — Bedrock AgentCore, MCP proxies/elicitation, Pydantic AI graphs, adversarial red-teaming
+- [`visual-photo-and-audio/`](demo-ideas/visual-photo-and-audio/) (10) — WebGPU film-stock lab, EXIF photo-walk map, 3D lighting sim, Euclidean groovebox, live-code synth, map posters, local B-roll scrubber
+- [`games-and-playgrounds/`](demo-ideas/games-and-playgrounds/) (10) — Cursed pawn shop, Balatro dice bureaucracy, multi-phone stitched arena, sonar stealth, subway sim, falling-sand brewery
+- [`tabletop-rpg-and-dm-tools/`](demo-ideas/tabletop-rpg-and-dm-tools/) (6) — Open-system (SRD 5.1/5.2, ORC, Cairn, Ironsworn) solo RPG engine, live DM whisper copilot, living world graph, encounter director, hex-crawl prep, voice session scribe
+- [`reverse-engineer-and-rebuild/`](demo-ideas/reverse-engineer-and-rebuild/) (8) — **Pharaoh / Caesar III** walker city-builder (referencing `Keriew/augustus`), SimTower, Winamp+Milkdrop, HyperCard, Aperture/Photo Mechanic, Oregon Trail/Pirates!, NetLogo, reactive spreadsheet notebook
+- [`non-crud-micro-saas/`](demo-ideas/non-crud-micro-saas/) (8) — Voice/video/PDF boring-niche businesses (trades change-orders, probate estate inventory, lease CAM auditor, DOT video compliance, medical EOB appeals)
+- [`dev-and-power-tools/`](demo-ideas/dev-and-power-tools/) (7) — Git architectural timelapse, webhook chaos studio, SQL query-plan X-ray, DuckDB-WASM workbench, binary dissector, PR visual-diff storyboard, LLM context-cliff benchmarker
+- [`spatial-and-data-toys/`](demo-ideas/spatial-and-data-toys/) (5) — Live world radio globe, Wikipedia/arXiv spatial canvas, live sky/sea radar, street history time-machine, multi-device spatial soundscape mixer
 
 ---
 
@@ -167,8 +169,8 @@ See [`demo-ideas/README.md`](demo-ideas/README.md) for the complete 64-idea cate
 
 See [`mainframe-modernization/README.md`](mainframe-modernization/README.md) for the 3-tier Apple Silicon macOS playbook (GnuCOBOL → CardDemo / CICS GenApp → Hercules/TK5):
 
-- **[gnucobol-sandbox/](mainframe-modernization/gnucobol-sandbox/README.md)** — Self-contained runnable `LOANBILL.cbl` + `sample-txns.dat` + [live golden-master modernization intent](mainframe-modernization/gnucobol-sandbox/intent-modernize-loanbill-live-demo.md)
-- **[carddemo/](mainframe-modernization/carddemo/README.md)** — `aws-samples/aws-mainframe-modernization-carddemo` (`59cc6c2fd7eb`) + 3 intents (copybook/JCL recon, interest-calc golden-master batch rewrite, strangler-fig CICS API)
+- **[gnucobol-sandbox/](mainframe-modernization/gnucobol-sandbox/README.md)** — Self-contained runnable [`LOANBILL.cbl`](mainframe-modernization/gnucobol-sandbox/LOANBILL.cbl) + [`sample-txns.dat`](mainframe-modernization/gnucobol-sandbox/sample-txns.dat) + [live golden-master modernization intent](mainframe-modernization/gnucobol-sandbox/intent-modernize-loanbill-live-demo.md)
+- **[carddemo/](mainframe-modernization/carddemo/README.md)** — `aws-samples/aws-mainframe-modernization-carddemo` (`59cc6c2fd7eb`) + 3 intents: [copybook/JCL lineage recon](mainframe-modernization/carddemo/intents/intent-recon-copybooks-and-batch-lineage.md), [interest-calc golden-master batch rewrite](mainframe-modernization/carddemo/intents/intent-modernize-interest-calc-batch-with-golden-master.md), [strangler-fig CICS transaction API](mainframe-modernization/carddemo/intents/intent-strangler-fig-cics-transaction-api.md)
 - **[cics-genapp/](mainframe-modernization/cics-genapp/README.md)** — `cicsdev/cics-genapp` (`f6f3f4b2580d`) + [insurance policy domain extraction intent](mainframe-modernization/cics-genapp/intents/intent-insurance-policy-domain-extraction.md)
 
 ---

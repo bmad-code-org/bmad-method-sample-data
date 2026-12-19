@@ -73,12 +73,14 @@ initiative-messy-partner-portal/
 1. Create or open a cleanroom sandbox with BMad v7 installed (`_bmad/` initialized):
 
 ```bash
+export SAMPLE_DATA=/path/to/bmad-method-sample-data
+
 mkdir -p ~/bmad-sandboxes/tree-test/_bmad-output
 cd ~/bmad-sandboxes/tree-test
 
 # Copy one (or both) sample initiatives into _bmad-output/
-cp -R /Users/bmad/bmad-code/oss/bmad-os-sample-data/sample-initiatives/initiative-clean-field-ops ./_bmad-output/
-cp -R /Users/bmad/bmad-code/oss/bmad-os-sample-data/sample-initiatives/initiative-messy-partner-portal ./_bmad-output/
+cp -R "$SAMPLE_DATA/sample-initiatives/initiative-clean-field-ops" ./_bmad-output/
+cp -R "$SAMPLE_DATA/sample-initiatives/initiative-messy-partner-portal" ./_bmad-output/
 ```
 
 2. Point BMad at whichever initiative you want active in `_bmad/custom/config.user.toml` (optional when only one container exists under `_bmad-output/`):

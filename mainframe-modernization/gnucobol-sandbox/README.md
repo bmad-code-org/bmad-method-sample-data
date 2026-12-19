@@ -51,8 +51,10 @@ Even at ~260 lines of clean fixed-format COBOL-85, `LOANBILL.cbl` packs the real
 Copy this folder into a clean sandbox directory (outside `bmad-code/oss/`), install BMad, capture the golden master with `cobc -x -Wall LOANBILL.cbl && ./LOANBILL`, and drop in [`intent-modernize-loanbill-live-demo.md`](intent-modernize-loanbill-live-demo.md):
 
 ```bash
+export SAMPLE_DATA=/path/to/bmad-method-sample-data
+
 mkdir -p ~/bmad-sandboxes/loanbill-demo
-cp /Users/bmad/bmad-code/oss/bmad-os-sample-data/mainframe-modernization/gnucobol-sandbox/* \
+cp "$SAMPLE_DATA/mainframe-modernization/gnucobol-sandbox/"* \
    ~/bmad-sandboxes/loanbill-demo/
 cd ~/bmad-sandboxes/loanbill-demo
 git init -q -b main
