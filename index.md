@@ -1,7 +1,7 @@
 ---
 title: BMad Method Sample Data
 purpose: Curated greenfield starters and brownfield large-codebase targets for testing BMad Method v7 skills and rehearsing workshops.
-total_entries: 148
+total_entries: 142
 last_updated: 2026-12-19
 ---
 
@@ -20,7 +20,7 @@ Folders are ordered roughly upstream to downstream along the BMad funnel.
 
 | Folder | What lives here | Count |
 |---|---|---|
-| [`existing-project-prompts/`](existing-project-prompts/) | Curated large OSS targets (`README.md` clone/worktree instructions + target-specific `intents/`, `defects/`, `plans/`) | 11 targets (34 starters) |
+| [`existing-project-prompts/`](existing-project-prompts/) | Curated large OSS targets (`README.md` clone/worktree instructions + target-specific `intents/`, `defects/`, `plans/`) | 9 targets (28 starters) |
 | [`non-code-prompts/`](non-code-prompts/) | Starters for `core`, `creative` (Clio), and `founder` (Nadia) in non-coding repos (`creative/`, `founder/`) | 4 |
 | [`greenfield-prompts/intents/`](greenfield-prompts/intents/) | Minimum-density greenfield inputs: one-liner intents, tweets, SMS-style threads, bullet-list-only requirements, README stubs | 7 |
 | [`greenfield-prompts/braindumps/`](greenfield-prompts/braindumps/) | Founder-energy raw inputs: rants, urgency memos, stealth blog posts, shower-thought streams, multi-day chat dumps, customer-coffee post-mortems | 9 |
@@ -73,7 +73,7 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 
 ## Catalog — existing-project targets
 
-### `existing-project-prompts/` — curated large OSS codebases (11 targets, 34 starters)
+### `existing-project-prompts/` — curated large OSS codebases (9 targets, 28 starters)
 
 | Target | Upstream Repo | Pinned SHA | Starters |
 |---|---|---|---|
@@ -81,9 +81,7 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 | [fineract](existing-project-prompts/fineract/README.md) | `apache/fineract` | `a3c0bc61b3` | [loan COB recon](existing-project-prompts/fineract/intents/intent-recon-loan-cob-pipeline.md), [grace-period audit event](existing-project-prompts/fineract/intents/intent-grace-period-audit-event.md), [progressive loan rounding defect](existing-project-prompts/fineract/defects/defect-progressive-loan-reschedule-rounding.md) |
 | [lightcraft](existing-project-prompts/lightcraft/README.md) | `storytold/lightcraft` | `3650f464a191` | [edit panel indicators & mask subtract](existing-project-prompts/lightcraft/intents/intent-edit-panel-changed-indicators-and-mask-subtract.md), [lens profiles & memory epics](existing-project-prompts/lightcraft/intents/intent-lens-profiles-and-memory-epics.md), [auto-sync crop aspect lock defect](existing-project-prompts/lightcraft/defects/defect-auto-sync-crop-aspect-lock.md) |
 | [darktable](existing-project-prompts/darktable/README.md) | `darktable-org/darktable` | `40ec7be30184` | [individual snapshot delete & Lua events](existing-project-prompts/darktable/intents/intent-individual-snapshot-deletion.md), [final-scale & GTK4 epics](existing-project-prompts/darktable/intents/intent-post-downscale-finalsharpen-epic.md), [active modules & Lua import race](existing-project-prompts/darktable/defects/defect-active-modules-and-lua-import-race.md) |
-| [openhands](existing-project-prompts/openhands/README.md) | `OpenHands/OpenHands` | `ef8cc0d4707a` | [factory time-series metric cards](existing-project-prompts/openhands/intents/intent-factory-time-series-metric-cards.md), [canvas extensions & resources epic](existing-project-prompts/openhands/intents/intent-canvas-extensions-epic.md), [automation launch missing fields defect](existing-project-prompts/openhands/defects/defect-automation-launch-missing-required-fields.md) |
-| [openhands-sdk](existing-project-prompts/openhands-sdk/README.md) | `OpenHands/software-agent-sdk` | `e677905b39d1` | [extensible goal loop & MCP pinning](existing-project-prompts/openhands-sdk/intents/intent-extensible-goal-loop-and-mcp-pinning.md), [streaming wire/durable & MCP 2.x epic](existing-project-prompts/openhands-sdk/intents/intent-streaming-event-record-and-acp-parity-epic.md), [trajectory export truncation defect](existing-project-prompts/openhands-sdk/defects/defect-trajectory-export-truncation-and-streaming-errors.md) |
-| [opencode](existing-project-prompts/opencode/README.md) | `anomalyco/opencode` | `509e814fbf9e` | [`opencode run --parent` & image budget](existing-project-prompts/opencode/intents/intent-cli-run-parent-session.md), [sandboxing & permissions epic](existing-project-prompts/opencode/intents/intent-execution-sandboxing-and-permissions-epic.md), [PATCH project canonical path defect](existing-project-prompts/opencode/defects/defect-patch-project-unvalidated-canonical-path.md) |
+| [pydantic-ai](existing-project-prompts/pydantic-ai/README.md) | `pydantic/pydantic-ai` | `a3710ebc14c5` | [capability tool-return metadata & egress](existing-project-prompts/pydantic-ai/intents/intent-capability-tool-return-metadata-and-egress.md), [STT/TTS roadmap & untrusted tool validation epic](existing-project-prompts/pydantic-ai/intents/intent-stt-tts-roadmap-and-untrusted-tool-validation-epic.md), [macOS shell kill hang & media-type defects](existing-project-prompts/pydantic-ai/defects/defect-macos-persistent-shell-kill-hang-and-media-type.md) |
 | [thrive](existing-project-prompts/thrive/README.md) | `Revolutionary-Games/Thrive` | `66e906ceca2b` | [cnidocyst harpoon & colony AI](existing-project-prompts/thrive/intents/intent-cnidocyst-harpoon-and-colony-ai.md), [3D macroscopic ecosystem epic](existing-project-prompts/thrive/intents/intent-macroscopic-3d-ecosystem-epic.md), [auto-evo toxin & capacity defects](existing-project-prompts/thrive/defects/defect-auto-evo-toxin-predation-and-colony-capacity.md) |
 | [tanks-of-freedom-ii](existing-project-prompts/tanks-of-freedom-ii/README.md) | `P1X-in/tanks-of-freedom-ii` | `5d3329c2faa0` | [seeded deterministic RNG](existing-project-prompts/tanks-of-freedom-ii/intents/intent-seeded-deterministic-rng.md), [headless sim/replay & tactical AI epic](existing-project-prompts/tanks-of-freedom-ii/intents/intent-headless-sim-replay-and-ai-overhaul-epic.md), [cyclic tile leak & undo RPC defects](existing-project-prompts/tanks-of-freedom-ii/defects/defect-cyclic-tile-leak-and-multiplayer-undo-rpc.md) |
 | [openttd](existing-project-prompts/openttd/README.md) | `OpenTTD/OpenTTD` | `f541b67a9d81` | [compact finances & macOS data dir](existing-project-prompts/openttd/intents/intent-compact-finances-and-macos-data-dir.md), [inter-company permissions epic](existing-project-prompts/openttd/intents/intent-inter-company-permissions-epic.md), [timetable heuristic & refit defects](existing-project-prompts/openttd/defects/defect-timetable-heuristic-and-articulated-refit.md) |

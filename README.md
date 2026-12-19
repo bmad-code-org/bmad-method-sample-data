@@ -22,14 +22,12 @@ bmad-os-sample-data/
 │   ├── briefs/                  #   Product briefs (including brief -> PRD pairs)
 │   ├── prds/                    #   Formal PRDs, PRFAQs, RFCs, JTBD specs, bad-PRD tests
 │   └── brainstorming-samples/   #   Completed bmad-brainstorming sessions (intent + HTML)
-├── existing-project-prompts/    # 11 curated large OSS brownfield targets (by domain)
+├── existing-project-prompts/    # 9 curated large OSS brownfield targets (by domain)
 │   ├── actual-budget/           #   TS/React/SQLite full-stack monorepo (~409k LOC)
 │   ├── fineract/                #   Java/Spring Boot enterprise banking backend (1M+ LOC)
 │   ├── lightcraft/              #   Rust/Metal native Lightroom alternative
 │   ├── darktable/               #   Classic massive C photography / RAW developer
-│   ├── openhands/               #   TS/React 19 Agent Canvas (AI agent workspace)
-│   ├── openhands-sdk/           #   Python (90%) AI agent SDK, tools & Agent Server
-│   ├── opencode/                #   Rust + TS/Bun AI coding agent (CLI/TUI/Rune desktop)
+│   ├── pydantic-ai/             #   Python (99%) typed AI agent framework (~81 MB)
 │   ├── thrive/                  #   Godot 4.8 C# evolutionary simulation (bmad-gds + sim)
 │   ├── tanks-of-freedom-ii/     #   Godot 4.7 pure GDScript tactical game (bmad-gds)
 │   ├── openttd/                 #   Classic massive C++20 transport/economy sim
@@ -86,7 +84,7 @@ npx --yes skills add /path/to/bmad-bmm-worktree -s bmad bmod-method -a claude-co
 
 ### Existing-project & non-code quick-picks
 
-- **Existing-project targets (11):** See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) across **Full-Stack/Enterprise**, **Photography/RAW**, **Agentic AI (TS + Python + Rust)**, **Godot 4 (`bmad-gds`)**, and **Simulation** — each with single-story features, repro-first bugs, and ambitious long-horizon roadmap challenge epics.
+- **Existing-project targets (9):** See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) across **Full-Stack/Enterprise**, **Photography/RAW**, **Python Agentic AI**, **Godot 4 (`bmad-gds`)**, and **Simulation** — each with single-story features, repro-first bugs, and ambitious long-horizon roadmap challenge epics.
 - **Non-code prompts (`core`, `creative`, `founder`):** See [`non-code-prompts/README.md`](non-code-prompts/README.md) for Clio (Creative Director) and Nadia (Founder Advisor) starters tailored to non-coding repos like vaults and studios.
 
 ---

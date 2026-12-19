@@ -11,7 +11,7 @@ Upstream repositories are **never vendored here**. Each folder holds:
 
 ---
 
-## Curated targets (11)
+## Curated targets (9)
 
 ### Full-Stack & Enterprise
 
@@ -27,13 +27,11 @@ Upstream repositories are **never vendored here**. Each folder holds:
 | [`lightcraft/`](lightcraft/) | `storytold/lightcraft` | `3650f464a191` | Pure Rust + `wgpu`/Metal (29 crates, ~17k stars) | Native macOS Lightroom alternative with CLI, MCP server, strict layering, and `--memory` mode |
 | [`darktable/`](darktable/) | `darktable-org/darktable` | `40ec7be30184` | Classic C (87%) + Lua + GTK3 (~13.7k stars) | Massive legacy C Lightroom Classic equivalent with `darktable-cli` & cmocka tests |
 
-### Agentic AI Coding Tools
+### Python Agentic AI Framework
 
 | Target | Upstream Repo | Pinned SHA | Stack & Scale | Highlights |
 | --- | --- | --- | --- | --- |
-| [`openhands/`](openhands/) | `OpenHands/OpenHands` | `ef8cc0d4707a` | TS / React 19 / Vite 8 / Electron (~96k stars) | Agent Canvas workspace; zero-Docker MSW `dev:mock` mode + Vitest + Playwright |
-| [`openhands-sdk/`](openhands-sdk/) | `OpenHands/software-agent-sdk` | `e677905b39d1` | **Python (90%)** + TS client (`uv` / `pytest`) | Large Python agent SDK, tools, workspace runtimes & Agent Server |
-| [`opencode/`](opencode/) | `anomalyco/opencode` | `509e814fbf9e` | Rust (43%) + TS/Bun/Effect v4 (33%) (~234k stars) | CLI/TUI + Rune WebGPU desktop + living `specs/v2/` architecture contracts |
+| [`pydantic-ai/`](pydantic-ai/) | `pydantic/pydantic-ai` | `a3710ebc14c5` | **Python (99%, ~81 MB)**, `uv` / `pytest` / `pyright` (~21.8k stars) | Strictly typed multi-provider agent framework (`pydantic_ai_slim`, `pydantic_graph`, `pydantic_evals`), neutral MIT library |
 
 ### Godot 4 Games (for `bmad-gds`)
 
