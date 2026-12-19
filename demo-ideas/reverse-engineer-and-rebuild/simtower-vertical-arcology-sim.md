@@ -1,0 +1,9 @@
+# Skyscraper Pulse: Clean-Room Vertical Arcology Sim (SimTower Reborn)
+
+*Format: Series · Demo hook: Watching the 8:55 AM rush-hour commuter wave flood the ground lobby while a live bottleneck heatmap flashes crimson on Elevator Shaft 2 and office tenants start turning red*
+
+*SimTower* and *Yoot Tower* had one of the purest, most deceptive hooks in simulation history: it looks like an adorable dollhouse cross-section of offices, condos, fast-food joints, and hotel suites, right until you realize it is secretly a ruthless real-time elevator scheduling puzzle. This clean-room rebuild (all original code and crisp vector/pixel cross-section art) reverse-engineers that classic vertical heartbeat—rush-hour traffic surges, express sky-lobbies, noise and rent zoning conflicts, star-rating milestones, and subterranean transit stations—and brings it screaming into the modern era.
+
+What makes this impossible to look away from on camera is the ant-farm readability. Zoomed out, you watch hundreds of tiny commuters pour out of a subway platform, queue impatiently at elevator doors, grab lunch in the mezzanine food court, and race home at 5:00 PM; zoom in, and modern diagnostic overlays reveal elevator wait-time heatmaps, floor-by-floor noise bleed from noisy arcades sitting under luxury condos, and real-time throughput graphs as you tweak express-car skip floors on the fly.
+
+Modernizing the formula adds delicious new systems without muddying the classic charm: rooftop solar arrays, battery load balancing, skybridges linking twin towers, and smart destination-dispatch elevator algorithms you can actually tune or script. Underneath, it is a textbook showcase for discrete-event passenger queuing, multi-elevator dispatch heuristics, and silky 60fps spatial culling across thousands of tiny simulated tenants.

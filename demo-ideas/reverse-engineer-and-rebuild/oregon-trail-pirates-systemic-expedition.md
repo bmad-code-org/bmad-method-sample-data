@@ -1,0 +1,9 @@
+# Tradewinds & Hardship: Systemic Expedition Sim (Oregon Trail + Pirates! Reborn)
+
+*Format: Series · Demo hook: Gambling on an unmapped coastal shortcut during monsoon season, watching crew morale and food rations tick down across an illustrated parchment map, and reading an emergent captain's log of the mutiny that almost happened*
+
+*The Oregon Trail* nailed desperate resource tension ("ford the river or caulk the wagon?"), while *Sid Meier's Pirates!* nailed open-ended systemic sandbox adventure—shifting winds, dynamic port economies, rival factions, and crew morale that turns sour the second your hold runs empty. This clean-room rebuild fuses both classics into a crisp, modern systemic expedition game built on original illustrated art and zero copyrighted IP: outfit a frontier caravan or coastal brigantine, manage supplies, weather fronts, crew quirks, and port reputations, and carve your own messy survival story across a living map.
+
+On camera, this shines as a storytelling machine with real tactical bite. Every travel tick advances a gorgeous illustrated map where weather systems physically roll across mountain passes and sea lanes, trade prices fluctuate based on real regional shortages, and biting push-your-luck dilemmas pop up with clear odds and lasting scars. Paired with a clean emergent diary generator that logs your actual systemic events into terse, evocative expedition entries, every single playthrough produces hilarious disaster stories viewers love to watch unfold.
+
+Under the hood, it is a dream architecture for deterministic systemic design. A seeded world generator builds interconnected trade routes, seasonal weather fields, and faction relationships; a clean state-driven event deck weights encounters by your current supply state, injuries, and reputation; and full seed determinism means two players—or a streamer and their chat—can run the exact same brutal voyage and compare who actually makes it to port alive.

@@ -1,0 +1,9 @@
+# Goblin Tax Audit: Rule-Breaking Dice Roguelike
+
+*Format: Single video · Demo hook: Stamping a tax loophole onto the ledger and watching a modest roll of threes chain-react into a 40,000-point audit payout*
+
+You are a manic goblin tax auditor working a cramped mahogany desk, and every fiscal quarter the Guild demands an increasingly absurd quota of taxable income. You roll a tray of clunky wooden, brass, and bone dice to file "deductions" across classic Yahtzee-style categories, except the entire point is to break the rules of arithmetic. Between rounds, you visit the Ministry Supply Cart to buy rubber "Loophole Stamps"—relics that bend the math in outrageous ways, like turning every odd die into a multiplier for the die to its left, re-rolling any 1 into an explosive chain trigger, or letting you "write off" a busted hand to permanently upgrade your stamp ink.
+
+This is pure Balatro energy translated into tactile tabletop dice, and it practically directs its own demo video. Viewers immediately grasp dice and scoring categories, so the magic moment is watching the scoring pipeline fire sequentially—dice hopping, rubber stamps slamming down with ink splatters, pitch-escalating chimes, and numbers spiraling past the quota bar while screen shake ramps up. Watching an audience go from "okay, neat dice game" to "wait, how did three twos just score twelve grand?!" is unbeatable on video.
+
+From an architecture standpoint, the heart of the project is a clean, deterministic modifier pipeline. Instead of spaghetti `if` checks scattered across scoring code, every Loophole Stamp registers structured hooks into roll, reroll, face-evaluation, and payout phases with strict ordering rules. That makes it dead simple to add wild new stamps, run automated balance simulations against the quota curve, and prove that weird card-and-dice combos resolve predictably without infinite loops.

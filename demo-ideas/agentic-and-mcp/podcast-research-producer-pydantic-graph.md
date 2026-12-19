@@ -1,0 +1,9 @@
+# Podcast Research Producer with Pydantic Graph
+
+*Format: Single video · Demo hook: Watch a typed state-machine graph bounce a guest dossier back from a ruthless Contrarian Fact-Checker until every talking point carries a clickable timestamp receipt.*
+
+Preparing for a great long-form podcast interview usually means drowning in ten old appearances, blog posts, and half-remembered Twitter threads—and generic AI summaries flatten everything into bland softball questions. I want to build a structured research producer using `pydantic_graph` where three strongly typed agent nodes collaborate in an explicit state machine: an Archivist who pulls quotes and claims from transcripts/articles, a Contrarian Fact-Checker who cross-examines every claim and looks for contradictions or hype, and an Interview Strategist who turns verified tensions into sharp follow-up questions.
+
+The killer visual for a demo is watching the graph's live node-transition log alongside the emerging guest dossier. When the Fact-Checker catches an unverified statistic or a contradiction between what the guest said in 2023 and 2026, it doesn't just shrug—the typed graph routes execution backward to the Archivist for primary-source verification, and anything that still lacks a primary receipt gets stamped with a bright `UNVERIFIED` warning badge in the final clickable-timestamp dossier.
+
+What makes this worth building properly with BMad is the strict contract between nodes: enforcing Pydantic schemas so the Interview Strategist physically cannot render a claim without a source URL and timecode (or an explicit unverified flag), bounding cyclic fact-check loops with a max-depth exit so the graph never spins forever on obscure claims, normalizing messy timestamp formats across YouTube transcripts and audio RSS notes, and tuning the Contrarian node to be sharp and fair without turning into a hostile gotcha machine.

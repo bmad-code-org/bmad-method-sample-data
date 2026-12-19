@@ -1,0 +1,9 @@
+# Incident War Room on Bedrock AgentCore
+
+*Format: Series · Demo hook: Four live agents racing an active production outage while a Policy guardrail physically slams the brakes on a destructive database command until you click Approve.*
+
+I want to build a live incident-response war room powered by Amazon Bedrock AgentCore where a simulated production outage kicks off a coordinated multi-agent squad: a Supervisor triaging the blast radius, a Database agent inspecting slow queries and lock tables, a Network agent checking ingress/DNS anomalies, and a Comms agent drafting internal and customer updates. On screen, the user watches a real-time trace timeline where every tool call, hypothesis, and inter-agent handoff lights up as the squad narrows down the root cause.
+
+What makes this way more compelling than a toy chat demo is putting AgentCore Policy in the actual execution path instead of relying on polite prompt instructions. When the Database agent decides the fastest mitigation is to kill long-running sessions, drop a misbehaving index, or fail over a primary node, a natural-language Policy rule physically intercepts the tool call at the gateway, freezes the agent mid-flight, and pops a high-visibility approval card into the war room UI with the exact blast-radius diff so a human operator has to approve or reject it.
+
+The tricky engineering problems make this a great multi-episode BMad build: correlated alert storms that try to bait agents into chasing symptoms, stale remediation plans when metrics recover while an approval is still pending, and keeping the Comms agent from publishing speculative root causes before the Supervisor confirms the fix. I also want a one-click "Inject Outage Scenario" switcher (lock contention, bad deploy rollback, DNS flap) so the whole war room can be replayed cleanly on camera without relying on flaky external cloud incidents.

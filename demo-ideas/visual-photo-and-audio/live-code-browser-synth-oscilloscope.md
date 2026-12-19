@@ -1,0 +1,9 @@
+# Live-Code Browser Synth & Oscilloscope
+
+*Format: Series · Demo hook: Edit a tiny declarative music script on the left, hit Ctrl+Enter on the beat, and watch a glowing green phosphor oscilloscope and FFT spectrum morph live on the right as you twist macro knobs.*
+
+Live-coding music tools like TidalCycles and Strudel are awesome, but pairing declarative pattern code with a gorgeous analog-inspired hardware visual deck right in the browser makes live coding immediately click even for viewers who don't read music theory. I want to build a split-screen browser live-coding synth studio: a minimal code editor on the left for defining oscillators, filters, envelopes, and rhythmic patterns, paired with a WebAudio/WASM synthesis engine, real-time glowing phosphor oscilloscope, FFT spectrum analyzer, and assignable tactile macro knobs on the right.
+
+The magic moment is live performance ergonomics: you tweak a filter cutoff expression, swap a bassline pattern, or turn a physical-feeling UI macro knob (which stays bound to variables in your code), hit execute, and the new audio graph crossfades in cleanly on the next musical bar without a single audio dropout. Watching square waves fold into lush detuned saws on a crisp, locked oscilloscope trace makes every code edit feel visceral.
+
+There are real audio-engineering hurdles worth tackling with BMad: keeping synthesis inside an AudioWorklet (or WASM DSP node) so JavaScript garbage collection never causes audible crackles, putting a hard brickwall safety limiter and instant rollback in front of eval'd patches so a typo or divide-by-zero never blows out the viewer's headphones, implementing proper zero-crossing trigger stabilization on the oscilloscope so waveforms lock rock-steady instead of smearing horizontally, and keeping code-to-knob state cleanly synced without overwriting live edits.

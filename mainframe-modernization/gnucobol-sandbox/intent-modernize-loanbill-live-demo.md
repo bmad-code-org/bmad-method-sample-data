@@ -1,0 +1,8 @@
+# Intent: Live Demo — Modernize `LOANBILL.cbl` with Penny-Exact Golden-Master Parity
+
+We are running a live modernization demo on the legacy fixed-format COBOL batch job `LOANBILL.cbl` and its fixed-width sample dataset `sample-txns.dat`.
+
+1. **Lock the golden master first:** Compile and run `LOANBILL.cbl` locally with GnuCOBOL (`cobc -x -Wall LOANBILL.cbl && ./LOANBILL`) and capture `billing-report.txt` and `error-txns.dat` as immutable golden-master reference outputs.
+2. **Reverse-engineer the legacy business rules:** Extract a crisp, human-readable specification from `LOANBILL.cbl` covering the 60-byte `REDEFINES` record formats (`C`, `P`, `R`), validation & error-routing codes (`ERR1`/`ERR2`/`ERR3`), `COMP-3` / `ROUNDED` interest and fee math (explicitly noting the rounding mode), tiered late-fee thresholds/caps, delinquency surcharge order, reversal rules, and account control-break formatting.
+3. **Design & build a clean modern replacement:** Implement a clean, idiomatic replacement in **Python** (or TypeScript / Java — pick one and keep dependencies minimal) with strict fixed-point decimal arithmetic (never binary floats) and explicit discriminated record parsing.
+4. **Prove byte-for-byte & penny-exact parity:** Build an automated verification suite that runs both the compiled GnuCOBOL binary and the modernized implementation against `sample-txns.dat` **plus** additional adversarial edge-case fixtures (half-cent rounding boundaries, empty input, unknown record types, invalid tiers, single-record accounts, and `> 30` day caps) and asserts zero diff on both `billing-report.txt` and `error-txns.dat`.

@@ -1,0 +1,9 @@
+# Document Embedding Universe Atlas
+
+*Format: Series · Demo hook: Fly through a WizMap-style zoomable 2D galaxy of 500 markdown notes and transcripts where neighborhoods label themselves, semantic search drops glowing pins, and "bridge arcs" link unexpected ideas across distant clusters.*
+
+Most personal knowledge bases—Obsidian vaults, research notes, podcast transcripts—turn into flat folders or messy hairball link graphs that tell you almost nothing about how your thinking actually clusters. I want to build a local WizMap-inspired 2D embedding atlas that ingests ~500 markdown notes or transcripts, embeds and projects them into an interactive WebGL/Canvas starfield, and automatically labels semantic neighborhoods as you zoom from broad continents down to niche sub-topics.
+
+On camera, flying smoothly across the galaxy feels genuinely magical: typing a fuzzy concept drops glowing semantic search pins across multiple regions, clicking any star opens the full markdown note in a slide-over reader, and clicking "Find Bridge Ideas" draws luminous arcs connecting distant clusters through the specific notes that quietly sit at their conceptual intersection—surfacing non-obvious connections you forgot you wrote six months ago.
+
+The gnarly engineering challenges make this a rich BMad series: keeping UMAP/t-SNE layouts deterministic and incremental so adding ten new notes doesn't randomly rotate and scramble the entire universe you just memorized, building multi-scale level-of-detail (LOD) cluster labels with collision avoidance so zooming in and out never turns into overlapping text soup, defining a meaningful "bridge idea" metric (high similarity to two distinct clusters rather than generic hub notes full of stop words), and keeping 60fps pan/zoom responsive on thousands of points alongside instant full-text previews.

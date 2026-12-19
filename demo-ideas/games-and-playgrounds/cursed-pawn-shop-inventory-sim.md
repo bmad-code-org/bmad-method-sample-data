@@ -1,0 +1,9 @@
+# Cursed Pawn Shop: Appraisal & Shelf Tetris
+
+*Format: Single video · Demo hook: Sweeping a UV flashlight over a dusty heirloom to catch a glowing forgery rune, then snapping odd-shaped artifacts into a glowing display grid*
+
+You run a dimly lit occult pawn shop where eccentric regulars drop mysterious relics onto your velvet counter and try to talk you into paying top coin. Before you make an offer, you grab physical appraisal tools—a brass jeweler's loupe to spot hairline solder seams, a UV lamp that exposes forged maker's marks or creeping curse residue, and a balance scale that occasionally tips the wrong way when an item is haunted. Haggling is punchy and tense: push too hard and the customer walks out with a genuine treasure; overpay for a cursed fake and your shop starts hemorrhaging reputation and sanity.
+
+Every item you buy has to fit onto your wooden display shelves in a tight polyomino inventory puzzle, and placement actually matters. Grouping silver relics next to garlic charms suppresses minor curses, placing loud clockwork curios next to fragile glass causes cracks overnight, and matching sets triggers lucrative collector bonuses when wealthy buyers browse in the morning. On camera, the loop pops immediately—tactile tool shaders over illustrated objects, snappy negotiation reactions, and that unmistakable dopamine hit when a weird L-shaped censer clicks into the last open slot and lights up three synergy lines.
+
+Under the hood, this is a dream showcase for data-driven game design with BMad Method and `bmad-gds`. You have a clean procedural artifact generator combining authentic traits, tells, and curse modifiers, a spatial grid solver that evaluates adjacency rules in real time, and a lightweight economy curve that escalates from harmless flea-market knockoffs to volatile museum-grade relics without ever bogging down in bloated menus.

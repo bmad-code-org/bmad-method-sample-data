@@ -24,7 +24,9 @@ Every entry in this repository exists to test a specific BMad v7 skill, workflow
 | **`bmad-agent-ux-designer`** (Sally) | [`prd-civic-curbcut`](greenfield-prompts/prds/prd-civic-curbcut-2026-05-17/prd.md), [`intent-local-photo-culling-grid`](greenfield-prompts/intents/intent-local-photo-culling-grid-2026-12-19/intent.md), [`spec-greenfield-field-inspection-app`](greenfield-prompts/specs/spec-greenfield-field-inspection-app-2026-12-19/spec.md), [`prd-spanish-mercado`](greenfield-prompts/prds/prd-spanish-mercado-2026-05-17/prd.md) | Accessibility-first, offline-first, keyboard-heavy, and non-English localized UX design |
 | **`bmad-agent-po`** (Sofia) | [`spec-greenfield-field-inspection-app`](greenfield-prompts/specs/spec-greenfield-field-inspection-app-2026-12-19/spec.md), [`rfc-oss-bigissue`](greenfield-prompts/prds/rfc-oss-bigissue-2026-05-17/rfc.md), [`sample-initiatives/initiative-clean-field-ops`](sample-initiatives/initiative-clean-field-ops/initiative-clean-field-ops.md), [`sample-initiatives/initiative-messy-partner-portal`](sample-initiatives/initiative-messy-partner-portal/initiative-messy-partner-portal.md) | Greenfield slicing into EARS/STE100 stories, refining unrefined leaf stories (`2.2`), validating/replanning drifted trees |
 | **`bmad-agent-dev`** (Amelia: `SPEC`, `BUILD`, `DEBUG`, `ORCHESTRATE`) | [`intent-cli-env-diff-guard`](greenfield-prompts/intents/intent-cli-env-diff-guard-2026-12-19/intent.md), [`intent-brownfield-webhook-idempotency`](greenfield-prompts/intents/intent-brownfield-webhook-idempotency-2026-12-19/intent.md), [`prd-oss-library-rateguard`](greenfield-prompts/prds/prd-oss-library-rateguard-2026-05-17/prd.md), [`initiative-clean-field-ops`](sample-initiatives/initiative-clean-field-ops/initiative-clean-field-ops.md), plus all 9 [`existing-project-prompts/`](existing-project-prompts/README.md) | Direct raw-intent handling, clean TDD builds, mid-epic pickup (`status: ready-for-dev`), repro-first `DEBUG`, and large-repo `ORCHESTRATE` |
-| **`bmad-gds`** (Game Dev Studio) | [`existing-project-prompts/thrive`](existing-project-prompts/thrive/README.md) (Godot 4.8 C#), [`existing-project-prompts/tanks-of-freedom-ii`](existing-project-prompts/tanks-of-freedom-ii/README.md) (Godot 4.7 GDScript) | Real Godot 4 gameplay/ECS features, AI overhauls, deterministic simulation, and multi-story game epics |
+| **`bmad-gds`** (Game Dev Studio) | [`existing-project-prompts/thrive`](existing-project-prompts/thrive/README.md) (Godot 4.8 C#), [`existing-project-prompts/tanks-of-freedom-ii`](existing-project-prompts/tanks-of-freedom-ii/README.md) (Godot 4.7 GDScript), [`demo-ideas/games-and-playgrounds/`](demo-ideas/README.md), [`demo-ideas/tabletop-rpg-and-dm-tools/`](demo-ideas/README.md), [`demo-ideas/reverse-engineer-and-rebuild/`](demo-ideas/README.md) | Real Godot 4 gameplay/ECS features, open-system TTRPG engines, classic walker city-builder rebuilds (Pharaoh/Caesar III), and multi-story game epics |
+| **Mainframe Modernization (COBOL / CICS / JCL)** | [`mainframe-modernization/README.md`](mainframe-modernization/README.md), [`gnucobol-sandbox/`](mainframe-modernization/gnucobol-sandbox/README.md), [`carddemo/`](mainframe-modernization/carddemo/README.md), [`cics-genapp/`](mainframe-modernization/cics-genapp/README.md) | Copybook/batch recon, `REDEFINES` & `COMP-3` decimal traps, golden-master parity testing, and strangler-fig modernization on macOS with zero mainframe hardware |
+| **YouTube / Live Demo Builds** | [`demo-ideas/README.md`](demo-ideas/README.md) (64 non-CRUD intents across 8 categories) | High-visual-impact single-video and multi-episode BMad Method builds (AgentCore/MCP, WebGPU/audio, games, TTRPG, reverse-engineering, micro-SaaS, dev tools) |
 | **`bmad-shard-pro`** | [`prd-hivelink`](greenfield-prompts/prds/prd-hivelink-2026-05-17/prd.md) (890 lines, 28 sections) | Lossless sharding of a maximalist enterprise specification |
 | **`bmad-toolsmith`** (Smithy reroute) | [`braindump-standup-killer`](greenfield-prompts/braindumps/braindump-standup-killer-2026-05-17/braindump.md), [`prfaq-internal-runbook-builder`](greenfield-prompts/prds/prfaq-internal-runbook-builder-2026-05-17/prfaq.md), [`brainstorm-new-vertical-modules`](greenfield-prompts/brainstorming-samples/brainstorm-new-vertical-modules-2026-05-31/) | Recognizing "this is a BMad skill/workflow, not a SaaS app" and routing cleanly to Toolsmith |
 | **`creative`** (Clio) & **`founder`** (Nadia) | [`non-code-prompts/creative/`](non-code-prompts/README.md) & [`non-code-prompts/founder/`](non-code-prompts/README.md) | Non-coding vault/studio workflows: Voice Bibles, video series positioning, pricing/runway decisions, investor updates |
@@ -143,6 +145,31 @@ See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) f
 | [braindump-newsletter-and-brand-voice](non-code-prompts/creative/braindump-newsletter-and-brand-voice.md) | `creative` (Clio) | Distilling raw creator rant into a 1-page Voice Bible & cadence |
 | [memo-seed-pricing-and-runway-decision](non-code-prompts/founder/memo-seed-pricing-and-runway-decision.md) | `founder` (Nadia) | Self-serve vs. enterprise pilot pull, pricing & runway guardrails |
 | [brief-board-update-and-q3-bets](non-code-prompts/founder/brief-board-update-and-q3-bets.md) | `founder` (Nadia) / `bmad-party-mode` | Candid investor update & force-ranking Q3 strategic bets |
+
+---
+
+### `demo-ideas/` — 64 curated single-video & series demo intents across 8 categories
+
+See [`demo-ideas/README.md`](demo-ideas/README.md) for the complete 64-idea categorized catalog:
+
+- `agentic-and-mcp/` (10) — Bedrock AgentCore, MCP proxies/elicitation, Pydantic AI graphs, adversarial red-teaming
+- `visual-photo-and-audio/` (10) — WebGPU film-stock lab, EXIF photo-walk map, 3D lighting sim, Euclidean groovebox, live-code synth, map posters, local B-roll scrubber
+- `games-and-playgrounds/` (10) — Cursed pawn shop, Balatro dice bureaucracy, multi-phone stitched arena, sonar stealth, subway sim, falling-sand brewery
+- `tabletop-rpg-and-dm-tools/` (6) — Open-system (SRD 5.1/5.2, ORC, Cairn, Ironsworn) solo RPG engine, live DM whisper copilot, living world graph, encounter director, hex-crawl prep, voice session scribe
+- `reverse-engineer-and-rebuild/` (8) — **Pharaoh / Caesar III** walker city-builder (referencing `Keriew/augustus`), SimTower, Winamp+Milkdrop, HyperCard, Aperture/Photo Mechanic, Oregon Trail/Pirates!, NetLogo, reactive spreadsheet notebook
+- `non-crud-micro-saas/` (8) — Voice/video/PDF boring-niche businesses (trades change-orders, probate estate inventory, lease CAM auditor, DOT video compliance, medical EOB appeals)
+- `dev-and-power-tools/` (7) — Git architectural timelapse, webhook chaos studio, SQL query-plan X-ray, DuckDB-WASM workbench, binary dissector, PR visual-diff storyboard, LLM context-cliff benchmarker
+- `spatial-and-data-toys/` (5) — Live world radio globe, Wikipedia/arXiv spatial canvas, live sky/sea radar, street history time-machine, multi-device spatial soundscape mixer
+
+---
+
+### `mainframe-modernization/` — zero-new-hardware COBOL/CICS/JCL consulting & training kit
+
+See [`mainframe-modernization/README.md`](mainframe-modernization/README.md) for the 3-tier Apple Silicon macOS playbook (GnuCOBOL → CardDemo / CICS GenApp → Hercules/TK5):
+
+- **[gnucobol-sandbox/](mainframe-modernization/gnucobol-sandbox/README.md)** — Self-contained runnable `LOANBILL.cbl` + `sample-txns.dat` + [live golden-master modernization intent](mainframe-modernization/gnucobol-sandbox/intent-modernize-loanbill-live-demo.md)
+- **[carddemo/](mainframe-modernization/carddemo/README.md)** — `aws-samples/aws-mainframe-modernization-carddemo` (`59cc6c2fd7eb`) + 3 intents (copybook/JCL recon, interest-calc golden-master batch rewrite, strangler-fig CICS API)
+- **[cics-genapp/](mainframe-modernization/cics-genapp/README.md)** — `cicsdev/cics-genapp` (`f6f3f4b2580d`) + [insurance policy domain extraction intent](mainframe-modernization/cics-genapp/intents/intent-insurance-policy-domain-extraction.md)
 
 ---
 

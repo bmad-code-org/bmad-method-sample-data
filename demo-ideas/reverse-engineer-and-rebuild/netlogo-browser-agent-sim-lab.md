@@ -1,0 +1,9 @@
+# PatchLab: Browser Multi-Agent Simulation Workbench (NetLogo Reborn)
+
+*Format: Single video · Demo hook: Dragging a single "Wind Speed" slider while 15,000 tiny agents spark a procedural wildfire across a forest grid and a live population chart bends in real time at 60fps*
+
+*NetLogo* taught an entire generation of scientists, students, and curious builders the magic of emergence: write twenty lines of dead-simple rules for little "turtles" walking across colored "patches," hit Go, and watch breathtaking macro-patterns appear out of nowhere—ant colonies discovering the shortest bridge to food via evaporating pheromones, Schelling neighborhood segregation tipping points, phantom highway traffic jams, or wildfire percolation thresholds. PatchLab is a clean-room, browser-native modernization that keeps NetLogo's instant conceptual clarity while replacing clunky desktop Java UI with silky 60fps Canvas/WebGPU rendering and shareable interactive playgrounds.
+
+This is a knockout single-video demo because emergence is inherently hypnotic to watch. In ten minutes you can flip through four classic models—ant foraging trails, flocking boids, epidemic spread with quarantine toggles, and forest fire density—tweak live sliders mid-simulation, inspect individual agents with a click, and even edit a rule live in the side panel to immediately see the ecosystem collapse or stabilize right next to live sparkline plots.
+
+From an engineering perspective, this is an awesome showcase for accessible DSL design and data-oriented simulation in the browser. Compiling concise turtle-and-patch scripts into fast flat typed-array loops (or WebGPU compute buffers), maintaining spatial hash grids for cheap neighbor queries, and driving zero-jank real-time charts off ring buffers makes massive multi-agent worlds feel instantaneous right inside a normal web tab.

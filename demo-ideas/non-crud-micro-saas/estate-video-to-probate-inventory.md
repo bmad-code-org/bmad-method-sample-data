@@ -1,0 +1,9 @@
+# Estate Video-to-Probate Inventory
+
+*Format: Series · Demo hook: Drop in a shaky 2-minute phone walkthrough of a cluttered room and watch keyframes, item tags, spoken estimates, and beneficiary claims assemble into a court-ready illustrated PDF.*
+
+When someone passes away, the executor—usually a grieving sibling with a full-time job—gets handed a nightmare: catalog every item of value in a house full of forty years of furniture, tools, jewelry, and heirlooms for probate court while keeping relatives from arguing over who gets what. People end up standing in living rooms with clipboards and messy spreadsheets, matching hundreds of unlabeled iPhone photos to vague line items like "brown dresser."
+
+Instead, let the executor just walk through the house shooting a normal phone video and narrating out loud: "Dining room—grandma's oak china cabinet, probably worth eight hundred, Sarah asked for this; inside are twelve Waterford goblets, chipped rim on one." The app segments the walkthrough by room, pulls sharp keyframes for each object mentioned, transcribes and binds spoken valuations and condition notes to the exact timestamp, and lets family members review a visual gallery where claims, disputes, and appraisal overrides are tracked cleanly. When it's time to file, it exports both an illustrated probate-ready PDF and a clean CSV ledger with room totals.
+
+This is a killer multi-episode BMad project because it touches media pipelines, multimodal extraction, human-in-the-loop review UX, and strict audit trails. You can't let an AI quietly invent a $5,000 appraisal or drop a mentioned heirloom, so every extracted row has to stay linked back to its source video timestamp and keyframe for instant one-click verification—which looks awesome when you scrub through the video live on YouTube.

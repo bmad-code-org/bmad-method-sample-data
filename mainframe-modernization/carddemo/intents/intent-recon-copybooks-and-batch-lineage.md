@@ -1,0 +1,8 @@
+# Intent: Deep Recon — Copybook Data Dictionary, Batch Lineage & Modernization Risk Audit
+
+Before we propose any rewrite or cloud migration for CardDemo, we need a decision-grade technical recon (`bmad-deep-recon`) of the core mainframe estate (`app/cbl/`, `app/cpy/`, `app/jcl/`, `app/proc/`, `app/scheduler/`, and `app/data/`):
+
+- **Copybook data dictionary:** Catalog the core domain copybooks (`CVACT01Y`–`03Y`, `CVCUS01Y`, `CVCRD01Y`, `CVTRA01Y`–`07Y`, `COCOM01Y`, `CVEXPORT`), capturing exact record lengths (`LRECL`), primary/alternate VSAM keys, `PIC` numeric scales, signed fields, `COMP`/`COMP-3` usage, and every `REDEFINES` overlay or `OCCURS` table.
+- **Nightly batch dependency graph:** Trace the end-to-end batch execution chain across `app/jcl/` (`POSTTRAN.jcl`, `INTCALC.jcl`, `COMBTRAN.jcl`, `TRANREPT.jcl`, `CREASTMT.JCL`, `DALYREJS.jcl`, `TRANBKP.jcl`) and cross-check it against `app/scheduler/CardDemo.ca7` and `app/scheduler/CardDemo.controlm`. Map which programs read, update, or emit each VSAM KSDS, sequential file, and GDG (`(+1)` / `(0)`).
+- **Hidden business rules & modernization traps:** Identify undocumented validation logic, hardcoded disclosure-group/category fallbacks, date-parsing assumptions (`CSUTLDTC` / `PARM`), EBCDIC-vs-ASCII sorting or signed-zoned-decimal hazards across `app/data/ASCII/` vs `app/data/EBCDIC/`, and CICS-to-batch shared-file coupling (`OPENFIL.jcl` / `CLOSEFIL.jcl`).
+- **Actionable risk register:** Rank the top seams that would cause silent data corruption or failed reconciliation under a naive LLM translation, and recommend the safest first strangler-fig candidate. Ground every finding in exact file paths, copybook field names, and JCL steps from this checkout.

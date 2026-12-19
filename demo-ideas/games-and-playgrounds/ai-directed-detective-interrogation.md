@@ -1,0 +1,9 @@
+# Ironclad Alibi: AI-Directed Detective Interrogation
+
+*Format: Series · Demo hook: Pinning a torn train ticket onto the corkboard right next to a suspect's statement and watching their composed persona suddenly crack mid-sentence*
+
+Most LLM murder mysteries fall apart because the model forgets who the killer is, invents clues out of thin air, or confesses if you politely ask twice. This game flips the architecture upside down: a deterministic mystery engine generates and locks a rock-solid ground-truth graph—exact murder timeline, physical evidence, locked-room mechanics, who saw whom, and which alibis are true versus fabricated. The LLM never decides the truth; it exclusively voices the suspects inside strict per-character knowledge slices, letting you interrogate them in natural language while they deflect, lie convincingly, and gossip about other guests.
+
+The magic happens on your visual detective corkboard. As suspects drop claims during conversation, key statements materialize as index cards you can pin up alongside physical clues from the crime scene. Drag red yarn between a suspect's claim ("I never left the conservatory after nine") and a contradicting clue (muddy bootprints on the greenhouse latch), hit Confront, and the deterministic engine detects the verified contradiction, flips that suspect's stress state, and instructs the LLM to react in character—stammering, pivoting to a backup lie, or breaking open a new lead.
+
+This is a textbook showcase for hybrid neuro-symbolic design in games. Viewers get to see *why* separating deterministic world state from generative dialogue turns a fragile AI gimmick into a genuinely fair, replayable detective game—complete with an inspectable debug overlay showing the exact knowledge graph and contradiction checks firing behind the curtain.

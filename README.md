@@ -34,6 +34,19 @@ bmad-os-sample-data/
 │   ├── tanks-of-freedom-ii/     #   Godot 4.7 pure GDScript tactical game (bmad-gds)
 │   ├── openttd/                 #   Classic massive C++20 transport/economy sim
 │   └── abstreet/                #   Rust OpenStreetMap urban traffic simulator
+├── demo-ideas/                  # 64 high-impact YouTube/live-demo unstructured intents across 8 categories
+│   ├── agentic-and-mcp/         #   10 Bedrock AgentCore, MCP, Pydantic AI & multi-agent demos
+│   ├── visual-photo-and-audio/  #   10 WebGPU/WASM photography, synth, map & video tools
+│   ├── games-and-playgrounds/   #   10 viral indie hooks (Balatro dice, inventory sim, multi-phone, sonar)
+│   ├── tabletop-rpg-and-dm-tools/  # 6 open-system (SRD/ORC/Cairn/Ironsworn) agentic TTRPG & DM tools
+│   ├── reverse-engineer-and-rebuild/ # 8 classic apps/games to reverse-engineer & improve (Pharaoh/Caesar III!)
+│   ├── non-crud-micro-saas/     #   8 voice/video/PDF boring-niche solo-founder businesses
+│   ├── dev-and-power-tools/     #   7 local-first visual developer & debugging tools
+│   └── spatial-and-data-toys/   #   5 addictive globe, radar, map & multi-device Show HN experiences
+├── mainframe-modernization/     # Zero-new-hardware macOS COBOL/CICS/JCL consulting & training kit
+│   ├── gnucobol-sandbox/        #   Self-contained runnable LOANBILL.cbl + sample-txns.dat golden-master demo
+│   ├── carddemo/                #   AWS CardDemo (COBOL/CICS/JCL/VSAM/EBCDIC) recon & modernization intents
+│   └── cics-genapp/             #   IBM CICS GenApp insurance domain extraction kit
 ├── sample-initiatives/          # 2 complete v7 initiative trees (1 gold-standard clean, 1 realistically drifted)
 │   ├── initiative-clean-field-ops/       #   Passes tickets.py trace (clean: true) + spec_lint (0 findings)
 │   └── initiative-messy-partner-portal/  #   Planted trace gaps, PRD/arch contradiction & stale plan (with PURPOSE.md key)
@@ -86,7 +99,9 @@ Copy either tree from [`sample-initiatives/`](sample-initiatives/README.md) stra
 | **Critique / Review (`bmad-review`, John, Winston)** | [`brd-contradictory-billing-platform-2026-12-19`](greenfield-prompts/brds/brd-contradictory-billing-platform-2026-12-19/brd.md), [`prd-llm-slop-oververbose-2026-12-19`](greenfield-prompts/prds/prd-llm-slop-oververbose-2026-12-19/prd.md), or [`initiative-messy-partner-portal`](sample-initiatives/initiative-messy-partner-portal/initiative-messy-partner-portal.md) |
 | **Sofia (`bmad-agent-po` slicing & validation)** | [`spec-greenfield-field-inspection-app-2026-12-19`](greenfield-prompts/specs/spec-greenfield-field-inspection-app-2026-12-19/spec.md), [`rfc-oss-bigissue-2026-05-17`](greenfield-prompts/prds/rfc-oss-bigissue-2026-05-17/rfc.md), or [`sample-initiatives/`](sample-initiatives/README.md) |
 | **Large codebase recon (`bmad-deep-recon`)** | [`existing-project-prompts/`](existing-project-prompts/README.md) (9 live OSS targets) + [`legacy-brownfield/`](greenfield-prompts/legacy-brownfield/legacy-order-fulfillment-wiki-2026-12-19/PURPOSE.md) |
-| **Godot 4 games (`bmad-gds`)** | [`existing-project-prompts/thrive/`](existing-project-prompts/thrive/README.md) (C#) & [`tanks-of-freedom-ii/`](existing-project-prompts/tanks-of-freedom-ii/README.md) (pure GDScript) |
+| **Godot 4 games (`bmad-gds`)** | [`existing-project-prompts/thrive/`](existing-project-prompts/thrive/README.md) (C#), [`tanks-of-freedom-ii/`](existing-project-prompts/tanks-of-freedom-ii/README.md) (pure GDScript), or [`demo-ideas/games-and-playgrounds/`](demo-ideas/README.md) |
+| **YouTube / Live Demo Builds (64 ideas)** | [`demo-ideas/README.md`](demo-ideas/README.md) — AgentCore/MCP, WebGPU photo/audio, games, open TTRPG/DM tools, reverse-engineer classics (Pharaoh/Caesar III), non-CRUD micro-SaaS |
+| **Mainframe Modernization (COBOL/CICS/JCL)** | [`mainframe-modernization/README.md`](mainframe-modernization/README.md) — 3-tier zero-hardware macOS stack (runnable `LOANBILL.cbl`, AWS CardDemo, CICS GenApp, Hercules/TK5) |
 | **Non-code (`creative` Clio / `founder` Nadia)** | [`non-code-prompts/`](non-code-prompts/README.md) |
 
 See [`index.md`](index.md) for the complete catalog and skill utility matrix.

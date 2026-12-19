@@ -1,0 +1,9 @@
+# Alchemical Sandworks: Falling-Sand Potion Brewery
+
+*Format: Series · Demo hook: Cracking open a brass valve so glowing oil pours onto a burner, boils a vat of blue reagent into rising steam, and condenses into a bottled potion*
+
+Take the irresistible tactile joy of classic falling-sand cellular automata and give it a quirky puzzle-brewery purpose. Customers walk into your workshop asking for absurd concoctions—"distilled thunder-dew, purified through quartz, zero ash contamination"—and you build miniature physical contraptions out of stone pipes, copper heaters, ice coils, valves, and crystal seeds to manufacture them pixel by pixel. Water flows, oil floats and ignites, acid eats through unsealed iron, crystal seeds grow fractal lattices when bathed in brine, and pressurized steam climbs chimneys until it condenses back into precious droplets in your collection flask.
+
+Nothing grabs eyeballs on a coding or game-dev video faster than live pixel physics coming alive in real time. Even a rough early prototype looks mesmerizing when you pour fire onto oil, watch smoke curl around a pipe bend, and accidentally melt the bottom out of your own cauldron because you forgot to temper the acid first. Adding a clean order-ticket UI and a purity gauge turns an aimless sandbox into a hilarious contraption game where both elegant factories and glorious explosions are equally fun to watch.
+
+Engineering-wise, this is a showcase for high-performance simulation discipline in the browser or Godot. You get a chunked dirty-rectangle cellular automata grid running smoothly at 60fps, a declarative reaction matrix defining how pairs of materials interact by temperature and state, and a crisp separation between simulation ticks and pixel-art shader rendering so you can add new exotic reagents without tanking frame rates.

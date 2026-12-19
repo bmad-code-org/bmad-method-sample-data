@@ -1,0 +1,9 @@
+# Voice-to-Change-Order Shield
+
+*Format: Single video · Demo hook: Record a messy 20-second job-site voice note over drill noise, watch a signed, audio-backed change order land on a simulated homeowner's phone in seconds.*
+
+Every plumber, electrician, and general contractor has eaten thousands of dollars on the exact same story: the homeowner says "hey, while the wall's open, move that outlet and add a recessed light," everyone nods, and three weeks later the invoice turns into a fistfight because nobody stopped to write up a formal change order with dusty hands. Standard construction apps expect contractors to tap through six screens of line items before swinging a hammer, so they never get used in the field.
+
+The magic here is a zero-friction push-to-talk capture flow built for loud job sites. You hold a thumb button while talking with the client right next to you, and the app extracts the scope delta, labor/material estimate, schedule impact, and any caveats ("assuming no knob-and-tube behind the plaster") into a clean one-screen change order. One tap fires off an SMS or shareable web link where the homeowner can replay the original audio snippet, inspect the exact dollar delta, and scrawl a timestamped e-signature—locking the audio hash, GPS/timestamp, and signed PDF together as an immutable proof bundle.
+
+What makes this a great BMad Method build is all the real-world gnarliness hiding behind a deceptively simple UI: offline queuing in concrete basements with zero bars, noisy speech-to-structured-delta extraction that refuses to hallucinate prices you didn't say, and clear revision/void semantics when the client changes their mind twice in the same afternoon. On camera, watching a live voice memo turn into a cryptographically hashed, signed change-order PDF beats yet another CRUD invoice tracker by a mile.

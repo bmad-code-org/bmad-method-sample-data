@@ -1,0 +1,9 @@
+# StackCraft: Spatial Card-Stack Studio (HyperCard Reborn)
+
+*Format: Series · Demo hook: Sketching a quick pixel button onto a card, typing `on click go to next card with dissolve`, and exporting the whole interactive adventure as a single self-contained HTML file*
+
+Before the modern web buried simple creativity under build toolchains and dependency trees, Apple's *HyperCard* gave regular humans a superpower: a stack of visual index cards, a dead-simple paint canvas, clickable buttons, text fields, and readable plain-English scripts that let teachers, kids, and indie artists build interactive fiction, databases, and weird little tools in an afternoon. This clean-room rebuild reimagines that exact spatial authoring magic for today—100% original code and crisp modern-retro UI—running locally or in any browser with zero install friction.
+
+The demo loop practically sells itself because viewers watch an app build *another* app live on camera. You sketch a haunted house hallway with chunky 1-bit or color dither brushes, draw an invisible hotspot over the cellar door, attach a two-line script (`on click play "creak" then go to card "Basement" with iris open`), flip from Edit Mode to Play Mode with one hotkey, and suddenly it's alive. Hit Export and the whole stack—drawings, sound effects, cards, and scripts—bundles cleanly into one portable, offline-ready HTML file anyone can open or remix.
+
+Architecturally, this is a masterclass in joyful language and tool design: a tiny, safe, human-readable scripting interpreter (parser, AST, event message-passing hierarchy from button → card → background → stack), a snappy raster/vector card editor with classic wipe and dissolve transitions, and a clean JSON-plus-assets stack format that makes sharing and version-controlling user creations effortless.

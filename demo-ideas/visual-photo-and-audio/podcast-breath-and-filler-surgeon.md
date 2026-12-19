@@ -1,0 +1,9 @@
+# Podcast Breath & Filler Surgeon
+
+*Format: Single video · Demo hook: Drop a raw voice recording into a zoomable WASM waveform editor, watch awkward silences, "ums," and mic plosives highlight automatically, flip an instant A/B toggle to hear the tight edit live, and export cleaned WAV + chapters.*
+
+Editing a 45-minute podcast or YouTube voiceover means spending hours squinting at tiny waveforms, manually slicing out dead air, mouth clicks, harsh "P" plosives, and repetitive "um / uh" stumbles. I want to build a browser-native, zero-upload audio surgeon powered by WebAssembly and WebAudio that analyzes a raw voice track locally, flags every long pause, sharp breath spike, plosive thump, and spoken filler word right on a silky zoomable waveform, and lets you bulk-toggle or fine-tune cuts in minutes.
+
+The best on-camera moment is the instant non-destructive A/B toggle: hit play on a rambling 30-second clip, flip "Surgeon Mode" on mid-sentence, and immediately hear the waveform playhead skip smoothly over shaded red cut regions while the cadence snaps into crisp, podcast-ready flow—without sounding chopped up by a robot. When you are happy with the pass, one export renders a clean mastered WAV plus an updated chapter timestamp list automatically shifted to account for every removed second.
+
+The audio craft details are what make or break this tool: every non-destructive cut in both live preview and exported WAV needs tiny equal-power crossfades (5–15ms) and configurable natural "room-tone padding" so voices never click or slam into the next word unnaturally. Handling a 60-minute uncompressed stereo WAV in the browser also requires a chunked peak-pyramid renderer for smooth zooming without blowing past browser RAM limits, plus accurate chapter-marker offset recalculation when cuts are toggled on or off.
