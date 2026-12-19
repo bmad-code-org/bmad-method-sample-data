@@ -22,17 +22,21 @@ bmad-os-sample-data/
 │   ├── briefs/                  #   Product briefs (including brief -> PRD pairs)
 │   ├── prds/                    #   Formal PRDs, PRFAQs, RFCs, JTBD specs, bad-PRD tests
 │   └── brainstorming-samples/   #   Completed bmad-brainstorming sessions (intent + HTML)
-├── existing-project-prompts/    # 10 curated large OSS brownfield targets (by domain)
+├── existing-project-prompts/    # 11 curated large OSS brownfield targets (by domain)
 │   ├── actual-budget/           #   TS/React/SQLite full-stack monorepo (~409k LOC)
 │   ├── fineract/                #   Java/Spring Boot enterprise banking backend (1M+ LOC)
 │   ├── lightcraft/              #   Rust/Metal native Lightroom alternative
 │   ├── darktable/               #   Classic massive C photography / RAW developer
 │   ├── openhands/               #   TS/React 19 Agent Canvas (AI agent workspace)
+│   ├── openhands-sdk/           #   Python (90%) AI agent SDK, tools & Agent Server
 │   ├── opencode/                #   Rust + TS/Bun AI coding agent (CLI/TUI/Rune desktop)
 │   ├── thrive/                  #   Godot 4.8 C# evolutionary simulation (bmad-gds + sim)
 │   ├── tanks-of-freedom-ii/     #   Godot 4.7 pure GDScript tactical game (bmad-gds)
 │   ├── openttd/                 #   Classic massive C++20 transport/economy sim
 │   └── abstreet/                #   Rust OpenStreetMap urban traffic simulator
+├── non-code-prompts/            # Starters for core, creative (Clio) & founder (Nadia)
+│   ├── creative/                #   YouTube series brief, newsletter Voice Bible braindump
+│   └── founder/                 #   Pricing/runway decision memo, investor update & bets
 ├── training/                    # Personal workshop rehearsal outlines & exercise notes
 └── legacy/                      # Archived early-v6 reference studies (bmad-spec-kernel/)
 ```
@@ -80,9 +84,10 @@ npx --yes skills add /path/to/bmad-bmm-worktree -s bmad bmod-method -a claude-co
 | Flawed spec -> `bmad-agent-pm` / `bmad-review` critique | [`greenfield-prompts/prds/prd-junior-pm-bad-2026-05-17/prd.md`](greenfield-prompts/prds/prd-junior-pm-bad-2026-05-17/prd.md) |
 | Corporate BRD -> John / Sofia recovery | [`greenfield-prompts/brds/brd-hr-onboarding-revamp-2026-05-17/brd.md`](greenfield-prompts/brds/brd-hr-onboarding-revamp-2026-05-17/brd.md) |
 
-### Existing-project quick-picks
+### Existing-project & non-code quick-picks
 
-See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) for all 10 targets across **Full-Stack/Enterprise**, **Photography/RAW**, **Agentic AI**, **Godot 4 (`bmad-gds`)**, and **Simulation** — each with single-story features, repro-first bugs, and ambitious long-horizon roadmap challenge epics.
+- **Existing-project targets (11):** See [`existing-project-prompts/README.md`](existing-project-prompts/README.md) across **Full-Stack/Enterprise**, **Photography/RAW**, **Agentic AI (TS + Python + Rust)**, **Godot 4 (`bmad-gds`)**, and **Simulation** — each with single-story features, repro-first bugs, and ambitious long-horizon roadmap challenge epics.
+- **Non-code prompts (`core`, `creative`, `founder`):** See [`non-code-prompts/README.md`](non-code-prompts/README.md) for Clio (Creative Director) and Nadia (Founder Advisor) starters tailored to non-coding repos like vaults and studios.
 
 ---
 

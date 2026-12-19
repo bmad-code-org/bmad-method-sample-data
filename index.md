@@ -1,7 +1,7 @@
 ---
 title: BMad Method Sample Data
 purpose: Curated greenfield starters and brownfield large-codebase targets for testing BMad Method v7 skills and rehearsing workshops.
-total_entries: 141
+total_entries: 148
 last_updated: 2026-12-19
 ---
 
@@ -20,7 +20,8 @@ Folders are ordered roughly upstream to downstream along the BMad funnel.
 
 | Folder | What lives here | Count |
 |---|---|---|
-| [`existing-project-prompts/`](existing-project-prompts/) | Curated large OSS targets (`README.md` clone/worktree instructions + target-specific `intents/`, `defects/`, `plans/`) | 10 targets (31 starters) |
+| [`existing-project-prompts/`](existing-project-prompts/) | Curated large OSS targets (`README.md` clone/worktree instructions + target-specific `intents/`, `defects/`, `plans/`) | 11 targets (34 starters) |
+| [`non-code-prompts/`](non-code-prompts/) | Starters for `core`, `creative` (Clio), and `founder` (Nadia) in non-coding repos (`creative/`, `founder/`) | 4 |
 | [`greenfield-prompts/intents/`](greenfield-prompts/intents/) | Minimum-density greenfield inputs: one-liner intents, tweets, SMS-style threads, bullet-list-only requirements, README stubs | 7 |
 | [`greenfield-prompts/braindumps/`](greenfield-prompts/braindumps/) | Founder-energy raw inputs: rants, urgency memos, stealth blog posts, shower-thought streams, multi-day chat dumps, customer-coffee post-mortems | 9 |
 | [`greenfield-prompts/transcripts/`](greenfield-prompts/transcripts/) | Verbal-source captures: voice memos, Loom-style narrations, scribed meeting notes, podcast monologues, Zoom interviews, walking-meeting two-voice transcripts | 6 |
@@ -60,6 +61,7 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 | **bmad-agent-po** (Sofia) | Any greenfield `intents/`, `briefs/`, `prds/`, or `existing-project-prompts/*/intents/` — turn raw or formal inputs into v7 initiatives, epics, and EARS/STE100 stories |
 | **bmad-agent-ux-designer** (Sally) | `briefs/` and `prds/` (`prd-plantsona`, `prd-craftcircle`, `prd-echocraft`) or `existing-project-prompts/actual-budget/intents/` for UX design |
 | **bmad-agent-architect** (Winston) | `prds/` (`prd-aurora-migration`, `prd-hivelink`, `prd-palletpulse`) or `existing-project-prompts/actual-budget/` and `existing-project-prompts/fineract/` |
+| **bmad-creative-agent-director** (Clio) / **bmad-founder-agent-advisor** (Nadia) | `non-code-prompts/creative/` and `non-code-prompts/founder/` — voice bibles, series launches, pricing/runway decisions, and investor updates |
 | **bmad-gds** (Game Dev Studio) | `existing-project-prompts/thrive/` (Godot 4.8 C#), `existing-project-prompts/tanks-of-freedom-ii/` (Godot 4.7 GDScript), `greenfield-prompts/prds/prd-echocraft-*` |
 | **bmad-agent-dev** (Amelia — `SPEC`, `BUILD`, `DEBUG`, `ORCHESTRATE`) | `existing-project-prompts/actual-budget/` (`intents/`, `defects/`, `plans/`), `existing-project-prompts/fineract/`, or lean greenfield `prds/prd-pomodorolite-*` |
 | **bmad-deep-recon** / **bmad-project-context** | `existing-project-prompts/actual-budget/` and `existing-project-prompts/fineract/` (`intent-recon-loan-cob-pipeline.md`) for real large-codebase recon and `AGENTS.md` onboarding |
@@ -71,7 +73,7 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 
 ## Catalog — existing-project targets
 
-### `existing-project-prompts/` — curated large OSS codebases (10 targets, 31 starters)
+### `existing-project-prompts/` — curated large OSS codebases (11 targets, 34 starters)
 
 | Target | Upstream Repo | Pinned SHA | Starters |
 |---|---|---|---|
@@ -80,11 +82,21 @@ Density spectrum across the corpus: **3 lines** (one-liner intent, three-line pi
 | [lightcraft](existing-project-prompts/lightcraft/README.md) | `storytold/lightcraft` | `3650f464a191` | [edit panel indicators & mask subtract](existing-project-prompts/lightcraft/intents/intent-edit-panel-changed-indicators-and-mask-subtract.md), [lens profiles & memory epics](existing-project-prompts/lightcraft/intents/intent-lens-profiles-and-memory-epics.md), [auto-sync crop aspect lock defect](existing-project-prompts/lightcraft/defects/defect-auto-sync-crop-aspect-lock.md) |
 | [darktable](existing-project-prompts/darktable/README.md) | `darktable-org/darktable` | `40ec7be30184` | [individual snapshot delete & Lua events](existing-project-prompts/darktable/intents/intent-individual-snapshot-deletion.md), [final-scale & GTK4 epics](existing-project-prompts/darktable/intents/intent-post-downscale-finalsharpen-epic.md), [active modules & Lua import race](existing-project-prompts/darktable/defects/defect-active-modules-and-lua-import-race.md) |
 | [openhands](existing-project-prompts/openhands/README.md) | `OpenHands/OpenHands` | `ef8cc0d4707a` | [factory time-series metric cards](existing-project-prompts/openhands/intents/intent-factory-time-series-metric-cards.md), [canvas extensions & resources epic](existing-project-prompts/openhands/intents/intent-canvas-extensions-epic.md), [automation launch missing fields defect](existing-project-prompts/openhands/defects/defect-automation-launch-missing-required-fields.md) |
+| [openhands-sdk](existing-project-prompts/openhands-sdk/README.md) | `OpenHands/software-agent-sdk` | `e677905b39d1` | [extensible goal loop & MCP pinning](existing-project-prompts/openhands-sdk/intents/intent-extensible-goal-loop-and-mcp-pinning.md), [streaming wire/durable & MCP 2.x epic](existing-project-prompts/openhands-sdk/intents/intent-streaming-event-record-and-acp-parity-epic.md), [trajectory export truncation defect](existing-project-prompts/openhands-sdk/defects/defect-trajectory-export-truncation-and-streaming-errors.md) |
 | [opencode](existing-project-prompts/opencode/README.md) | `anomalyco/opencode` | `509e814fbf9e` | [`opencode run --parent` & image budget](existing-project-prompts/opencode/intents/intent-cli-run-parent-session.md), [sandboxing & permissions epic](existing-project-prompts/opencode/intents/intent-execution-sandboxing-and-permissions-epic.md), [PATCH project canonical path defect](existing-project-prompts/opencode/defects/defect-patch-project-unvalidated-canonical-path.md) |
 | [thrive](existing-project-prompts/thrive/README.md) | `Revolutionary-Games/Thrive` | `66e906ceca2b` | [cnidocyst harpoon & colony AI](existing-project-prompts/thrive/intents/intent-cnidocyst-harpoon-and-colony-ai.md), [3D macroscopic ecosystem epic](existing-project-prompts/thrive/intents/intent-macroscopic-3d-ecosystem-epic.md), [auto-evo toxin & capacity defects](existing-project-prompts/thrive/defects/defect-auto-evo-toxin-predation-and-colony-capacity.md) |
 | [tanks-of-freedom-ii](existing-project-prompts/tanks-of-freedom-ii/README.md) | `P1X-in/tanks-of-freedom-ii` | `5d3329c2faa0` | [seeded deterministic RNG](existing-project-prompts/tanks-of-freedom-ii/intents/intent-seeded-deterministic-rng.md), [headless sim/replay & tactical AI epic](existing-project-prompts/tanks-of-freedom-ii/intents/intent-headless-sim-replay-and-ai-overhaul-epic.md), [cyclic tile leak & undo RPC defects](existing-project-prompts/tanks-of-freedom-ii/defects/defect-cyclic-tile-leak-and-multiplayer-undo-rpc.md) |
 | [openttd](existing-project-prompts/openttd/README.md) | `OpenTTD/OpenTTD` | `f541b67a9d81` | [compact finances & macOS data dir](existing-project-prompts/openttd/intents/intent-compact-finances-and-macos-data-dir.md), [inter-company permissions epic](existing-project-prompts/openttd/intents/intent-inter-company-permissions-epic.md), [timetable heuristic & refit defects](existing-project-prompts/openttd/defects/defect-timetable-heuristic-and-articulated-refit.md) |
 | [abstreet](existing-project-prompts/abstreet/README.md) | `a-b-street/abstreet` | `0964f2931582` | [traffic signal heuristics & demand](existing-project-prompts/abstreet/intents/intent-traffic-signal-heuristics-and-demand.md), [mode shift & multi-modal routing epic](existing-project-prompts/abstreet/intents/intent-mode-shift-and-generalized-routing-epic.md), [headless intersection panic defect](existing-project-prompts/abstreet/defects/defect-headless-intersection-panic-and-macos-paths.md) |
+
+### `non-code-prompts/` — creative & founder starters (4)
+
+| Entry | Target Module / Agent | Focus |
+|---|---|---|
+| [brief-youtube-series-launch](non-code-prompts/creative/brief-youtube-series-launch.md) | `creative` (Clio) | 6-episode photography YouTube + newsletter series launch |
+| [braindump-newsletter-and-brand-voice](non-code-prompts/creative/braindump-newsletter-and-brand-voice.md) | `creative` (Clio) | Distilling raw creator rant into a 1-page Voice Bible & cadence |
+| [memo-seed-pricing-and-runway-decision](non-code-prompts/founder/memo-seed-pricing-and-runway-decision.md) | `founder` (Nadia) | Self-serve vs. enterprise pilot pull, pricing & runway guardrails |
+| [brief-board-update-and-q3-bets](non-code-prompts/founder/brief-board-update-and-q3-bets.md) | `founder` (Nadia) / `bmad-party-mode` | Candid investor update & force-ranking Q3 strategic bets |
 
 ---
 

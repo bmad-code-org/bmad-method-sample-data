@@ -11,7 +11,7 @@ Upstream repositories are **never vendored here**. Each folder holds:
 
 ---
 
-## Curated targets (10)
+## Curated targets (11)
 
 ### Full-Stack & Enterprise
 
@@ -32,6 +32,7 @@ Upstream repositories are **never vendored here**. Each folder holds:
 | Target | Upstream Repo | Pinned SHA | Stack & Scale | Highlights |
 | --- | --- | --- | --- | --- |
 | [`openhands/`](openhands/) | `OpenHands/OpenHands` | `ef8cc0d4707a` | TS / React 19 / Vite 8 / Electron (~96k stars) | Agent Canvas workspace; zero-Docker MSW `dev:mock` mode + Vitest + Playwright |
+| [`openhands-sdk/`](openhands-sdk/) | `OpenHands/software-agent-sdk` | `e677905b39d1` | **Python (90%)** + TS client (`uv` / `pytest`) | Large Python agent SDK, tools, workspace runtimes & Agent Server |
 | [`opencode/`](opencode/) | `anomalyco/opencode` | `509e814fbf9e` | Rust (43%) + TS/Bun/Effect v4 (33%) (~234k stars) | CLI/TUI + Rune WebGPU desktop + living `specs/v2/` architecture contracts |
 
 ### Godot 4 Games (for `bmad-gds`)
