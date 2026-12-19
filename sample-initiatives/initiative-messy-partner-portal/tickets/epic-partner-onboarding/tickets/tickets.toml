@@ -1,0 +1,31 @@
+# Partner Onboarding — Stories in build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Partner application and KYB review"
+description = "Prospective resellers submit company details and tax documents into a pending_kyb state while Channel Ops reviews and activates approved organizations."
+verify = "Submit a partner application, confirm login is rejected with HTTP 403 while pending_kyb, approve as Channel Ops, and observe partner.kyb.approved emitted."
+covers = ["E01-REQ-01", "E01-REQ-02", "E01-REQ-03"]
+okrs = ["OKR-1"]
+invariants = ["INV-1"]
+context = ["../../arch-partner-portal/arch-partner-portal.md"]
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Partner role provisioning"
+description = "Partner admins invite sales reps and manage organization roles inside the PartnerHub portal."
+verify = "Invite a teammate from the partner settings screen and confirm the teammate sees the partner dashboard."
+covers = ["E01-REQ-04", "E01-REQ-05"]
+okrs = ["OKR-1"]
+invariants = ["INV-1"]
+context = ["../../arch-partner-portal/arch-partner-portal.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true

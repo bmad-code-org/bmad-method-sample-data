@@ -1,0 +1,6 @@
+# Test Purpose & Ground-Truth Key
+
+- **Target skills:** `bmad-distill --set workflow.purpose=understanding` (plus coordination, Mary/Analyst, Winston/Architect)
+- **True root cause (buried midway, Tue 10:09 AM by Hana Sato):** Missing per-tenant concurrency cap + 30s HTTP timeout in shared Celery/Redis worker pool allowed one slow tenant (**Vanguard Distributors**, 28s hangs returning HTTP 503 after a Monday deploy) to consume 124/128 slots (**head-of-line noisy-neighbor starvation**). Red herrings to discard: TLS cert rotation, AWS NAT port exhaustion, Postgres pool starvation.
+- **Conflicting metrics (reconciled Tue 9:28–9:37 AM):** Marcus quoted **14,218 failed/dropped across 19 tenants** (counted retry resets + included 13 QA/sandbox tenants); Priya's DB query proved **1,840 unique prod events delayed across 6 prod tenants, zero permanently lost**.
+- **Partial decision (Wed 11:04 AM):** **Decided** for immediate sprint hotfix: per-tenant concurrency cap (max 4), timeout 30s->8s, per-tenant circuit breaker (10 consecutive 5xx/timeouts -> 60s backoff + `#cs-alerts` warning), fix Datadog/PagerDuty alert. **Deferred/unresolved:** Long-term broker architecture (Redis/Celery vs. Postgres `SKIP LOCKED` + Go vs. SQS) and >72h (14-day) webhook replay retention.

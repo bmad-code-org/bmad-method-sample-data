@@ -1,0 +1,31 @@
+# Dispatch Board and SLA Alerts — Stories in build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Live dispatch board and reassignment"
+description = "Regional dispatchers view live work-order transitions via SSE and reassign stalled jobs using optimistic revision guards that protect field notes."
+verify = "Sync a work-order update from a client, observe it on the dispatch board within 5 s, and confirm a stale reassignment fails with HTTP 409."
+covers = ["E02-REQ-01", "E02-REQ-02", "E02-REQ-03"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-3"]
+context = ["../../arch-field-ops/arch-field-ops.md"]
+after = ["1.1"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "SLA breach threshold alerts"
+description = "The SLA worker evaluates server UTC deadlines, dispatches 45-minute pre-breach warnings with 30-second SMS fallback, and records acknowledgment telemetry."
+verify = "Create a Priority-1 job 44 minutes from sla_due_at, block web push, verify SMS fallback arrives within 30 s, and acknowledge the alert."
+covers = ["E02-REQ-04", "E02-REQ-05", "E02-REQ-06"]
+okrs = ["OKR-3"]
+invariants = ["INV-1", "INV-3"]
+context = ["../../arch-field-ops/arch-field-ops.md"]
+after = ["1.1"]
+hitl = false
+risk = "medium"
+refine = true

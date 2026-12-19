@@ -1,0 +1,18 @@
+# FieldGrid Offline Work-Order Sync and Regional Dispatch — Epics in build order.
+
+[[epic]]
+id = 1
+slug = "epic-offline-work-order-sync"
+title = "Offline Work-Order Sync"
+description = "Field technicians capture work-order updates and photos offline, sync idempotently on reconnect, and resolve conflicts without losing data."
+covers = ["CAP-1", "CAP-2"]
+okrs = ["OKR-1", "OKR-2"]
+
+[[epic]]
+id = 2
+slug = "epic-dispatch-board-and-sla-alerts"
+title = "Dispatch Board and SLA Alerts"
+description = "Regional dispatchers monitor live work-order states, reassign stalled jobs safely, and acknowledge SLA warnings before breach windows expire."
+covers = ["CAP-3"]
+okrs = ["OKR-2", "OKR-3"]
+after = [{ epic = 1, needs = "committed work-order state transitions and sync timestamps" }]

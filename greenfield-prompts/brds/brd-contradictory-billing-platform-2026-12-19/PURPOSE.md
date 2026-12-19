@@ -1,0 +1,10 @@
+# Test Purpose & Ground-Truth Key
+
+- **Target skills:** `bmad-review`, `bmad-agent-pm`, `bmad-agent-architect` (Winston), `bmad-agent-po` (Sofia) — detecting load-bearing architectural, compliance, and business contradictions before design/build.
+- **6 planted load-bearing contradictions:**
+  1. **Zero-PII vs. Verbatim Email Archive:** Sec 3.1 forbids storing any customer names, emails, or correspondence anywhere vs. Sec 4.4 mandates 7-year native storage & full-text search of verbatim customer billing emails (with names/addresses) and signed PDFs inside the billing ledger.
+  2. **Offline-First Edge Writes vs. Linearizable Hard Credit Caps (CAP impossibility):** Sec 4.1 requires 72h offline local usage commits at disconnected edge gateways vs. Sec 4.2 requires globally linearizable <=15ms synchronous rejection with $0.00 overage across all regions/gateways.
+  3. **Active-Active 3-Region 99.999% + CloudHSM vs. $500/mo Total Cloud Cap:** Sec 5.1 mandates 3-region active-active sync replication, RPO=0, RTO<30s, and 3 regional FIPS 140-3 CloudHSM clusters vs. Sec 6.2 caps total prod+staging+DR cloud spend at <=$500/month.
+  4. **Immutable WORM Ledger vs. Hard-Delete Invoices:** Sec 3.2 mandates cryptographically hash-chained WORM append-only ledger where no record may ever be deleted vs. Sec 4.5 requires a `CS_Admin` "Hard Delete & Purge" button permanently erasing mistaken invoices with zero trace.
+  5. **Read-Only `Finance_Auditor` vs. Mandatory Approval Gate:** Sec 4.6 makes `Finance_Auditor` strictly read-only with zero write/state-transition/approval permissions vs. Sec 4.3 blocks credit memos >$5,000 until `Finance_Auditor` explicitly approves and transitions invoice status to `APPROVED_CLOSED`.
+  6. **Impossible 36-Month Per-Request Backfill:** Sec 2.2 states v1 stored only monthly aggregate totals and purged raw per-request logs after 14 days vs. Sec 7.1 gates go-live on backfilling 36 months of individual per-request millisecond usage and re-rating to $0.00 variance.

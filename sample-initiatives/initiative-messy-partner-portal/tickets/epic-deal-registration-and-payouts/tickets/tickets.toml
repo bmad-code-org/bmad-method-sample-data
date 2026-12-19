@@ -1,0 +1,31 @@
+# Deal Registration and Payouts — Stories in build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Deal registration and CRM domain deduplication"
+description = "Partner reps submit prospect domains checked against Salesforce CRM and 90-day locks, routing duplicate claims to Channel Ops conflict review."
+verify = "Register acme.example as Partner A, attempt to register acme.example as Partner B, and verify Partner B's claim routes to conflict_review."
+covers = ["E02-REQ-01", "E02-REQ-02", "E02-REQ-03"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-2"]
+context = ["../../arch-partner-portal/arch-partner-portal.md"]
+after = ["1.1"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Commission tier calculation"
+description = "Closed-won registered deals automatically accrue partner commissions according to Bronze, Silver, and Gold tier rate tables."
+verify = "Transition a registered deal to closed_won in Salesforce staging and verify a Silver partner accrues 15% commission."
+covers = ["E02-REQ-04"]
+okrs = ["OKR-2"]
+invariants = ["INV-1"]
+context = ["../../arch-partner-portal/arch-partner-portal.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true
