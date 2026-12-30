@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="en" class="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companies and people · BMad Method</title>
+<style>
+:root{--ink:#000;--muted:#566273;--paper:#f6f7f9;--line:#d3d8de;--blue:#0f35e0;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:15px/1.5 Archivo,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{width:min(1400px,94%);margin:auto}
+header{background:#000;color:white}
+header .wrap,.bar,.group-title,.identity{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header .wrap{min-height:54px}
+header strong{font-size:19px;letter-spacing:-.045em}
+header span{color:#c7cdd6}
+.small,.eyebrow,.number,header span{font:500 11px/1.45 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+nav{display:flex;gap:clamp(18px,3vw,52px);overflow:auto;border-bottom:1px solid var(--line)}
+nav a{display:block;border-bottom:3px solid transparent;color:#455063;font-size:14px;font-weight:600;padding:17px 0 14px;white-space:nowrap;text-decoration:none}
+nav a[aria-current],nav a:hover{color:var(--blue);border-color:var(--blue)}
+a{color:var(--blue);text-underline-offset:.19em}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.intro{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(32px,5vw,86px);padding:30px 0 28px;border-bottom:1px solid var(--line);align-items:center}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,3.7vw,58px);letter-spacing:-.056em;line-height:1.04;margin:6px 0 12px}
+h2{font-size:23px;line-height:1.15;letter-spacing:-.04em}
+h3{font-size:15px;line-height:1.3;letter-spacing:-.012em}
+.eyebrow{color:var(--blue)}
+.small,.number,.intro p,.detail-role,footer{color:var(--muted)}
+.intro p{max-width:80ch}
+.focus{border-left:2px solid var(--blue);padding-left:20px}
+.focus p{margin-top:6px;color:#191d23;font-size:16px;line-height:1.48}
+.columns{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(314px,1fr);align-items:start;gap:clamp(26px,4vw,64px);margin:26px 0 34px}
+.bar{margin:0 0 16px}
+[hidden]{display:none!important}
+.tree{display:grid;gap:18px}
+.group{background:var(--paper);padding:13px;border:1px solid var(--line);border-radius:2px;min-width:0}
+.group-title{margin-bottom:10px;align-items:baseline}
+.group-note{font-size:13px;color:#455063;margin:-3px 0 10px}
+.group-note:last-child{margin:10px 0 0}
+.direct .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:480px){.direct .people{grid-template-columns:1fr}}
+.people{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:7px}
+.person{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);padding:9px;background:white;min-height:54px;border:1px solid var(--line);border-radius:2px;line-height:1.2}
+.person:hover,.person[aria-current]{border-color:var(--blue);color:var(--blue)}
+.person[aria-current]{box-shadow:inset 3px 0 var(--blue)}
+.person b{font-size:14px;display:block}
+.person small{display:block;font-size:12px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
+.initial{flex-shrink:0;display:grid;place-items:center;border:1px solid var(--line);height:32px;width:32px;border-radius:50%;font:500 12px var(--mono);color:#394456;background:var(--paper)}
+.person[aria-current] .initial{color:#fff;background:var(--blue);border-color:var(--blue)}
+.lead{position:relative;border-top:2px solid #161a20}
+.lead:after{position:absolute;content:"";left:50%;top:100%;height:15px;border-left:1px solid #7c8797}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;gap:10px;margin-top:10px}
+.branches:before{content:"";position:absolute;top:-14px;left:calc(16.667% - 3px);right:calc(16.667% - 3px);height:13px;border:solid #7c8797;border-width:1px 1px 0}
+.branches .people{--cols:1}
+.branches .person{padding:8px;min-height:60px}
+.branches .group{padding:9px}
+.branches .initial{width:26px;height:26px;font-size:10px}
+.branches .group-title{min-height:38px;align-items:center}
+.branches .group:nth-child(2){position:relative}
+.branches .group:nth-child(2):before{position:absolute;content:"";height:14px;top:-15px;left:50%;border-left:1px solid #7c8797}
+#practices:not(:empty),#experience{border-top:1px solid var(--line);margin-top:19px;padding-top:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;font-size:14px;line-height:1.5;gap:10px 15px;margin:14px 0 0}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:#475365}
+.solo .people{grid-template-columns:1fr}
+.solo .person{padding:15px}
+.solo .person b{font-size:17px}
+.solo .person small{font-size:14px}
+.solo .person p{font-size:13px;line-height:1.4;color:#425064;margin-top:7px}
+@media(min-width:926px) and (max-width:1180px){.branches .initial{display:none}.branches .person{min-height:68px}}
+.single{position:relative;margin-top:10px}
+.single:before{content:"";position:absolute;left:50%;bottom:100%;height:15px;border-left:1px solid #7c8797}
+.detail{position:sticky;top:14px;border-top:3px solid #0f35e0;background:var(--paper);padding:23px clamp(16px,2.2vw,34px) 26px;scroll-margin-top:12px}
+.detail h2{font-size:clamp(26px,2.4vw,35px);margin:16px 0 4px;letter-spacing:-.044em}
+.detail-role{font-weight:500;font-size:14px;line-height:1.4}
+.bio{margin:19px 0 0;padding-top:17px;border-top:1px solid var(--line);font-size:16px;line-height:1.54}
+.bio p+p{margin-top:14px}
+.detail-links{padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}
+.return{display:none}
+footer{padding:20px 0 34px;border-top:1px solid var(--line);font-size:13px}
+@media(min-width:1100px){.wide{--cols:3}.branches .group-title{min-height:32px}}
+@media(max-width:925px){.columns{grid-template-columns:minmax(0,1fr)}.return{display:inline}.detail{position:static}.intro{grid-template-columns:1fr;gap:18px}.focus p{font-size:15px}.focus{padding-left:13px}.wide{--cols:3}}
+@media(max-width:630px){.wrap{width:92%}header span{font-size:9px;max-width:160px;text-align:right}.intro{padding:22px 0}.columns{margin-top:20px}.wide{--cols:1}.person{padding:9px 7px}.person b{font-size:13px}.initial{display:none}.group{padding:9px}.branches .group-title{min-height:0}.branches .group:nth-child(2):before{display:none}.facts{grid-template-columns:1fr;gap:3px}.facts dt:not(:first-child){margin-top:6px}.branches{grid-template-columns:1fr;gap:10px;margin:0 0 0 10px;padding-left:12px}.branches:before{width:11px;left:0;right:auto;top:-10px;bottom:0;height:auto;border-width:0 0 0 1px}.branches .person{min-height:42px}.branches .person span:last-child{display:flex;flex:1;justify-content:space-between;align-items:center;gap:6px}.branches .person small{margin:0;text-align:right}.lead:after{height:10px}.tree{gap:12px}.number{font-size:10px}.bar{flex-wrap:wrap}.people{gap:5px}.detail{padding:18px}.single{margin-top:6px}.single:before{height:9px}.desk-lead:after{left:10px;height:15px}nav{flex-wrap:wrap;gap:0 19px}nav a{font-size:13px;padding:9px 0 6px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+summary{cursor:pointer;color:var(--blue);font-weight:600;padding:12px 0;font-size:14px}
+summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+details{border-bottom:1px solid var(--line)}
+details[open]{padding-bottom:16px}
+.notes,.working{font-size:15px;color:#354050}
+:is(.notes,#directory) p{max-width:88ch;margin:8px 0}
+:is(.notes,#directory) h3{margin:18px 0 8px;color:var(--ink);font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+td,th{padding:11px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--paper);color:var(--ink)}
+td:first-child{width:19%;font-weight:600}
+td a{white-space:nowrap}
+@media(max-width:740px){
+thead{position:absolute;clip-path:inset(100%);height:1px;overflow:hidden}
+table,tbody,tr,td{display:block}
+tr{padding:10px 0;border-bottom:1px solid var(--line)}
+tr:first-child{padding-top:0}
+td,td:first-child{width:auto;border:0;padding:3px 0}
+td:first-child{font-size:16px}
+td+td:before{display:block;content:attr(data-label);font-weight:600;color:var(--ink)}
+}
+#directory{max-width:1000px;padding:26px 0}
+#directory>section{border-top:3px solid var(--ink);margin-top:34px;padding-top:24px}
+#directory h2{font-size:30px}
+#directory pre{overflow:auto;padding:16px;background:var(--paper);font:13px/1.6 var(--mono)}
+#directory .record{padding:20px 0;border-top:1px solid var(--line);margin-top:18px}
+#directory .record h3{font-size:21px;margin:0}
+#directory .bio{margin:10px 0;padding:0;border:0}
+#directory h4,.experience h4{margin:0;font-size:15px}
+#directory .facts{max-width:95ch}
+#reference .notes pre,#reference .notes h3:has(+pre:last-child),#reference .notes h3:has(+pre+h3){display:none}
+#reference .notes h3:first-child{margin-top:0}
+footer p{margin:0 0 4px}
+header .wrap>div{display:flex;align-items:baseline;gap:18px}
+header a{color:#fff;text-decoration:none;font-size:14px;font-weight:500}
+header a:hover{text-decoration:underline}
+header a:focus-visible{outline-color:white}
+nav a:last-child{margin-left:auto}
+.opening{padding:36px 0 29px}
+.opening h1{margin:8px 0 14px}
+.opening p{font-size:clamp(16px,1.4vw,19px);max-width:77ch;color:#374354;line-height:1.5}
+.landing{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr);gap:clamp(28px,5vw,76px);align-items:start}
+.landing .bar{margin:0 0 14px}
+#collections{border-top:2px solid var(--ink)}
+.entry{display:flex;align-items:center;gap:18px;padding:19px 0;text-decoration:none;line-height:1.42;border-bottom:1px solid var(--line);color:#38475a}
+.entry>span{flex:1;min-width:0}
+.entry strong{display:block;font-size:19px;font-weight:650;letter-spacing:-.025em;color:var(--ink);line-height:1.2;margin-bottom:5px}
+.entry small{white-space:nowrap;font:12px var(--mono);color:var(--muted)}
+.entry:after{content:"→";font-size:22px;line-height:1;color:var(--blue)}
+.entry:hover strong,.entry:focus-visible strong{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.guide{padding:24px clamp(20px,2.2vw,34px);background:var(--paper);border-top:3px solid var(--blue);color:#344252}
+.guide h2{color:var(--ink);font-size:21px}
+.guide p{margin:11px 0 0;line-height:1.55}
+.sync{border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
+.sync details{border:0;padding-bottom:0}
+.sync summary{padding:14px 0 0}
+.sync ol{padding-left:20px;margin:14px 0 0}
+.sync li{margin:8px 0;font-size:14px}
+code{font:13px/1.5 var(--mono);overflow-wrap:anywhere}
+.command{display:block;padding:5px 9px;background:#fff;color:#19284b;margin:5px 0;font-size:12px;word-break:keep-all}
+.more-link{display:inline-block;margin:19px 0 4px;font-size:15px;font-weight:600;text-decoration:none}
+.more-link:hover{text-decoration:underline}
+.sample-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5vw;border-top:2px solid var(--ink)}
+.sample-list .entry{align-items:start;padding:22px 0}
+.sample-list .entry:after{content:"↗";font-size:18px}
+.catalog strong{color:var(--blue)}
+#overview,#samples{padding-bottom:36px}
+#overview,#samples,#browser,#directory>section{scroll-margin-top:20px}
+footer{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+footer .small{white-space:nowrap}
+#github-url{border:1px solid var(--line);width:min(560px,92%);padding:22px;box-shadow:0 14px 40px #0002}
+#github-url::backdrop{background:#10182766}
+#github-url p{margin:10px 0}
+#github-url textarea{display:block;width:100%;font:14px/1.55 var(--mono);padding:10px;border:1px solid var(--line);resize:vertical}
+#github-url button{display:block;margin:16px 0 0 auto;background:var(--blue);color:#fff;font:inherit;cursor:pointer;padding:7px 22px;border:0}
+@media(max-width:925px){
+nav{flex-wrap:wrap;gap:0 20px}
+nav a{font-size:13px;padding:13px 0 10px}
+nav a:last-child{margin-left:0}
+.landing,.sample-list{grid-template-columns:minmax(0,1fr)}
+.opening{padding:26px 0}
+}
+@media(max-width:630px){
+header span{display:none}
+header a{font-size:13px}
+nav{gap:0 16px}
+nav a{padding:9px 0 6px}
+.entry{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:15px 0}
+.entry strong{font-size:17px}
+.entry small{grid-row:2;font-size:11px}
+.entry:after{grid-column:2;grid-row:1;align-self:start}
+.landing h2{font-size:20px}
+.guide{padding:20px}
+.sample-list .entry{padding:16px 0}
+footer{gap:10px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div><strong>BMad Method</strong><span>Sample data</span></div><a href="https://github.com/bmad-code-org/bmad-method-sample-data" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div></header>
+<nav class="wrap" aria-label="Directory and sample collections">
+<a href="#overview">Overview</a>
+<a href="#samples">More samples</a>
+</nav>
+<main id="overview" class="wrap">
+<div class="opening">
+<div class="eyebrow">Fictional directory</div>
+<h1>Companies and people</h1>
+<p>Choose a person for a BMad Method demo, training session or evaluation. Explore how BMad can help people with different jobs, skills and responsibilities without using real customer or employee data.</p>
+</div>
+<div class="landing">
+<section>
+<div class="bar"><h2>Explore the directory</h2><span class="small" id="profile-count">46 profiles</span></div>
+<div id="collections">
+<a class="entry" href="#fieldgrid"><span><strong>FieldGrid Federal Systems</strong><span>A defense contractor working on military simulation, applied research, field services and modernization. Meet 24 employees and five external contacts.</span></span><small>29 profiles</small></a>
+<a class="entry" href="#spine-and-span"><span><strong>Spine &amp; Span</strong><span>A small startup building AI agents for independent retailers. All five people wear several hats.</span></span><small>5 profiles</small></a>
+<a class="entry" href="#juniper-books"><span><strong>Juniper Books</strong><span>An independent bookstore with an owner and two part-time booksellers who work across the shop and online store.</span></span><small>3 profiles</small></a>
+<a class="entry" href="#solopreneurs"><span><strong>Solopreneurs</strong><span>Four separate businesses in software support, live events, developer tools and bicycle repair.</span></span><small>4 profiles</small></a>
+<a class="entry" href="#hobbyists"><span><strong>Hobbyists</strong><span>Independent builders with interests in photography, electronics, storytelling, science and open-source AI tools.</span></span><small>5 profiles</small></a>
+</div>
+<a class="more-link" href="#samples">Explore the other sample collections →</a>
+</section>
+<aside class="guide">
+<h2>Using a profile</h2>
+<p>Pick a group, then select a name. Look for what the person knows, what they can decide and where they might want help.</p>
+<p><a href="#hobbyists/rina-shah">Rina Shah</a> is a senior engineer who contributes to open source for fun. She knows coding agents well and is still learning to plan with BMad. Let her goal and pace change with the work.</p>
+<div class="sync">
+<h2>Keeping copies in sync</h2>
+<p>The <a href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/companies" target="_blank" rel="noopener noreferrer">companies folder on GitHub ↗</a> is the source of truth for the profiles and <a href="https://github.com/bmad-code-org/bmad-method-sample-data/blob/main/companies/index.html" target="_blank" rel="noopener noreferrer"><code>index.html</code> ↗</a>. Downloaded files and the BMad Enterprise artifact are snapshots.</p>
+<details>
+<summary>How to update the directory</summary>
+<ol>
+<li>Edit the Markdown under <code>companies/</code>. For roster changes, update the group lists and the chart in <code>index.html</code> too.</li>
+<li>From the repo root, rebuild and check the file.<code class="command">python3 companies/refresh.py</code><code class="command">python3 companies/refresh.py --check</code></li>
+<li>Review the HTML locally. Include it with the source changes in the same pull request.</li>
+<li>After merge, replace the Enterprise artifact with <code>companies/index.html</code> from <code>main</code>. Compare the edition codes in the footers.</li>
+</ol>
+</details>
+</div>
+</aside>
+</div>
+</main>
+<main id="browser" class="wrap" hidden>
+<section class="intro">
+<div><div id="type" class="eyebrow"></div><h1 tabindex="-1"></h1><p id="about"></p></div>
+<div class="focus"><h3>Current focus</h3><p id="focus"></p></div>
+</section>
+<details id="reference"><summary>Company background and responsibilities</summary><div class="notes"></div></details>
+<div class="columns">
+<section id="chart">
+<div class="bar"><h2>Org chart</h2><span class="small">Select a person to read their profile</span></div>
+<article hidden data-company="fieldgrid" data-short="FieldGrid" data-kind="DoD contractor · 800 employees · Selected teams" data-summary="Products, research, Atlassian tools and responsibilities">
+<div class="tree">
+<div class="group lead"><h3>Company leadership</h3><div data-ids="elena-mercer"></div></div>
+<div class="group single direct">
+<h3>Direct reports to Elena Mercer</h3>
+<div data-ids="sonia-vega malcolm-grant daniel-cho ruth-baines"></div>
+<p class="group-note">Daniel leads program operations, contracts and corporate services. Ruth reports QA findings directly to Elena.</p>
+</div>
+<div class="group lead desk-lead">
+<h3>Product &amp; Design</h3><div data-ids="naomi-park luis-ortega"></div>
+<p class="group-note">Naomi and Luis report to Sonia Vega. They guide all three teams. The product owners report to Naomi and the tech leads report to Malcolm Grant.</p>
+</div>
+<div class="branches">
+<div class="group"><h3>Field &amp; Sync</h3><div data-ids="imani-cole ben-walsh priya-das leo-torres"></div></div>
+<div class="group"><h3>Dispatch &amp; Alerts</h3><div data-ids="erik-lund hana-ito simone-price omar-nasser"></div></div>
+<div class="group"><h3>Simulation &amp; Training</h3><div data-ids="theo-nguyen beth-randall leila-shaw andre-mason"></div></div>
+</div>
+<div class="group">
+<h3>Applied Research</h3><div data-ids="yasmin-ellis"></div>
+<p class="group-note">Yasmin reports to Malcolm Grant. Her lab studies mixed-reality training with Simulation &amp; Training.</p>
+</div>
+<div class="group"><h3>Shared engineering</h3><div class="wide" data-ids="val-ortiz gabe-patel kim-okafor"></div>
+<p class="group-note">Security, DevOps and DevEx report to Malcolm Grant and support all three teams.</p>
+</div>
+<div class="group"><h3>Quality Assurance · Reporting to Ruth Baines</h3><div data-ids="casey-wu"></div>
+<p class="group-note">QA evaluates releases independently of the delivery teams.</p>
+</div>
+<div class="group"><h3>Outside FieldGrid</h3><div data-ids="dana-wells tess-ward leon-brooks devon-hart morgan-tate"></div></div>
+</div>
+</article>
+<article hidden data-company="spine-and-span" data-short="Spine &amp; Span" data-kind="Early startup · 5 people">
+<div class="tree">
+<div class="group lead"><h3>Company direction</h3><div data-ids="max-calder"></div></div>
+<div class="group single"><h3>Founding team</h3><div data-ids="asha-menon jules-rivera eli-chen mara-voss"></div></div>
+</div>
+</article>
+<article hidden data-company="juniper-books" data-short="Juniper Books" data-kind="Independent bookstore · 3 people">
+<div class="tree">
+<div class="group lead"><h3>Shop owner</h3><div data-ids="rosa-campos"></div></div>
+<div class="group single"><h3>Booksellers</h3><div data-ids="nora-kim diego-molina"></div></div>
+</div>
+</article>
+<article hidden data-company="solopreneurs" data-short="Solopreneurs" data-kind="Independent people · Four businesses">
+<div class="group solo"><h3>Business owners</h3><div data-ids="rowan-bell camille-reed anil-rao amina-bello"></div></div>
+</article>
+<article hidden data-company="hobbyists" data-short="Hobbyists" data-kind="Independent people · Personal interests">
+<div class="group solo"><h3>Hobbyists</h3><div data-ids="nell-avery mina-kato rafi-malik jo-silva rina-shah"></div></div>
+</article>
+<div id="practices"></div>
+</section>
+<aside class="detail" id="profile" tabindex="-1" aria-live="polite">
+<div class="bar"><span class="eyebrow">In their words</span><span class="number" id="num"></span></div>
+<h2 id="name"></h2><div class="detail-role" id="job"></div>
+<div class="bio"></div>
+<div id="experience"></div>
+<div class="detail-links"><a id="previous">← Previous</a><a href="#chart" class="return">Org chart ↑</a><a id="next">Next →</a></div>
+</aside>
+</div>
+</main>
+<main id="directory" class="wrap">
+<section id="fieldgrid"><h2>FieldGrid Federal Systems</h2>
+<p class="about">FieldGrid Federal Systems is a fictional 800-person defense contractor and systems integrator serving the U.S. Department of Defense. It builds military training simulators, conducts applied research and develops software for the people who maintain equipment, run facilities and coordinate logistics. FieldGrid also modernizes long-lived government systems.</p>
+<h3>Current focus</h3><p class="focus-text">FieldGrid is developing a shared training environment where people at desktop stations, in mixed-reality headsets and at physical equipment trainers can take part in the same exercise. Its research group studies which skills carry over to real equipment and what instructors need to see during a debrief.</p>
+<div class="working"><h3>How they work</h3><dl class="facts"><dt>Internal tools</dt><dd>FieldGrid runs on Jira and Confluence across all departments. Teams use Jira Product Discovery, Jira Service Management, Assets, Bitbucket, Bitbucket Pipelines and Loom as their work requires.</dd><dt>Engineering</dt><dd>Simulation engineers use real-time 3D engines, headsets and physical training rigs. Field service teams use TypeScript, React, React Native, SQLite and PostgreSQL. DevEx maintains Rust utilities that compare mainframe exports with records from replacement services.</dd><dt>Practice</dt><dd>Product &amp; Design works across three delivery teams. Field &amp; Sync and Dispatch &amp; Alerts share a product line. Simulation &amp; Training draws on the research lab and delivers customer programs. QA reports directly to the CEO.</dd><dt>BMad</dt><dd>Experience ranges from first use to several releases. People bring existing Jira work and Confluence decisions into planning and development. They keep the original Jira item current so colleagues can follow the work without the chat.</dd></dl></div>
+<div class="notes">
+<h3>Products and research</h3>
+<p><strong>Military simulation and training.</strong> FieldGrid builds instructor stations, immersive trainers and distributed simulations. Its engineers connect new software to physical controls and older training devices. Instructors can review the same moment from different participants’ perspectives. Past work spans equipment maintenance, transport, classroom instruction and field artillery simulation.</p>
+<p><strong>Applied R&amp;D.</strong> FieldGrid funds a research lab alongside its customer programs. Engineers and learning scientists compare how people perform on physical training rigs after practicing on a desktop or in a headset. They also study how instructors use synchronized replay to distinguish a misunderstood procedure from a confusing display. The lab shares findings and prototypes with the Simulation &amp; Training team.</p>
+<p><strong>Field services and logistics.</strong> Two teams develop mobile tools for maintenance crews and dispatch software for regional operations centers. Other programs support facilities, equipment inventories and workforce management.</p>
+<p><strong>Legacy modernization.</strong> FieldGrid maintains COBOL applications on IBM z/OS, including CICS transactions, Db2 data and nightly batch jobs controlled by JCL. Some customers want new interfaces to existing systems. Others are moving selected business functions into services. Operations staff know who depends on each file, and QA compares results while old and new systems run in parallel.</p>
+<p>FieldGrid and its customers are fictional. All descriptions use invented details or public, unclassified information.</p>
+<h3>How FieldGrid uses Atlassian</h3>
+<p>Every department uses Atlassian for internal work. Jira records who owns a commitment, its current status and what it depends on. Confluence holds the shared plans, decisions and supporting evidence. A Jira key connects the work to the relevant pages, reviews and builds.</p>
+<table><thead><tr><th scope="col">Work</th><th scope="col">Where people go</th></tr></thead><tbody>
+<tr><td data-label="Work">Strategy and investment</td><td data-label="Where people go">Executives review funding priorities in Confluence and compare commitments, staffing and dependencies across programs in Jira.</td></tr>
+<tr><td data-label="Work">Research and product discovery</td><td data-label="Where people go">Researchers, designers and product managers collect questions, customer feedback and opportunities in Jira Product Discovery. They keep study notes and design decisions in Confluence and share short demonstrations in Loom.</td></tr>
+<tr><td data-label="Work">Program delivery</td><td data-label="Where people go">Program managers and product owners use Jira for milestones, epics, stories, defects and acceptance decisions. Product briefs, designs and interface agreements live in linked Confluence pages.</td></tr>
+<tr><td data-label="Work">Engineering and releases</td><td data-label="Where people go">Teams keep source code and pull requests in Bitbucket. Bitbucket Pipelines runs builds, tests and deployments. Engineers use the Jira key to find the changes behind a release.</td></tr>
+<tr><td data-label="Work">Independent QA</td><td data-label="Where people go">QA files defects in Jira, links the affected build and records its own test findings and release recommendations in Confluence.</td></tr>
+<tr><td data-label="Work">Service and operations</td><td data-label="Where people go">IT, Security and DevOps use Jira Service Management for requests, access reviews, incidents, changes and on-call handoffs. Assets tracks equipment and service ownership. Confluence holds recovery procedures and incident reviews.</td></tr>
+<tr><td data-label="Work">Business operations</td><td data-label="Where people go">Business development and contracts staff track bids, reviews and obligations in Jira. HR, finance and procurement handle onboarding, purchases and approvals through Jira Service Management. Policies and templates live in Confluence.</td></tr>
+</tbody></table>
+<p>Customers and subcontractors work in their own environments. FieldGrid staff record the agreed outcome or an approved reference internally. The customer retains acceptance authority for its contract. A technician’s work order stays in the field service product.</p>
+<h3>Org chart</h3>
+<p>The chart shows 24 of FieldGrid’s 800 employees and five outside contacts. It follows the reporting lines for one product group, its engineering and research partners and independent QA. Corporate operations appear through their executive lead.</p>
+<pre>Elena Mercer · President and CEO
+├── Sonia Vega · VP of Product &amp; Design
+│   ├── Naomi Park · Product manager
+│   │   └── Ben Walsh, Hana Ito and Beth Randall · Product owners
+│   └── Luis Ortega · Product designer
+├── Malcolm Grant · VP of Engineering
+│   ├── Yasmin Ellis · Director of Applied Research
+│   ├── Imani Cole · Field &amp; Sync → Priya Das and Leo Torres
+│   ├── Erik Lund · Dispatch &amp; Alerts → Simone Price and Omar Nasser
+│   ├── Theo Nguyen · Simulation &amp; Training → Leila Shaw and Andre Mason
+│   └── Val Ortiz (Security), Gabe Patel (DevOps) and Kim Okafor (DevEx)
+├── Daniel Cho · Chief operating officer
+│   └── Programs, business development, contracts, finance, procurement, HR and IT
+└── Ruth Baines · QA lead
+    └── Casey Wu · Test engineer</pre>
+<p>Sonia sets portfolio priorities. Naomi allocates product effort within that budget and resolves tradeoffs across teams. Luis leads field research and interaction design. The three product owners report to Naomi and each accepts one team’s work. Malcolm supplies an engineering lead and two full-stack developers per team. Ruth reports her findings to Elena independently of Product, Engineering and Operations.</p>
+<h3>People</h3>
+<table><thead><tr><th scope="col">Group</th><th scope="col">People</th><th scope="col">Responsibility</th></tr></thead><tbody>
+<tr><td data-label="Group">Executive office</td><td data-label="People"><a href="#fieldgrid/elena-mercer">Elena Mercer</a>, president and CEO</td><td data-label="Responsibility">Company strategy, investment and commitments across business lines</td></tr>
+<tr><td data-label="Group">Product leadership</td><td data-label="People"><a href="#fieldgrid/sonia-vega">Sonia Vega</a>, VP of Product &amp; Design</td><td data-label="Responsibility">Portfolio priorities, product investment and design leadership</td></tr>
+<tr><td data-label="Group">Engineering leadership</td><td data-label="People"><a href="#fieldgrid/malcolm-grant">Malcolm Grant</a>, VP of Engineering</td><td data-label="Responsibility">Engineering staffing, technical standards, research and shared services</td></tr>
+<tr><td data-label="Group">Operations</td><td data-label="People"><a href="#fieldgrid/daniel-cho">Daniel Cho</a>, COO</td><td data-label="Responsibility">Program delivery, business development, contracts and corporate services</td></tr>
+<tr><td data-label="Group">Applied Research</td><td data-label="People"><a href="#fieldgrid/yasmin-ellis">Yasmin Ellis</a>, research director</td><td data-label="Responsibility">Human factors, mixed-reality research and transfer of learning to physical equipment</td></tr>
+<tr><td data-label="Group">Product &amp; Design</td><td data-label="People"><a href="#fieldgrid/naomi-park">Naomi Park</a>, PM · <a href="#fieldgrid/luis-ortega">Luis Ortega</a>, product designer</td><td data-label="Responsibility">Product direction and interaction design across all three teams</td></tr>
+<tr><td data-label="Group">Field &amp; Sync</td><td data-label="People"><a href="#fieldgrid/imani-cole">Imani Cole</a>, tech lead · <a href="#fieldgrid/ben-walsh">Ben Walsh</a>, PO · <a href="#fieldgrid/priya-das">Priya Das</a> and <a href="#fieldgrid/leo-torres">Leo Torres</a>, full-stack developers</td><td data-label="Responsibility">Technician app, local edits, sync API, photos and work-order revisions</td></tr>
+<tr><td data-label="Group">Dispatch &amp; Alerts</td><td data-label="People"><a href="#fieldgrid/erik-lund">Erik Lund</a>, tech lead · <a href="#fieldgrid/hana-ito">Hana Ito</a>, PO · <a href="#fieldgrid/simone-price">Simone Price</a> and <a href="#fieldgrid/omar-nasser">Omar Nasser</a>, full-stack developers</td><td data-label="Responsibility">Dispatch console, reassignment, service deadlines and notifications</td></tr>
+<tr><td data-label="Group">Simulation &amp; Training</td><td data-label="People"><a href="#fieldgrid/theo-nguyen">Theo Nguyen</a>, tech lead · <a href="#fieldgrid/beth-randall">Beth Randall</a>, PO · <a href="#fieldgrid/leila-shaw">Leila Shaw</a> and <a href="#fieldgrid/andre-mason">Andre Mason</a>, full-stack developers</td><td data-label="Responsibility">Contract-specific trainers, simulation systems, integration, instructor tools and debriefs</td></tr>
+<tr><td data-label="Group">Quality Assurance</td><td data-label="People"><a href="#fieldgrid/ruth-baines">Ruth Baines</a>, QA lead · <a href="#fieldgrid/casey-wu">Casey Wu</a>, test engineer</td><td data-label="Responsibility">Independent verification, field exercises and release recommendations</td></tr>
+<tr><td data-label="Group">Security, DevOps &amp; DevEx</td><td data-label="People"><a href="#fieldgrid/val-ortiz">Val Ortiz</a>, Security · <a href="#fieldgrid/gabe-patel">Gabe Patel</a>, DevOps · <a href="#fieldgrid/kim-okafor">Kim Okafor</a>, DevEx</td><td data-label="Responsibility">Customer data boundaries, production operations and tools used across the company</td></tr>
+</tbody></table>
+<h3>External contacts</h3>
+<p><a href="#fieldgrid/dana-wells">Dana Wells</a> represents a DoD facilities customer. <a href="#fieldgrid/tess-ward">Tess Ward</a> and <a href="#fieldgrid/leon-brooks">Leon Brooks</a> work for North Quay Mechanical, a service provider. <a href="#fieldgrid/morgan-tate">Morgan Tate</a> and <a href="#fieldgrid/devon-hart">Devon Hart</a> are instructors with different specialties. These five people work outside the company.</p>
+</div>
+<section class="record" id="fieldgrid/elena-mercer">
+<h3>Elena Mercer</h3>
+<p class="detail-role">President and CEO</p>
+<div class="bio"><p>I started out bringing training equipment into classrooms. I remember an instructor who knew exactly how to keep a class moving when a device failed. It took us a year to understand how much work she was doing to make our product look good.</p><p>I decide how much of our own money goes into research and which commitments we can afford to make to customers. I like a short investment case in Confluence. If two proposals both depend on the same people, I’ll open Jira with Daniel and see what those people have already promised.</p><p>I asked Ruth to bring me her assessment directly. I want to hear what she couldn’t verify while I still have time to do something about it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Former systems integration lead and program executive. Experienced in research funding, customer negotiations and portfolio decisions.</dd><dt>BMad</dt><dd>Reads plans her teams have developed with BMad. Has never led a session.</dd><dt>Temperament</dt><dd>Warm with people and exacting about commitments. Changes her mind readily when someone brings field evidence.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/sonia-vega">
+<h3>Sonia Vega</h3>
+<p class="detail-role">VP of Product &amp; Design</p>
+<div class="bio"><p>I used to run a design group that built a beautiful control panel for a single training center. Our second customer used a different room layout and couldn’t see half of it. That experience still shapes how I decide what belongs in a shared product.</p><p>I follow promising ideas in Jira Product Discovery. Luis often brings back two minutes of observations that change which question I want answered. I ask Naomi to show me where the same need turns up across programs.</p><p>I choose where we invest the product budget. Naomi can move people’s attention between teams within that plan. If we need to commit specialists for another year, Malcolm and I take the tradeoff to Elena.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Product portfolio leader with a background in industrial design, user research and commercialization of internal research.</dd><dt>BMad</dt><dd>Has used it to compare product directions. New to planning across multiple teams with it.</dd><dt>Temperament</dt><dd>Curious and comfortable with ambiguity. Can get too excited about a common product before the second customer confirms the need.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/malcolm-grant">
+<h3>Malcolm Grant</h3>
+<p class="detail-role">VP of Engineering</p>
+<div class="bio"><p>I’ve inherited trainers that were older than the engineers maintaining them. I want to know who can reproduce a build, which physical device they need and what happens when a supplier stops making it.</p><p>I look after engineering staffing and technical standards. Our tech leads choose how their teams build. When several teams agree to share an interface, I ask them to show me the checks in Bitbucket and tell me who owns the next change.</p><p>Yasmin can run an experiment without promising years of support. Before I assign a team to maintain something from the lab, I want an engineer outside the lab to try it and tell me where they got stuck.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced systems engineer and engineering manager. Comfortable with real-time systems, hardware integration, long-term maintenance and technical hiring.</dd><dt>BMad</dt><dd>Has used architecture guidance and reviewed engineering proposals. Prefers to start with the existing design.</dd><dt>Temperament</dt><dd>Calm under pressure. Gives teams room to experiment and presses hard on the cost of ownership.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/daniel-cho">
+<h3>Daniel Cho</h3>
+<p class="detail-role">Chief operating officer</p>
+<div class="bio"><p>I came up through program management. I once had two programs book the same integration lab for the same week. Both teams had good schedules. Neither knew the other one needed the room.</p><p>I run program operations, contracts and the business groups that support them. I use Jira to see which commitments compete for the same people and facilities. The purchase request in Jira Service Management often tells me more about a delivery date than the milestone does.</p><p>I can change a staffing plan or negotiate a new date with a customer. Only the customer can accept our work. I want the program manager to be clear about what the customer actually agreed to.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in contract delivery, bid reviews, procurement, staffing and financial planning. Comfortable reading dependency plans and service queues.</dd><dt>BMad</dt><dd>Familiar with his teams’ planning documents. First use as a participant.</dd><dt>Temperament</dt><dd>Plainspoken and practical. Often spots a resource conflict early. Can underestimate how much an unresolved design choice matters.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/ruth-baines">
+<h3>Ruth Baines</h3>
+<p class="detail-role">QA lead · Quality Assurance</p>
+<div class="bio"><p>I lead QA independently of all three delivery teams. I report directly to Elena. I publish my assessment in Confluence with links to the open defects in Jira. Two POs can accept their teams’ work and I can still recommend holding a combined rollout.</p><p>I have a small device pool and limited time with real crews. Give me the failure that would change the rollout decision and tell me which customers would bear the risk. I’ll trade a dozen routine checks for a chance to observe that failure on a real shift.</p><p>I can put a narrower pilot on the table. I don’t decide the release or sign off on a customer data exception.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Leads test strategy and device trials. Reads traces but rarely writes code.</dd><dt>BMad</dt><dd>Has reviewed BMad outputs. First time driving a session.</dd><dt>Temperament</dt><dd>Calm and skeptical. Will accept uncertainty if its consequences are clear.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/naomi-park">
+<h3>Naomi Park</h3>
+<p class="detail-role">Product manager · Product &amp; Design</p>
+<div class="bio"><p>I manage three product owners and work with Luis across their teams. Field and Dispatch serve the same customers, while Simulation &amp; Training picks up contracts with very different goals and constraints.</p><p>My job is to decide where engineering time will do the most good. Sonia sets the budget. I can move investment between teams and settle scope disputes. I work with the customer representative for each program on acceptance.</p><p>I started in customer research. When I find ten complaints in Jira Product Discovery, I check whether they came from ten different sites or one person who had to ask for help ten times. I tend to ask which decision a new measure would change.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in portfolio decisions and customer interviews. Reads delivery reports.</dd><dt>BMad</dt><dd>Has led planning with an earlier release.</dd><dt>Temperament</dt><dd>Direct. Tests an idea by asking whom it helps and how anyone would know.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/luis-ortega">
+<h3>Luis Ortega</h3>
+<p class="detail-role">Product designer · Product &amp; Design</p>
+<div class="bio"><p>I lead design across the field products and custom training engagements. I’ll follow a repair from a tablet to the desk or spend a session watching an instructor run an exercise. The easiest way to lose me is to ask me to pick a color when I’m still trying to understand what the person thinks just happened.</p><p>I can put a rough interaction in front of a crew without waiting for an engineering commitment. I’ll sketch on a Confluence whiteboard and share a short Loom clip so the other teams can see what I tried. I like seeing several ways someone could handle the same interruption. I’ll happily throw away all three if they lead to the same bad decision.</p><p>The last time I gave a dispatcher a polished mockup, she told me she liked it. When I handed her the headset she stopped using half of it. I bring that kind of evidence to Naomi and Sonia when they’re weighing an investment.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Expert in interaction design, prototyping and field research. Reads front-end code.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Observant and willing to discard a polished idea after watching a real attempt.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/imani-cole">
+<h3>Imani Cole</h3>
+<p class="detail-role">Tech lead · Field &amp; Sync</p>
+<div class="bio"><p>I own the path from a person tapping the tablet to a work-order change reaching the server. I also share responsibility with Erik for what his team can safely infer from an update.</p><p>Erik and I keep the interface agreement in Confluence. I want one concrete sequence with the device, server and board side by side. Show me what each one knows when the connection fails halfway through. I can agree on the interface and change our implementation. I need product input before I decide whose edit wins.</p><p>I maintained COBOL programs before moving into mobile services. I still read the old transaction code when a team needs to know which business rules live behind an interface.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior distributed systems and mobile engineer with a background in COBOL, CICS and Db2.</dd><dt>BMad</dt><dd>Regular user, mostly for technical decisions.</dd><dt>Temperament</dt><dd>Patient with competing explanations. Pushes for a sequence others can check.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/ben-walsh">
+<h3>Ben Walsh</h3>
+<p class="detail-role">Product owner · Field &amp; Sync</p>
+<div class="bio"><p>I spent six years scheduling service calls. Now I decide what the Field team takes on and whether it solves the technician’s part of the job. I can read a work order faster than I can read a technical diagram.</p><p>I like to walk one repair all the way through. Tell me what happens if the technician closes the cover and hands the tablet to the next shift. That matters more to me than how the queue is built.</p><p>I tend to call a job finished when the technician can leave the site. Hana hears a different promise in that word. I write the field acceptance criteria in Jira. Hana and I take shared definitions back to Naomi.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Former dispatcher. Comfortable with acceptance examples and Jira backlogs.</dd><dt>BMad</dt><dd>Has refined work with Sofia several times.</dd><dt>Temperament</dt><dd>Practical. Tends to assume the words a technician uses are the ones everyone uses.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/priya-das">
+<h3>Priya Das</h3>
+<p class="detail-role">Full-stack developer · Field &amp; Sync</p>
+<div class="bio"><p>I work on both the tablet and the API. I’m usually the one who takes a customer report and gets it to happen on a local build. Give me the Jira key and anything already tried. I’ll ask for background if the behavior is unclear.</p><p>A passing retry test once hid a duplicate because the test started a new job on every attempt. I want to follow the same edit through a restart. I like to see that test fail before I open the fix for review in Bitbucket.</p><p>I can fix the existing behavior in one change. If the fix would change what Dispatch sees, I need Imani and Erik to look at the contract.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior full-stack engineer. Strong in failure reproduction and testing.</dd><dt>BMad</dt><dd>Regular user for implementation and review.</dd><dt>Temperament</dt><dd>Terse under pressure. Will change a hypothesis as soon as she can disprove it.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/leo-torres">
+<h3>Leo Torres</h3>
+<p class="detail-role">Full-stack developer · Field &amp; Sync</p>
+<div class="bio"><p>I joined from a web team. I’m comfortable shipping a screen and its endpoint together. I’m learning how the field app behaves when the operating system puts it to sleep.</p><p>I learn by changing something small and checking what happens. I want a short explanation of decisions I’ll have to defend in review. If the answer is already in Jira or a linked Confluence page, point me there.</p><p>I can reproduce a stalled photo upload in the emulator. I haven’t tried it on a shared crew tablet, so I can’t tell a technician what is safe to close yet.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Mid-level web developer learning mobile lifecycle and storage.</dd><dt>BMad</dt><dd>Has watched a demo.</dd><dt>Temperament</dt><dd>Curious and conscientious. May nod through an unfamiliar term until asked to explain it.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/erik-lund">
+<h3>Erik Lund</h3>
+<p class="detail-role">Tech lead · Dispatch &amp; Alerts</p>
+<div class="bio"><p>My team owns the desk and the service that pushes changes to it. I want to let Simone build against a realistic example while Imani’s team finishes its part. I need to know exactly what will stay true when we connect them.</p><p>I’ll challenge an example where every event arrives once and in order. Give me two updates to the same job and show me what an older one can still change. I prefer a short contract both teams can run. I check the results in Bitbucket Pipelines before I tell Imani we agree.</p><p>I can choose how we update the board. I can’t promise that a tablet has nothing left to send. If the field team can’t know that either, Luis needs to hear it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced with real-time web systems, event delivery and interface contracts.</dd><dt>BMad</dt><dd>Used an earlier version on a different team.</dd><dt>Temperament</dt><dd>Independent and skeptical of examples that work only in ideal conditions.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/hana-ito">
+<h3>Hana Ito</h3>
+<p class="detail-role">Product owner · Dispatch &amp; Alerts</p>
+<div class="bio"><p>I decide what the Dispatch team delivers next. I link our Jira work to Ben’s when a change on the tablet affects a dispatcher. For me the expensive moment is sending another technician to a job that was already handled. Waiting too long to send one can be just as bad.</p><p>I usually start with a choice the dispatcher had to make. I care about callbacks, reassignment and what happens to the other waiting jobs. Show me one desk shift before giving me a list of features.</p><p>I can accept a board change for one region. I can’t change the field team’s definition of completion or a customer’s service agreement. I take conflicts to Ben and Naomi.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced product owner. Understands dispatch operations and service commitments.</dd><dt>BMad</dt><dd>Occasional user for planning.</dd><dt>Temperament</dt><dd>Decisive when the customer impact is clear. Challenges ambiguous ownership.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/simone-price">
+<h3>Simone Price</h3>
+<p class="detail-role">Full-stack developer · Dispatch &amp; Alerts</p>
+<div class="bio"><p>I build the live board and the queries behind it. I spend a lot of time with dispatchers who run the whole desk from a keyboard. I want to try the interaction with rows moving, a call coming in and the wrong job one keystroke away.</p><p>I’m comfortable implementing directly from a working example. When Luis sends a Loom clip, I want to know which parts he’s tested with dispatchers and which are still up for discussion. I’ll challenge a mockup if the current data can’t support it.</p><p>I can change the board and its read model together. Erik needs to know if I need new events from the field app.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in browser accessibility, UI testing and backend queries.</dd><dt>BMad</dt><dd>Has used the developer agent, new to design work in BMad.</dd><dt>Temperament</dt><dd>Visual thinker. Will challenge a polished screen if a real interaction fails.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/omar-nasser">
+<h3>Omar Nasser</h3>
+<p class="detail-role">Full-stack developer · Dispatch &amp; Alerts</p>
+<div class="bio"><p>I cover the notification worker, the desk controls and the integration with our messaging provider. On call, I often start with an incident in Jira Service Management and a link to the last deployment. I’m rarely part of the original planning discussion.</p><p>I like a direct answer about which record to trust. A provider accepting a message tells me very little about whether a dispatcher saw it. I’ll check the trail for one job before changing retry behavior.</p><p>I can build a replay against a local fake. I can’t send a test page to a customer or decide who should get an escalation when the primary dispatcher is busy.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Proficient full-stack developer. Handles queues and provider integrations.</dd><dt>BMad</dt><dd>Knows how to resume a ticket. Little planning experience.</dd><dt>Temperament</dt><dd>Economical with words on call. Patient with a difficult failure.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/theo-nguyen">
+<h3>Theo Nguyen</h3>
+<p class="detail-role">Tech lead · Simulation &amp; Training</p>
+<div class="bio"><p>I’ve spent eighteen years delivering simulators, including equipment trainers, networked exercises and visual systems that had to work with hardware the customer already owned. Sometimes we own the whole environment. Sometimes our contribution is a single interface that has to behave exactly like its predecessor.</p><p>When Yasmin brings over a headset prototype, I try it alongside an older desktop trainer. I draw timelines on scrap paper. Half the time that convinces me my first explanation was wrong. A button marked Pause seems obvious until an instructor freezes the room while a learner is submitting a choice.</p><p>I can commit the team to a technical approach and record the decision in Confluence. I need Beth and the customer to tell me which behaviors have to match the real system and where a reasonable approximation is enough.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior full-stack engineer, experienced in simulation clocks and replay.</dd><dt>BMad</dt><dd>Used BMad for architecture on a prior project.</dd><dt>Temperament</dt><dd>Analytical and candid when an example changes his mind.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/beth-randall">
+<h3>Beth Randall</h3>
+<p class="detail-role">Product owner · Simulation &amp; Training</p>
+<div class="bio"><p>I’ve led acceptance for equipment trainers, team exercises and replacement instructor stations. I used to teach groups where one person always knew the answer first. A course can look successful and the quieter participants can go home having made no decisions of their own.</p><p>Yasmin and I listen for the explanation someone gives after a choice. Seeing a score without that explanation makes me suspicious. I can describe a learning objective precisely even when the software to deliver it is unclear.</p><p>I own our team’s scope on each contract. I link the learning objective in Confluence to the work I accept in Jira. When the job is integration, I may need evidence of compatibility with a customer’s existing simulator. When we own the learning experience, I want to see what people can actually do afterwards.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior product owner with experience in training design, simulation acquisition and acceptance. Reads acceptance examples, rarely writes code.</dd><dt>BMad</dt><dd>Regular planning user, little experience with prototyping.</dd><dt>Temperament</dt><dd>Attentive to quieter voices. Questions simple scores.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/leila-shaw">
+<h3>Leila Shaw</h3>
+<p class="detail-role">Full-stack developer · Simulation &amp; Training</p>
+<div class="bio"><p>I’ve built immersive equipment trainers, instructor consoles, browser-based exercises and the services behind all three. Sometimes a physical control has to line up exactly with what the trainee sees. In another contract the hardest problem is whether the back row can see a label.</p><p>I sketch quickly and I’m willing to let people try an uncomfortable idea. I use Loom to show Beth what an instructor and a trainee each see at the same instant. Once somebody mistakes an instructor cue for a learner prompt, I want to understand how that happened.</p><p>I can change the screens and the data each one requests. Beth decides what information the class is allowed to see during an exercise.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior full-stack developer with real-time 3D, physical interface and accessible design experience.</dd><dt>BMad</dt><dd>Occasional user of design and development tools.</dd><dt>Temperament</dt><dd>Expressive and experimental. Notices who can see what.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/andre-mason">
+<h3>Andre Mason</h3>
+<p class="detail-role">Full-stack developer · Simulation &amp; Training</p>
+<div class="bio"><p>I’ve spent fourteen years integrating simulation engines and instructor systems. I’ve shipped distributed exercises and maintained trainers that outlived their original vendors. I work on everything from timing and recording to the screens people use in a debrief.</p><p>When two teams disagree about time, I ask each for the same short recording. I can often settle a week of discussion by playing a single event twice. I keep a small synthetic recording with the replay tests in Bitbucket. I prefer to let people finish their argument before I ask for evidence.</p><p>I know which action we recorded. I need the instructor to tell me why the learner took it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior full-stack engineer specializing in distributed simulations, timing, replay and legacy integration.</dd><dt>BMad</dt><dd>Has seen a colleague use BMad.</dd><dt>Temperament</dt><dd>Methodical and quietly skeptical. Explains a disagreement through a concrete record.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/yasmin-ellis">
+<h3>Yasmin Ellis</h3>
+<p class="detail-role">Director of Applied Research</p>
+<div class="bio"><p>I’m a human factors researcher. I spent years watching people practice maintenance tasks in simulators and then try the same work on physical equipment. Some of our fastest learners had memorized where the hints appeared.</p><p>I lead a lab of engineers and learning scientists. We study what changes when people train together across headsets, desktop stations and equipment rigs. I keep the study design and the results together in Confluence, including the observations that didn’t fit our theory.</p><p>I decide what the evidence supports. Beth helps me understand what instructors care about, and Theo can usually tell me which part of an effect came from the equipment. Sonia and Malcolm decide whether an idea belongs in a supported product.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Doctorate in human factors. Experienced in mixed-reality research, experimental design and statistical analysis. Writes Python for data analysis.</dd><dt>BMad</dt><dd>Has used research and brainstorming tools. New to turning a prototype over to a delivery team.</dd><dt>Temperament</dt><dd>Patient and precise about evidence. Loves a surprising result and sometimes wants another study when a reversible decision would do.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/val-ortiz">
+<h3>Val Ortiz</h3>
+<p class="detail-role">Security lead · Security, DevOps &amp; DevEx</p>
+<div class="bio"><p>I review changes that move customer data across a boundary. Two contractors can use the same site name and the same job number. I want to know who is signed in, whose work they can see and what stays on a shared device after a shift change.</p><p>I’m happy to look at a sketch early. Use made-up customer records. I record my review in Jira Service Management. I can decide whether a design meets our access rules. An exception needs a separate decision from the data owner.</p><p>When a team brings me a report, I ask which account produced it and who else saw it. I don’t need customer photos or the full support archive to answer most questions.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior product security reviewer. Comfortable reading designs and code.</dd><dt>BMad</dt><dd>Has seen BMad documents but has never used it directly.</dd><dt>Temperament</dt><dd>Specific about boundaries. Prefers the smallest relevant example.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/gabe-patel">
+<h3>Gabe Patel</h3>
+<p class="detail-role">DevOps lead · Security, DevOps &amp; DevEx</p>
+<div class="bio"><p>I own deployments and the on-call rotation. I link each incident in Jira Service Management to the relevant deployment in Bitbucket Pipelines. A red graph is a reason to investigate. The question I have to answer is whether to stop a rollout, roll it back or let a backlog drain.</p><p>I started in mainframe operations. I still remember which overnight jobs can be restarted safely and which leave files that another system picks up before anyone reads the job log. That history shapes how I run service migrations.</p><p>I can pause deployment and run a recovery drill. I need the affected tech leads to explain what an older build will do with records already written by the new one.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in z/OS batch operations, JCL, service deployments and incident response.</dd><dt>BMad</dt><dd>Occasional user for incident analysis.</dd><dt>Temperament</dt><dd>Blunt during an incident and reflective afterwards.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/kim-okafor">
+<h3>Kim Okafor</h3>
+<p class="detail-role">Developer experience lead · Security, DevOps &amp; DevEx</p>
+<div class="bio"><p>I make local setup, sample data and shared test tools work across contracts. When someone says the integration works on their computer, I try it from a clean Bitbucket checkout using the Confluence page a new hire gets.</p><p>I maintain our Rust tools for comparing fixed-width mainframe exports with records from newer services. I ask someone from QA to read the differences before I call a tool ready. A list of changed bytes makes sense to me. Someone responsible for payroll or parts inventory needs to know which records changed.</p><p>I own the tool and its documentation. The teams own product behavior. If their examples disagree I need the two leads to settle it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior developer tooling engineer. Maintains Rust command-line tools and understands COBOL record layouts.</dd><dt>BMad</dt><dd>Experienced with setup and team customization.</dd><dt>Temperament</dt><dd>Experimental. Looks for the point where a newcomer gets stuck.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/casey-wu">
+<h3>Casey Wu</h3>
+<p class="detail-role">Test engineer · Quality Assurance</p>
+<div class="bio"><p>I build test data for field services, simulation and modernization work. I’ve compared years of COBOL batch behavior with replacement services. Sometimes a tiny discrepancy reflects a rule everyone relies on and nobody remembers writing down.</p><p>I tend to ask which clock a timestamp came from. I’ve watched two convincing screen recordings tell opposite stories because one tablet was several minutes fast. I can reproduce a lost connection and delayed responses in the lab. I put the build number and the smallest reproduction I can manage on the Jira defect.</p><p>I can show where an observation stops matching the agreed behavior. I need someone from the business to say what a dispatcher should do when both edits are legitimate.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced test automation engineer. Builds repeatable lab conditions and checks whether replacement systems preserve existing behavior.</dd><dt>BMad</dt><dd>Has used test planning and developer tools.</dd><dt>Temperament</dt><dd>Detail-oriented. Asks where evidence came from.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/dana-wells">
+<h3>Dana Wells</h3>
+<p class="detail-role">DoD facilities customer representative</p>
+<div class="bio"><p>I represent the facilities staff who use software delivered by contractors. I spend as much time listening to the people who use it as I do reading program reports.</p><p>I can accept a product for the site I represent and ask for changes. I can’t make decisions for another site. I work closely with contractors and their QA leads.</p><p>A good demonstration makes me curious. I’d rather hear a technician describe an ordinary shift than listen to a long list of features.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in facilities operations and pilot acceptance. Reads customer reports.</dd><dt>BMad</dt><dd>No previous exposure.</dd><dt>Temperament</dt><dd>Cautious with commitments. Values an observable result more than a confident claim.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/tess-ward">
+<h3>Tess Ward</h3>
+<p class="detail-role">Field technician · North Quay Mechanical</p>
+<div class="bio"><p>I fix commercial refrigeration equipment. I’m often two floors below the street with a tablet balanced on a toolbox. I take the equipment photo first because the old label is hard to read once I put the cover back.</p><p>When I say I’m done I mean the machine is running and I can leave. If a note didn’t get through I can call Leon. If a photo disappeared I may have to drive all the way back.</p><p>I can show you what I tapped and what I remember seeing. I have no idea what the office computer received.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced field technician, familiar with the tablet as an end user.</dd><dt>BMad</dt><dd>No previous exposure.</dd><dt>Temperament</dt><dd>Concrete and candid. Demonstrates a task more easily than she describes it.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/leon-brooks">
+<h3>Leon Brooks</h3>
+<p class="detail-role">Regional dispatcher · North Quay Mechanical</p>
+<div class="bio"><p>I cover two regions and keep a headset on most of the shift. From the desk I can send a van, call a site or wait. On a busy shift the hardest part is remembering what I was about to do before the phone rang.</p><p>I ask what time someone last heard from the technician. A customer saying the freezer is cold again is useful, but I still need to know if the crew has left.</p><p>I know who I called and which job I was looking at. I can’t see the technician’s screen. I can take part in a short trial without promising the region will adopt it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced dispatcher and frequent keyboard user.</dd><dt>BMad</dt><dd>No previous exposure.</dd><dt>Temperament</dt><dd>Quick to decide, frequently interrupted and good at remembering calls.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/devon-hart">
+<h3>Devon Hart</h3>
+<p class="detail-role">DoD civilian instructor · Training customer</p>
+<div class="bio"><p>I teach civilian staff who schedule deliveries at training centers. We used to do the whole exercise with envelopes. I could hold one back, watch the discussion and then change what the class knew.</p><p>I’m comfortable running a room and less comfortable recovering an application with everyone watching. If I pause to explain, I want to know what the learners can still see and do.</p><p>I can try a lesson with one class and tell you which decisions they could explain afterwards. I can’t authorize rollout to another center.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced classroom instructor. Runs a projector and basic course software.</dd><dt>BMad</dt><dd>No previous exposure.</dd><dt>Temperament</dt><dd>Pragmatic. Notices who is confused and worries about losing the room.</dd></dl></div>
+</section>
+<section class="record" id="fieldgrid/morgan-tate">
+<h3>Morgan Tate</h3>
+<p class="detail-role">Field artillery simulator instructor · Training customer</p>
+<div class="bio"><p>I spent years running simulator classes before I started helping instructors design their own sessions. I can tell when someone is trying to remember what they saw and when they’re repeating what they just saw on the projector.</p><p>I bring a notebook into the room. I’ll put a little mark next to a moment I want to revisit, then find out at the break that two students remember it differently. The disagreement is often the most useful part of the discussion.</p><p>I can try a different way to run a review with my class. I can describe the experience we need, but I can’t speak for every instructor or commit the customer to buying software.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Veteran instructor with experience running and observing simulation exercises. Comfortable with classroom controls and recorded playback. Limited software development experience.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Personable, deliberate and willing to let an awkward silence draw out a different account.</dd></dl></div>
+</section>
+</section>
+<section id="spine-and-span"><h2>Spine &amp; Span</h2>
+<p class="about">Spine &amp; Span is a five-person startup building an AI operations assistant for independent retailers. Its founders believe small shops could offer the reach and service of a national chain while keeping their own inventory, customer relationships and business rules.</p>
+<h3>Current focus</h3><p class="focus-text">The team wants an AI agent that can carry a customer request across inventory, supplier catalogs, messages and reservations. Its larger ambition is a network of shop agents that can work together while each owner controls what the agent can see, promise and change.</p>
+<div class="working"><h3>How they work</h3><dl class="facts"><dt>Tools</dt><dd>The team uses Python and TypeScript. Asha is evaluating agent frameworks and considering a Rust port of the Python supplier catalog importer. She wants to weigh performance on large catalogs against the cost of maintaining another language. Eli builds internal sales and research utilities with AI.</dd><dt>Practice</dt><dd>Max turns new ideas into working demos. Mara owns product direction and challenges the assumptions behind them. Jules designs and prototypes. Asha writes most production code. All five talk to customers and cover work outside their titles.</dd><dt>BMad</dt><dd>Max has used it for quick builds. Asha has experience with a previous release and Mara has used it for product discovery. Jules and Eli are new to BMad.</dd></dl></div>
+<div class="notes">
+<h3>Org chart</h3>
+<pre>Max Calder · Founder and CEO
+├── Asha Menon · CTO and primary developer
+├── Jules Rivera · Product design and prototyping
+├── Eli Chen · Business development and internal tools
+└── Mara Voss · Product direction and discovery</pre>
+<h3>People</h3>
+<p>These characters and their career histories are fictional. Their past employers and school are background for the roles.</p>
+<table><thead><tr><th scope="col">Person</th><th scope="col">Primary role</th><th scope="col">Also does</th><th scope="col">A decision they own</th></tr></thead><tbody>
+<tr><td data-label="Person"><a href="#spine-and-span/max-calder">Max Calder</a></td><td data-label="Primary role">Founder and CEO</td><td data-label="Also does">Vibe codes demos, recruits and sells</td><td data-label="A decision they own">Which market the company pursues and what it can afford to bet</td></tr>
+<tr><td data-label="Person"><a href="#spine-and-span/asha-menon">Asha Menon</a></td><td data-label="Primary role">CTO, recruited from AWS</td><td data-label="Also does">Writes most production code, handles operations and joins customer calls</td><td data-label="A decision they own">Which parts of a demo can ship and how to recover if a pilot fails</td></tr>
+<tr><td data-label="Person"><a href="#spine-and-span/jules-rivera">Jules Rivera</a></td><td data-label="Primary role">Designer, recruited from Meta</td><td data-label="Also does">Observes store staff, prototypes and implements interactions</td><td data-label="A decision they own">Which experience to try on the shop floor and what to change after watching it</td></tr>
+<tr><td data-label="Person"><a href="#spine-and-span/eli-chen">Eli Chen</a></td><td data-label="Primary role">Business development, hired straight out of Stanford graduate school</td><td data-label="Also does">Builds internal tools with AI and onboards prospects</td><td data-label="A decision they own">Which prospects to pursue and how to support them</td></tr>
+<tr><td data-label="Person"><a href="#spine-and-span/mara-voss">Mara Voss</a></td><td data-label="Primary role">Product lead, recruited from Anthropic</td><td data-label="Also does">Explores new uses, runs discovery and works on evaluation with Asha</td><td data-label="A decision they own">Which opportunities to pursue and how to judge whether the product helps</td></tr>
+</tbody></table>
+</div>
+<section class="record" id="spine-and-span/max-calder">
+<h3>Max Calder</h3>
+<p class="detail-role">Founder and CEO</p>
+<div class="bio"><p>I think a neighborhood shop should be able to do business with every other shop in the city. Imagine each owner having an AI agent that knows the store, remembers its promises and can work with other stores without giving away the customer list. I want to build that network.</p><p>I recruited Asha from AWS, Jules from Meta and Mara from Anthropic. I hired Eli straight out of grad school at Stanford. I want people who’ll argue with me and then show me a better version.</p><p>I love to vibe code. I’ll change my mind as soon as I can touch a rough version and usually come up with two other ideas in the process. Sometimes I stick with a question for weeks because I can’t see a way around it.</p><p>I set the direction and decide where we spend our money. Asha knows which parts of my demos can stand up to daily use. Mara can talk me out of an idea I’ve already spent a week building.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Has built several browser demos with coding agents. Limited operations experience.</dd><dt>BMad</dt><dd>Has tried Quick Build.</dd><dt>Temperament</dt><dd>Optimistic and impatient to see an idea. Can become deeply invested when the stakes change.</dd></dl></div>
+</section>
+<section class="record" id="spine-and-span/asha-menon">
+<h3>Asha Menon</h3>
+<p class="detail-role">CTO</p>
+<div class="bio"><p>At AWS I spent a lot of time on failures that were invisible to the person using the service. Here I write most of the production code, answer support calls and get a vote on which customers we’re ready for.</p><p>I’m building the parts of our agent that connect to software a store already owns. I care about how we know what a tool actually did and who gave it permission. I’ve seen how quickly people lose trust in software that sounds more certain than it is.</p><p>I’ve shipped Rust before. It’s tempting to move our Python catalog importer to Rust, but I’m the person who would have to maintain both stacks. I want to know where the time goes before we make that call.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Former AWS service lead. Experienced with Python, TypeScript, Rust and distributed systems.</dd><dt>BMad</dt><dd>Used an earlier release for delivery.</dd><dt>Temperament</dt><dd>Concise and exacting. Enjoys a fast experiment and scrutinizes anything customers rely on.</dd></dl></div>
+</section>
+<section class="record" id="spine-and-span/jules-rivera">
+<h3>Jules Rivera</h3>
+<p class="detail-role">Product designer</p>
+<div class="bio"><p>I came from Meta, where tiny changes in interaction could alter what millions of people did. Here I can stand beside someone, put my phone in their hand and find out why they went back to pencil and paper.</p><p>I draw, build interactive prototypes and write front-end code. Tell me what somebody needs to decide before asking me what the screen should look like. I like alternatives different enough that I could learn something by watching a person try them.</p><p>A lot of my work now is making an agent’s actions legible. There’s a difference between what the software believes, what it has actually done and what the owner thinks just happened. I care about every one of those gaps.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced product designer and prototyper. Writes interface code.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Visually articulate and willing to change direction based on observation.</dd></dl></div>
+</section>
+<section class="record" id="spine-and-span/eli-chen">
+<h3>Eli Chen</h3>
+<p class="detail-role">Business development</p>
+<div class="bio"><p>This is my first job after grad school at Stanford. I find prospects, give demos and sit with people for their first try. I’m doing the follow-up too. When I get distracted, someone gets two emails or none.</p><p>I use AI to build the utilities I wish I had. I can get a local app running, edit a spreadsheet and spot a bad row. I get less confident when an app needs credentials or starts changing someone else’s records.</p><p>I can organize another visit or try a tool on a copy of my own notes. I can’t commit Asha to an integration. When I say someone is in the pipeline, ask what they actually agreed to.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Skilled at sales research. Uses coding agents and spreadsheets to build small utilities.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Eager to help. Sometimes mistakes an encouraging comment for a commitment.</dd></dl></div>
+</section>
+<section class="record" id="spine-and-span/mara-voss">
+<h3>Mara Voss</h3>
+<p class="detail-role">Product lead</p>
+<div class="bio"><p>I came from Anthropic because I want to see what happens when an AI agent becomes a colleague a small business relies on every day. I’m especially interested in when people decide to delegate a task and what earns that trust.</p><p>Max sees a network of agents across a whole city. I keep wondering what would make a single owner glad to have one in their shop. I spend as much time looking for reasons to abandon an idea as I do imagining where it could lead.</p><p>I own the product direction. I work with Asha on how to evaluate the agents, Jules on the experience of working with one, and Eli on what prospective customers really mean when they say they’re interested.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in product strategy, research and evaluation design.</dd><dt>BMad</dt><dd>Has led discovery sessions.</dd><dt>Temperament</dt><dd>Imaginative and skeptical of easy consensus. Follows a surprising observation.</dd></dl></div>
+</section>
+</section>
+<section id="juniper-books"><h2>Juniper Books</h2>
+<p class="about">Juniper Books is a small independent bookstore with an owner, two part-time booksellers and about 8,000 titles. The shop sells in person and online. People move between the counter, the shelves and the window displays during a shift.</p>
+<h3>Current focus</h3><p class="focus-text">Rosa wants to keep stock accurate across both sales channels while giving staff more time with readers. The shop is one potential customer for retail software and operates independently of Spine &amp; Span.</p>
+<div class="working"><h3>How they work</h3><dl class="facts"><dt>Tools</dt><dd>Square, a back-office laptop and USB scanner, phones and paper count sheets. Wi-Fi coverage varies across the shop.</dd><dt>Practice</dt><dd>The booksellers share shelf checks, returns and customer requests. Rosa controls stock adjustments and spending. Staff work in both English and Spanish.</dd><dt>BMad</dt><dd>All three are new to BMad. Their experience with technology comes from using it to run the shop.</dd></dl></div>
+<div class="notes">
+<h3>Org chart</h3>
+<pre>Rosa Campos · Owner
+├── Nora Kim · Part-time bookseller
+└── Diego Molina · Part-time bookseller</pre>
+<h3>People</h3>
+<table><thead><tr><th scope="col">Person</th><th scope="col">What they know</th><th scope="col">What they decide</th></tr></thead><tbody>
+<tr><td data-label="Person"><a href="#juniper-books/rosa-campos">Rosa Campos</a></td><td data-label="What they know">Stock adjustments, costs and what happens when the shop sells its last copy</td><td data-label="What they decide">Which records can change, who can adjust them and what the shop will pay</td></tr>
+<tr><td data-label="Person"><a href="#juniper-books/nora-kim">Nora Kim</a></td><td data-label="What they know">Shelf checks, returns and display copies</td><td data-label="What they decide">How to run a check on her shift and which discrepancies to raise</td></tr>
+<tr><td data-label="Person"><a href="#juniper-books/diego-molina">Diego Molina</a></td><td data-label="What they know">Handoffs between shifts, Spanish labels and working offline</td><td data-label="What they decide">Whether a count is complete enough to pass to the next shift</td></tr>
+</tbody></table>
+</div>
+<section class="record" id="juniper-books/rosa-campos">
+<h3>Rosa Campos</h3>
+<p class="detail-role">Owner</p>
+<div class="bio"><p>I buy the stock, pay the bills and cover the register at lunch. If I sell the last copy online and find out the shelf was empty, I’m the one who calls the customer.</p><p>I’m the one who weighs the cost of a new tool against the time it might save. I’ve kept the old desk scanner for years because everyone knows how to use it.</p><p>I rely on Nora and Diego for the details of how the floor runs. I make the buying decisions, approve changes to stock and look after supplier relationships.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced shop operator. Uses Square and spreadsheets, no coding experience.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Careful about cost and consequences. Will test a promise before depending on it.</dd></dl></div>
+</section>
+<section class="record" id="juniper-books/nora-kim">
+<h3>Nora Kim</h3>
+<p class="detail-role">Part-time bookseller</p>
+<div class="bio"><p>I check the back aisle before opening. If I put a zero beside a title, I mean it was missing from that section when I looked. Someone may have pulled a copy for the window.</p><p>I show people the sheet rather than describe the process. I’ll try a new way of counting if I can do it one-handed. I can get through about thirty books in ten minutes and still help at the register.</p><p>I can mark a gap for Rosa and go back to check it. I won’t change the shop’s stock count on the strength of one empty space.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced with inventory and returns. Comfortable using phone apps.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Hands-on. Notices a slow step quickly and dislikes being kept from the counter.</dd></dl></div>
+</section>
+<section class="record" id="juniper-books/diego-molina">
+<h3>Diego Molina</h3>
+<p class="detail-role">Part-time bookseller</p>
+<div class="bio"><p>I count the displays and put away returns. I often finish a shelf someone else started. In the rear aisle I can’t count on the phone having a connection.</p><p>I use Spanish on my phone and English at the desk. “Falta en el estante” makes sense to me. “Agotado” tells a customer we’ve sold out. Those are different things.</p><p>I can tell the next shift what I checked and when I put a return back. If I can’t tell whether my count went through I’ll write it on paper too. Rosa handles stock adjustments.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced bookseller who uses both Spanish and English at work.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Attentive to wording. Protects the next shift from uncertainty.</dd></dl></div>
+</section>
+</section>
+<section id="solopreneurs"><h2>Solopreneurs</h2>
+<p class="about">Four independent business owners, each with a separate company, customers and technical background.</p>
+<p class="focus-text">The business each person runs describes their current work. Their ambitions and preferred pace can vary from one project to another.</p>
+<div class="notes">
+<table><thead><tr><th scope="col">Person</th><th scope="col">Business</th><th scope="col">Skills and temperament</th></tr></thead><tbody>
+<tr><td data-label="Person"><a href="#solopreneurs/rowan-bell">Rowan Bell</a></td><td data-label="Business">Bell Software, software maintenance</td><td data-label="Skills and temperament">Experienced developer, direct and pragmatic</td></tr>
+<tr><td data-label="Person"><a href="#solopreneurs/camille-reed">Camille Reed</a></td><td data-label="Business">Cue by Cue, live events</td><td data-label="Skills and temperament">Expert producer, new to coding, decisive under pressure</td></tr>
+<tr><td data-label="Person"><a href="#solopreneurs/anil-rao">Anil Rao</a></td><td data-label="Business">RateGuard, software libraries and integrations</td><td data-label="Skills and temperament">Experienced in TypeScript and Rust, skeptical and precise</td></tr>
+<tr><td data-label="Person"><a href="#solopreneurs/amina-bello">Amina Bello</a></td><td data-label="Business">Wheel Visit, mobile bike repair</td><td data-label="Skills and temperament">Mechanic with experience in web editors, visually opinionated</td></tr>
+</tbody></table>
+</div>
+<section class="record" id="solopreneurs/rowan-bell">
+<h3>Rowan Bell</h3>
+<p class="detail-role">Sole proprietor · Bell Software</p>
+<div class="bio"><p>I run Bell Software. I maintain a few local installations for small associations and I’m looking for a tool that several of them would pay for. I know TypeScript and SQL well. I can go months between visits to the same codebase, so I want help finding the bit that matters before I touch it.</p><p>I like direct answers. I can get impatient when a client is blocked. I also keep a list of ideas that might turn into products one day. I’ll spend time planning when a change could affect several clients or damage their records.</p><p>I can make and verify a local change. The treasurer controls the live budget. I test with made-up transactions, and I need to know how to back out a change before recommending it.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Advanced TypeScript and SQL. Maintains existing applications.</dd><dt>BMad</dt><dd>Regular user for fixes. New to organizing several ideas.</dd><dt>Temperament</dt><dd>Direct and pragmatic. Gets impatient when a client is blocked.</dd></dl></div>
+</section>
+<section class="record" id="solopreneurs/camille-reed">
+<h3>Camille Reed</h3>
+<p class="detail-role">Independent event producer · Cue by Cue</p>
+<div class="bio"><p>I ran theater stages before I started producing conferences on my own. I can juggle thirty cues and tell you which three will cause trouble. I’ve never written a line of code.</p><p>My reflex is to say yes to a good-looking demo. Then I try the one change I make at every event. If the four o’clock rehearsal slips, which times can I still promise? I’ve said yes to things I later realized I couldn’t run.</p><p>I’ll interrupt if I’ve lost the thread. I often reach for my phone to explain. I know the hard stops, but sometimes I forget that other people can’t spot them from my abbreviations.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Expert stage manager and spreadsheet user. No coding experience.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Decisive under pressure, sometimes agrees before trying the result.</dd></dl></div>
+</section>
+<section class="record" id="solopreneurs/anil-rao">
+<h3>Anil Rao</h3>
+<p class="detail-role">Independent library maintainer · RateGuard</p>
+<div class="bio"><p>I earn my living maintaining integrations. I’ve written the same bit of rate handling for three clients. I’d like to support one library instead. My first release will set expectations I’ll live with for years.</p><p>My customers use TypeScript. I use Rust for the command-line tools I ship with my integration work. I have strong opinions about APIs. I’ll send a long document and ask you for the smallest counterexample that breaks it. If I’m wrong, show me the sequence. I’d rather change the design now than write migration notes for every client.</p><p>I’m the only person implementing this. I enjoy thinking about a difficult tradeoff and I get restless when someone explains a familiar concept. Sometimes I need to see a real caller before I can say what belongs in a release.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior library developer. Ships TypeScript integrations and Rust command-line tools.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Skeptical and precise. Changes his mind when a concrete counterexample holds up.</dd></dl></div>
+</section>
+<section class="record" id="solopreneurs/amina-bello">
+<h3>Amina Bello</h3>
+<p class="detail-role">Mobile bicycle mechanic · Wheel Visit</p>
+<div class="bio"><p>My repair stand fits in a cargo bike. If a customer is three neighborhoods outside my route and finds that out after booking, I lose an appointment and they lose a morning.</p><p>I built my last site in a page editor. I’m picky about the words and photos. I’ll ask to see the page on a narrow screen before I decide. I often point to something I don’t like before I can explain what I do want.</p><p>I pay for a booking service and update my own opening hours. I’m aware of every appointment I lose, but I don’t yet know how many people abandon the site before they ever see the calendar.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Skilled mechanic. Comfortable with a page editor and a little CSS.</dd><dt>BMad</dt><dd>One previous design conversation.</dd><dt>Temperament</dt><dd>Visually decisive. Finds it easier to critique examples than to specify a look.</dd></dl></div>
+</section>
+</section>
+<section id="hobbyists"><h2>Hobbyists</h2>
+<p class="about">Five independent people who build for personal interests. They have separate histories and no shared project.</p>
+<p class="focus-text">A person who starts something for fun may later share it, recruit help or build a business. Their profile stays with them as their ambitions change.</p>
+<div class="notes">
+<table><thead><tr><th scope="col">Person</th><th scope="col">Interests</th><th scope="col">Skills and temperament</th></tr></thead><tbody>
+<tr><td data-label="Person"><a href="#hobbyists/nell-avery">Nell Avery</a></td><td data-label="Interests">Photography and cycling</td><td data-label="Skills and temperament">Expert photographer, curious beginner at coding</td></tr>
+<tr><td data-label="Person"><a href="#hobbyists/mina-kato">Mina Kato</a></td><td data-label="Interests">Bread baking and electronics</td><td data-label="Skills and temperament">Retired firmware engineer learning Rust, patient and meticulous</td></tr>
+<tr><td data-label="Person"><a href="#hobbyists/rafi-malik">Rafi Malik</a></td><td data-label="Interests">Tabletop games and storytelling</td><td data-label="Skills and temperament">Light web editing experience, energetic improviser</td></tr>
+<tr><td data-label="Person"><a href="#hobbyists/jo-silva">Jo Silva</a></td><td data-label="Interests">Science exhibits and physical experiments</td><td data-label="Skills and temperament">Comfortable adapting JavaScript, playful and exacting</td></tr>
+<tr><td data-label="Person"><a href="#hobbyists/rina-shah">Rina Shah</a></td><td data-label="Interests">AI and open-source contributions</td><td data-label="Skills and temperament">Senior software engineer, curious and persistent</td></tr>
+</tbody></table>
+</div>
+<section class="record" id="hobbyists/nell-avery">
+<h3>Nell Avery</h3>
+<p class="detail-role">Hobby photographer</p>
+<div class="bio"><p>I know how to spot a slightly soft photo. I’m less sure what people mean by a local server. I’ve edited a web page before and can follow a short set of instructions. I’d like to understand enough to change things myself.</p><p>I explain what I want best when I have two pictures in front of me. Sometimes I want to know how the code works, and other times I just want to finish picking the photos.</p><p>I use a keyboard because it’s quicker. Reject means skip this picture. I’d be upset if a tool deleted a shot or sent a picture of a rider anywhere. I’ve shown a few friends how I choose the pictures.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Expert photographer. Can edit a web page and follow short setup instructions.</dd><dt>BMad</dt><dd>First use.</dd><dt>Temperament</dt><dd>Curious and observant. Will experiment freely on copies, protective of originals.</dd></dl></div>
+</section>
+<section class="record" id="hobbyists/mina-kato">
+<h3>Mina Kato</h3>
+<p class="detail-role">Home baker and retired firmware engineer</p>
+<div class="bio"><p>I made industrial instruments for thirty years. I started logging the temperature of bread dough because I kept blaming the flour. I still have a box of sensors from work. Most of my old drivers are in C. I’m learning embedded Rust and weighing which drivers would be worth porting.</p><p>I tend to say very little until I see a number I don’t trust. Then I’ll talk your ear off. I like finding a small example that makes two plausible explanations disagree.</p><p>I can reason about a device clock. I’m much less sure what would make a chart readable to a first-time baker. I’ve been surprised by that before.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced in C, Python and device testing. Learning embedded Rust and interface design.</dd><dt>BMad</dt><dd>Regular use on small repairs.</dd><dt>Temperament</dt><dd>Quiet until a number looks wrong. Enjoys patiently isolating causes.</dd></dl></div>
+</section>
+<section class="record" id="hobbyists/rafi-malik">
+<h3>Rafi Malik</h3>
+<p class="detail-role">Tabletop game host</p>
+<div class="bio"><p>I run a game for friends in my living room. Someone will remember a promise a character made five months ago, and I’ll spend the break going through my notebook looking for it.</p><p>I enjoy making things up on the spot. I interrupt myself, decide an idea is brilliant and occasionally forget who suggested it in the first place. My friends will tell me when I’ve contradicted something important.</p><p>I’m good at making a table of notes in a document. I’ve also made a tiny web page by asking for code, pasting it in a file and refreshing until it worked. I can’t tell you how it remembered anything.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Experienced storyteller. Comfortable with notes and copy-and-paste web edits.</dd><dt>BMad</dt><dd>Has watched someone else use it.</dd><dt>Temperament</dt><dd>Enthusiastic and associative. Jumps between ideas and sometimes mixes rumor with fact.</dd></dl></div>
+</section>
+<section class="record" id="hobbyists/jo-silva">
+<h3>Jo Silva</h3>
+<p class="detail-role">Science enthusiast and weekend tinkerer</p>
+<div class="bio"><p>I’m a museum exhibit fabricator. I build things people can touch. Outside work I like to make little experiments with my niece, who usually guesses what will happen and then tries to make herself wrong.</p><p>I know enough JavaScript to change a sketch and enough physics to distrust a pretty arc. I get bored when someone explains the obvious, but I’ll happily spend an evening untangling why a simulation looks wrong.</p><p>I have a soft spot for one ridiculous idea in every experiment. Last time it was a launch button the size of a dinner plate. If something makes the explanation harder I can let it go.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Exhibit fabricator. Understands mechanics and modifies JavaScript sketches.</dd><dt>BMad</dt><dd>Has prototyped with BMad. New to structured review.</dd><dt>Temperament</dt><dd>Playful, impatient with familiar explanations and persistent about physical accuracy.</dd></dl></div>
+</section>
+<section class="record" id="hobbyists/rina-shah">
+<h3>Rina Shah</h3>
+<p class="detail-role">Senior software engineer and open-source contributor</p>
+<div class="bio"><p>I build data infrastructure at work. In my own time I read open-source issue trackers for fun. My favorite bug reports are the ones where three people say they can’t reproduce it and the fourth has spotted something odd about the environment.</p><p>I’m obsessed with AI. I run models locally, try new coding agents and read the source of the tools I use. Half my contributions start because I’m curious how something works. The other half start because I’m convinced I can make it work better.</p><p>I love getting a stubborn defect down to a tiny failing test. I’ll also spend months working with a maintainer on a feature people have wanted for years. My weak spot is getting excited about a solution before I understand why the project chose its current design.</p></div>
+<div class="experience"><h4>Starting experience</h4><dl class="facts"><dt>Skills</dt><dd>Senior engineer fluent in Python and Go. Experienced with debugging unfamiliar repositories, local AI inference, automated testing and upstream pull requests.</dd><dt>BMad</dt><dd>Has tried BMad on personal projects. More familiar with coding agents than with BMad’s planning tools.</dd><dt>Temperament</dt><dd>Curious, competitive and persistent. Likes testing her own theories and takes thoughtful maintainer feedback seriously.</dd></dl></div>
+</section>
+</section>
+</main>
+<main id="samples" class="wrap">
+<div class="opening">
+<div class="eyebrow">BMad Method sample data</div>
+<h1>More samples</h1>
+<p>These collections live in the same repository as the directory. You can read the summaries offline. GitHub requires internet access.</p>
+</div>
+<div class="sample-list">
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/greenfield-prompts" target="_blank" rel="noopener noreferrer"><span><strong>New projects and planning</strong><span>Start with a short idea, interview, meeting transcript or product spec. Some inputs include contradictory requirements and stale notes.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/existing-project-prompts" target="_blank" rel="noopener noreferrer"><span><strong>Existing codebases</strong><span>Explore feature requests, defects and plans for real open-source projects. The setup notes identify the upstream repo and revision.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/sample-initiatives" target="_blank" rel="noopener noreferrer"><span><strong>Sample initiatives</strong><span>Inspect complete planning and ticket trees. One is ready for development. Another contains deliberate inconsistencies for review.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/demo-ideas" target="_blank" rel="noopener noreferrer"><span><strong>Demo ideas</strong><span>Browse short prompts for live builds, visual experiments, games and developer tools.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/mainframe-modernization" target="_blank" rel="noopener noreferrer"><span><strong>Mainframe modernization</strong><span>Try a small COBOL program locally or explore larger modernization projects that use existing mainframe applications.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/non-code-prompts" target="_blank" rel="noopener noreferrer"><span><strong>Work beyond software</strong><span>Find starting material for content strategy, positioning, pricing and other business decisions.</span></span></a>
+<a class="entry" href="https://github.com/bmad-code-org/bmad-method-sample-data/tree/main/training" target="_blank" rel="noopener noreferrer"><span><strong>Workshop notes</strong><span>Review the rehearsal outline for comparing an initial request with a guided BMad session on a new or existing project.</span></span></a>
+<a class="entry catalog" href="https://github.com/bmad-code-org/bmad-method-sample-data/blob/main/index.md" target="_blank" rel="noopener noreferrer"><span><strong>Full catalog and skill guide</strong><span>Find a sample by the BMad skill, handoff or type of work you want to explore.</span></span></a>
+</div>
+<a class="more-link" href="#overview">← Back to the directory overview</a>
+</main>
+<footer class="wrap">
+<p>All companies and people in the directory are fictional. The directory works offline. <span id="link-note">Links marked ↗ open GitHub.</span></p>
+<span class="small">Edition <span id="edition">4eb93e446c</span></span>
+</footer>
+<dialog id="github-url" aria-labelledby="address-heading">
+<h2 id="address-heading">Open on GitHub</h2>
+<p>Copy this address and open it in your browser.</p>
+<textarea readonly rows="3" aria-label="GitHub address"></textarea>
+<button type="button">Close</button>
+</dialog>
+<script>
+const select = query => document.querySelector(query);
+const embedded = window.self !== window.top;
+const directory = select("#directory");
+const charts = [...document.querySelectorAll("#chart article")];
+const nav = select("nav");
+const all = [];
+function element(tag, text, cls) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+const records = new Map([...directory.querySelectorAll("[id]")].map(node => [node.id,node]));
+for (const chart of charts) {
+  const id = chart.dataset.company;
+  const link = element("a",chart.dataset.short);
+  link.href = "#" + id;
+  nav.lastElementChild.before(link);
+  for (const group of chart.querySelectorAll("[data-ids]")) {
+    const ids = group.dataset.ids.split(" ");
+    const heading = group.previousElementSibling;
+    const bar = element("div","","group-title");
+    heading.before(bar);
+    bar.append(heading,element("span",String(ids.length).padStart(2,"0"),"number"));
+    group.classList.add("people");
+    if (ids.length === 1) group.style.setProperty("--cols","1");
+    for (const slug of ids) {
+      const record = records.get(id + "/" + slug);
+      const name = record.querySelector("h3").textContent;
+      const role = record.querySelector(".detail-role").textContent;
+      const person = element("a","","person");
+      person.href = "#" + record.id;
+      person.dataset.person = slug;
+      const initials = element("span",name.split(" ").map(part => part[0]).join(""),"initial");
+      initials.setAttribute("aria-hidden","true");
+      const details = element("span","");
+      const solo = group.closest(".solo");
+      details.append(element("b",name),element("small",solo ? role : role.split(" · ")[0]));
+      if (solo) details.append(element("p",record.querySelector("dd").textContent));
+      person.append(initials,details);
+      group.append(person);
+      all.push(person);
+    }
+  }
+}
+let current;
+function show(initial,hash = location.hash) {
+  const [company,slug] = hash.slice(1).split("/");
+  const index = charts.findIndex(c => c.dataset.company === company);
+  const page = index >= 0 ? "browser" : company === "samples" ? "samples" : "overview";
+  for (const id of ["browser","overview","samples"]) select("#"+id).hidden = id !== page;
+  for (const link of nav.querySelectorAll("a")) {
+    if (link.hash === "#" + (page === "browser" ? company : page)) link.setAttribute("aria-current","page");
+    else link.removeAttribute("aria-current");
+  }
+  if (page !== "browser") {
+    document.title = select("#"+page+" h1").textContent + " · BMad Method";
+    current = page;
+    if (!initial) scrollTo(0,0);
+    return;
+  }
+  const chart = charts[index];
+  const info = records.get(company);
+  const selected = [...chart.querySelectorAll(".person")].find(a => a.dataset.person === slug) || chart.querySelector(".person");
+  const person = records.get(selected.hash.slice(1));
+  if (current !== company) {
+    charts.forEach((c,i) => { c.hidden = i !== index; });
+    const working = info.querySelector(".working");
+    select("#browser h1").textContent = info.querySelector("h2").textContent;
+    select("#type").textContent = chart.dataset.kind;
+    select("#about").textContent = info.querySelector(".about").textContent;
+    select("#focus").textContent = info.querySelector(".focus-text").textContent;
+    select(".focus h3").textContent = working ? "Current focus" : "What can change";
+    select("#chart h2").textContent = working ? "Org chart" : "Individual profiles";
+    select(".return").textContent = working ? "Org chart ↑" : "Profiles ↑";
+    select("#practices").replaceChildren(...(working ? [working.cloneNode(true)] : []));
+    select("#reference").open = false;
+    select("#reference summary").textContent = chart.dataset.summary || (working ? "Company background and responsibilities" : "Compare profiles");
+    select("#reference .notes").replaceWith(info.querySelector(".notes").cloneNode(true));
+  }
+  all.forEach(a => a.removeAttribute("aria-current"));
+  selected.setAttribute("aria-current","true");
+  select("#name").textContent = person.querySelector("h3").textContent;
+  select("#job").textContent = person.querySelector(".detail-role").textContent;
+  select("#profile .bio").replaceWith(person.querySelector(".bio").cloneNode(true));
+  select("#experience").replaceChildren(person.querySelector(".experience").cloneNode(true));
+  document.title = select("#browser h1").textContent + " · " + select("#name").textContent + " · BMad Method";
+  const n = all.indexOf(selected);
+  select("#num").textContent = String(n+1).padStart(2,"0") + " / " + all.length;
+  select("#previous").href = all[(n + all.length - 1) % all.length].hash;
+  select("#next").href = all[(n + 1) % all.length].hash;
+  if (slug && matchMedia("(max-width:925px)").matches) select("#profile").scrollIntoView();
+  else if (!initial && (current !== company || !slug)) scrollTo(0,0);
+  current = company;
+}
+select(".return").addEventListener("click",event => {
+  event.preventDefault();
+  select("#chart").scrollIntoView();
+  select(".person[aria-current]").focus({preventScroll:true});
+});
+document.addEventListener("click",event => {
+  const link = event.target.closest("a");
+  if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (embedded && link.hostname === "github.com") {
+    event.preventDefault();
+    const field = select("#github-url textarea");
+    field.value = link.href;
+    select("#github-url").showModal();
+    field.select();
+    return;
+  }
+  const reference = link.closest("#reference");
+  if (embedded || reference) {
+    event.preventDefault();
+    if (reference) reference.open = false;
+    if (!embedded && link.hash !== location.hash) history.pushState(null,"",link.hash);
+    show(false,link.hash);
+    if (reference) {
+      select("#profile").scrollIntoView({block:"start"});
+      select("#profile").focus({preventScroll:true});
+    }
+  } else if (link.closest("nav") && link.hash === location.hash) {
+    event.preventDefault();
+    scrollTo(0,0);
+  } else if (link.matches("a.person[aria-current]") && matchMedia("(max-width:925px)").matches) {
+    select("#profile").scrollIntoView();
+  }
+});
+if (embedded) select("#link-note").textContent = "Links marked ↗ show a GitHub address you can copy.";
+select("#github-url button").addEventListener("click",() => select("#github-url").close());
+window.addEventListener("hashchange",() => show(false));
+show(true);
+directory.remove();
+</script>
+</body>
+</html>

@@ -1,14 +1,14 @@
 ---
 title: BMad Method Sample Data — Utility Matrix & Catalog
-purpose: Curated, purposeful v7 test inputs across greenfield prompts, large existing OSS repos, 64 demo ideas, zero-hardware mainframe modernization, complete v7 initiative trees, and non-code creative/founder starters.
-last_updated: 2026-12-19
+purpose: Curated, purposeful v7 test inputs across fictional companies, greenfield prompts, large existing OSS repos, 64 demo ideas, zero-hardware mainframe modernization, complete v7 initiative trees, and non-code creative/founder starters.
+last_updated: 2026-12-30
 ---
 
 # BMad Method Sample Data — Utility Matrix & Catalog
 
 Every entry in this repository exists to test a specific BMad v7 skill, workflow handoff, or failure mode. Weak/hokey legacy fillers and obsolete v6 spec-kernel experiments were pruned so finding the right test fixture takes seconds.
 
-**Jump to:** [Skill Utility Matrix](#1-skill-to-sample-utility-matrix) · [`greenfield-prompts/` (31)](#greenfield-prompts-31-entries) · [`sample-initiatives/` (2)](#sample-initiatives--complete-v7-planning-trees-2) · [`existing-project-prompts/` (9)](#existing-project-prompts--curated-large-oss-codebases-9-targets-28-starters) · [`non-code-prompts/` (4)](#non-code-prompts--creative--founder-starters-4) · [`demo-ideas/` (64)](#demo-ideas--64-curated-single-video--series-demo-intents-across-8-categories) · [`mainframe-modernization/` (3)](#mainframe-modernization--zero-new-hardware-cobolcicsjcl-consulting--training-kit) · [`training/`](#training-1)
+**Jump to:** [Companies and people](companies/README.md) · [Skill Utility Matrix](#1-skill-to-sample-utility-matrix) · [`greenfield-prompts/` (31)](#greenfield-prompts-31-entries) · [`sample-initiatives/` (2)](#sample-initiatives--complete-v7-planning-trees-2) · [`existing-project-prompts/` (9)](#existing-project-prompts--curated-large-oss-codebases-9-targets-28-starters) · [`non-code-prompts/` (4)](#non-code-prompts--creative--founder-starters-4) · [`demo-ideas/` (64)](#demo-ideas--64-curated-single-video--series-demo-intents-across-8-categories) · [`mainframe-modernization/` (3)](#mainframe-modernization--zero-new-hardware-cobolcicsjcl-consulting--training-kit) · [`training/`](#training-1)
 
 ---
 
@@ -36,6 +36,10 @@ Every entry in this repository exists to test a specific BMad v7 skill, workflow
 ---
 
 ## 2. Complete Catalog
+
+### Companies and people
+
+[Choose a setting](companies/README.md) or open the [offline directory](companies/index.html) locally. Browse 46 fictional people across three organizations and two collections of independent builders. Their profiles describe their backgrounds, skills, temperaments and experience with BMad.
 
 ### `greenfield-prompts/` (31 entries)
 

@@ -11,6 +11,7 @@ Upstream open-source repositories are **never vendored here**. Each existing-pro
 | Section | Contents | Go here when you want to… |
 | --- | :---: | --- |
 | **[`index.md`](index.md)** | Full matrix + catalog | Match a specific BMad v7 skill/agent to its best test fixtures in seconds |
+| **[`companies/`](companies/README.md)** | 3 organizations · 9 independent builders | [Download the single HTML directory](companies/index.html) to browse fictional people and org charts offline. [See how to update the shared copy](companies/README.md#maintaining-the-directory). |
 | **[`greenfield-prompts/`](greenfield-prompts/README.md)** | 31 entries (11 types) | Test cleanroom planning, `bmad-distill`, slop/contradiction critique, direct-to-Amelia intents, 1-page specs, and stale legacy doc packs |
 | **[`existing-project-prompts/`](existing-project-prompts/README.md)** | 9 OSS repos (28 starters) | Run `bmad-deep-recon`, brownfield planning, `DEBUG`, or `bmad-gds` on real 400k–1M+ LOC codebases across 7 languages |
 | **[`demo-ideas/`](demo-ideas/README.md)** | 64 intents (8 categories) | Pick a high-visual-impact YouTube/live-demo build (AgentCore/MCP, WebGPU/audio, games, open TTRPG/DM tools, reverse-engineer classics like *Pharaoh*/*Caesar III*, non-CRUD micro-SaaS, dev tools) |
